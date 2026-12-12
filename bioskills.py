@@ -27,28 +27,22 @@ BEGIN = "<!-- BEGIN SOURCE COUNTS -->"
 END = "<!-- END SOURCE COUNTS -->"
 DETAIL_FIELDS = ("keywords", "inputs", "outputs", "software", "requirements", "execution")
 AREAS = {
-    "pharmacology": "farmacologia pharmacology",
-    "epigenomics": "epigenomica epigenomics",
-    "neuroscience": "neurociencia neuroscience",
-    "data-management": "gestion de datos data management",
-    "metabolomics": "metabolomica metabolomics",
-    "bulk-rna-seq": "bulk RNA-seq transcriptomica masiva",
-    "clinical-research": "investigacion clinica clinical trials ensayos clinicos",
-    "cytometry": "citometria flow cytometry",
-    "genomics": "genomica genomics",
-    "imaging": "imagen imaging microscopy microscopia",
-    "literature": "literatura bibliografia publications",
-    "proteomics": "proteomica proteomics",
-    "research-methods": "metodos de investigacion research methods",
-    "single-cell-rna-seq": "single cell scRNAseq scRNA-seq celula unica",
-    "spatial-transcriptomics": "transcriptomica espacial spatial transcriptomics",
-    "statistics": "estadistica statistics",
+    "pharmacology": "Pharmacology",
+    "epigenomics": "Epigenomics",
+    "neuroscience": "Neuroscience",
+    "data-management": "Data management",
+    "metabolomics": "Metabolomics",
+    "bulk-rna-seq": "Bulk RNA-seq", "clinical-research": "Clinical research",
+    "cytometry": "Cytometry", "genomics": "Genomics", "imaging": "Imaging",
+    "literature": "Literature", "proteomics": "Proteomics",
+    "research-methods": "Research methods", "single-cell-rna-seq": "Single-cell RNA-seq",
+    "spatial-transcriptomics": "Spatial transcriptomics", "statistics": "Statistics",
 }
 KINDS = {
-    "analysis": "analisis analysis",
-    "database": "base de datos database repositorio de datos",
-    "planning": "planificacion planning",
-    "visualization": "visualizacion visualization",
+    "analysis": "Analysis",
+    "database": "Database",
+    "planning": "Planning",
+    "visualization": "Visualization",
 }
 
 
@@ -339,21 +333,9 @@ def sync_readme(data, readme, write=False):
         requirements(new == old, "README counts are out of date; run sync-readme")
 
 
-AREA_LABELS = {
-    "pharmacology": "Pharmacology",
-    "epigenomics": "Epigenomics",
-    "neuroscience": "Neuroscience",
-    "data-management": "Data management",
-    "metabolomics": "Metabolomics",
-    "bulk-rna-seq": "Bulk RNA-seq", "clinical-research": "Clinical research",
-    "cytometry": "Cytometry", "genomics": "Genomics", "imaging": "Imaging",
-    "literature": "Literature", "proteomics": "Proteomics",
-    "research-methods": "Research methods", "single-cell-rna-seq": "Single-cell RNA-seq",
-    "spatial-transcriptomics": "Spatial transcriptomics", "statistics": "Statistics",
-}
-
-
 def sync_markdown_views(data, root, write=False):
+    from render_catalogue import reference_labels
+
     rows = sorted(data["entries"], key=lambda row: (row["name"].casefold(), row["source"]))
     source_groups = {
         source["label"]: [row for row in rows if row["source"] == sid]
@@ -369,7 +351,7 @@ def sync_markdown_views(data, root, write=False):
         # Compatibility for catalogues created before category metadata.
         type_groups = {
             label: [row for row in rows if tag in row[field]]
-            for field, labels in (("areas", AREA_LABELS), ("kinds", {k: k.capitalize() for k in KINDS}))
+            for field, labels in (("areas", AREAS), ("kinds", KINDS))
             for tag, label in labels.items()
         }
     for view, groups in (("source", source_groups), ("type", type_groups)):
@@ -387,10 +369,7 @@ def sync_markdown_views(data, root, write=False):
             for row in group:
                 desc = re.sub(r"([\\\\`*{}\[\]<>_])", r"\\\1", row["description"])
                 refs = row["references"]
-                links = ", ".join(
-                    f"[{'Original' if len(refs) == 1 else f'Original {i}'}]({ref})"
-                    for i, ref in enumerate(refs, 1)
-                )
+                links = ", ".join(f"[{title}]({ref})" for title, ref in reference_labels(refs))
                 source = data["sources"][row["source"]]["label"]
                 lines.append(f"- **`{row['name']}`** — {desc} {source} · {links}")
             lines.append("")

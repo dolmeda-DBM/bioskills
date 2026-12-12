@@ -97,11 +97,22 @@ def _tags(values, known, *, area=False, area_targets=None):
     return " ".join(bits)
 
 
+def reference_labels(references):
+    for i, url in enumerate(references, 1):
+        if len(references) > 1:
+            label = f"Link {i}"
+        elif url.startswith("https://github.com/"):
+            label = "Repository"
+        else:
+            label = "ClawBio link"
+        yield label, url
+
+
 def _reference_links(row):
     links = []
-    for reference in row.get("references", []):
+    for label, reference in reference_labels(row.get("references", [])):
         href = _text(reference)
-        links.append(f'<a href="{href}">Original reference</a>')
+        links.append(f'<a href="{href}">{label}</a>')
     return " · ".join(links)
 
 
@@ -185,7 +196,7 @@ def _source_page(data):
         source_index.append(f'<li><a href="#{_text(anchor)}">{_text(label)}</a> ({len(by_source[source_id])})</li>')
         source_link = ""
         if source.get("url"):
-            source_link = f' · <a class="source-link" href="{_text(source["url"])}">Original source</a>'
+            source_link = f' · <a class="source-link" href="{_text(source["url"])}">Source</a>'
         checked = source.get("checked_at", "")
         checked_text = f" · checked { _text(str(checked)[:10]) }" if checked else ""
         cards = "\n".join(

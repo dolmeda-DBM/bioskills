@@ -22,7 +22,7 @@ Use Python 3.10 or later from the skill folder. Keep `catalog.json`,
 
 ```sh
 python3 bioskills.py search 'nf-core/rnaseq' --limit 5
-python3 bioskills.py search 'expresión diferencial' --limit 5
+python3 bioskills.py search 'differential expression' --limit 5
 python3 bioskills.py search 'cell segmentation' --limit 5
 python3 bioskills.py search --category proteomics --category databases
 python3 bioskills.py search 'literature screening' --limit 5
@@ -32,7 +32,7 @@ python3 bioskills.py facets
 python3 bioskills.py show clawbio:pride-fetch
 ```
 
-Search in English or Spanish. If a query is too narrow, try a shorter term,
+Search in English. If a query is too narrow, try a shorter term,
 an alternative spelling or a category. Repeated `--category` filters require
 all selected categories. For alternatives, run separate searches.
 

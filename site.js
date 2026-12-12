@@ -58,7 +58,8 @@ function card(skill, categories, sources) {
 
   const actions = element("div", undefined, "links");
   skill.references.forEach((url, i) => {
-    const text = skill.references.length === 1 ? "Original skill" : "Original " + (i + 1);
+    const text = skill.references.length > 1 ? "Link " + (i + 1)
+      : url.startsWith("https://github.com/") ? "Repository" : "ClawBio link";
     const link = originalLink(url, text);
     link.setAttribute("aria-label", text + ": " + skill.id);
     actions.append(link);

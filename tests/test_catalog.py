@@ -43,9 +43,9 @@ class CatalogueTest(unittest.TestCase):
         self.assertTrue(ids('other'))
         self.assertFalse(ids('other', 'proteomics'))
 
-    def test_spanish_and_aliases(self):
+    def test_spatial_transcriptomics_and_aliases(self):
         self.assertIn("clawbio:spatial-transcriptomics",
-                      {x["id"] for x in bioskills.search(self.data, "transcriptómica espacial")})
+                      {x["id"] for x in bioskills.search(self.data, "spatial transcriptomics")})
         self.assertIn("openai-life-science:cellxgene-skill",
                       {x["id"] for x in bioskills.search(self.data, "scRNAseq")})
 

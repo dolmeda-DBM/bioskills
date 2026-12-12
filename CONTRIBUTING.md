@@ -54,7 +54,7 @@ website reads the same JSON files. To preview it locally, run
 
 For search changes, add realistic questions to `tests/search_cases.json`.
 Specify which IDs should occur in the first three results (or set `top`)
-and any misleading matches to exclude. Put shared English and Spanish
-equivalents in `search_terms.json`, not in special cases for individual IDs.
+and any misleading matches to exclude. Put English synonyms and
+abbreviations in `search_terms.json`, not in special cases for individual IDs.
 Use Node.js 20 or later alongside Python to run the browser parity test.
 These tests measure retrieval, not the scientific validity of a method.

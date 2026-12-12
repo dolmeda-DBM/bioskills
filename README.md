@@ -39,7 +39,7 @@ offline without Python.
 | How can I screen papers and document the search strategy? | [Literature screening](https://dolmeda-dbm.github.io/bioskills/#q=literature+screening) |
 | Can I draft a Methods section from a pipeline run manifest? | [Methods section](https://dolmeda-dbm.github.io/bioskills/#q=methods+section+pipeline+manifest) |
 
-Search in English or Spanish. The browser searches the downloaded catalogue
+Search in English. The browser searches the downloaded catalogue
 on your device. **Copy search link** includes the query and filters in the
 link, so use general terms rather than patient details or unpublished results.
 
@@ -56,7 +56,7 @@ No additional packages, network connection or API credentials are required.
 
 ```sh
 python3 bioskills.py search 'cell segmentation' --limit 5
-python3 bioskills.py search 'expresión diferencial' --limit 3
+python3 bioskills.py search 'differential expression' --limit 3
 python3 bioskills.py search 'nf-core' --source clawbio
 python3 bioskills.py search --category proteomics --category databases
 python3 bioskills.py show clawbio:cell-detection
