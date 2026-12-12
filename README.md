@@ -2,104 +2,117 @@
 
 ![BioSkills — illustrative microscopy segmentation, UMAP and gene expression heatmap](assets/bioskills-microscopy-banner.webp)
 
-BioSkills is a catalogue of agent skills for biomedical research. Use it
-to find tools for tasks such as analysing single-cell RNA-seq data, segmenting
-microscopy images, searching proteomics databases or reviewing the literature.
-Browse the catalogue on GitHub or search it with the **`bioskills` skill**.
+BioSkills helps researchers find agent skills for bioinformatics, microscopy,
+literature searches and scientific writing. Search by the question you want
+to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**510 indexed skills · 15 sources**
+**510 skills · 15 sources**
 <!-- END CATALOGUE SIZE -->
+
+**[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
 
 ## How to install the skill
 
 Copy this prompt into your agent:
 
-> Install the `bioskills` skill from
-> https://github.com/dolmeda-DBM/bioskills using your platform's skill
-> installer. The skill is at the repository root. Keep `SKILL.md`,
-> `catalog.json`, `categories.json` and `bioskills.py` together. Install only
-> the index, not the skills it lists. After installation, check that you
-> can find PRIDE by searching for proteomics databases.
+```text
+Install the bioskills skill from https://github.com/dolmeda-DBM/bioskills
+using your platform’s skill installer. The skill is at the repository root.
+Keep SKILL.md, bioskills.py, catalog.json, categories.json and search_terms.json
+together. Install only BioSkills, not the skills it lists. After installation,
+search for “proteomics databases” and check that PRIDE is among the results.
+```
 
-## Browse the catalogue
+You can also [download the ZIP](https://github.com/dolmeda-DBM/bioskills/archive/refs/heads/main.zip)
+and extract it. Open `docs/by-type.html` or `docs/by-source.html` to browse
+offline without Python.
 
-- [By source](docs/by-source.md): browse the skills from each project.
-- [By category](docs/by-type.md): find skills by field or task. For example,
-  PRIDE appears under both **Proteomics** and **Databases and data retrieval**.
+## What can I find?
 
-Both lists open directly on GitHub. For standalone browser views, download
-[the repository ZIP](https://github.com/dolmeda-DBM/bioskills/archive/refs/heads/main.zip),
-extract it, and open
-`docs/by-source.html` or `docs/by-type.html`. Neither requires Python.
+| Research question | Try a search |
+|---|---|
+| I have fluorescence images. How can I segment cells and measure their area? | [Cellpose](https://dolmeda-dbm.github.io/bioskills/#q=Cellpose) |
+| I have FASTQ files. Which workflow produces gene counts? | [nf-core/rnaseq](https://dolmeda-dbm.github.io/bioskills/#q=nf-core%2Frnaseq) |
+| I already have a count matrix. How can I compare expression between groups? | [Differential expression](https://dolmeda-dbm.github.io/bioskills/#q=bulk+RNA-seq+differential+expression) |
+| Where can I find published mass spectrometry datasets? | [Proteomics databases](https://dolmeda-dbm.github.io/bioskills/#category=proteomics&category=databases) |
+| How can I screen papers and document the search strategy? | [Literature screening](https://dolmeda-dbm.github.io/bioskills/#q=literature+screening) |
+| Can I draft a Methods section from a pipeline run manifest? | [Methods section](https://dolmeda-dbm.github.io/bioskills/#q=methods+section+pipeline+manifest) |
 
-## Skills by source
+Search in English or Spanish. The browser searches the downloaded catalogue
+on your device. **Copy search link** includes the query and filters in the
+link, so use general terms rather than patient details or unpublished results.
 
-Each skill is counted once per source, even if it appears in several categories.
-Follow the link to the original skill for details on its scope and use.
-
-<!-- BEGIN SOURCE COUNTS -->
-
-| Original source | Skills indexed | Source checked (UTC date) |
-|---|---:|---|
-| [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-11 |
-| [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 2 | 2026-12-11 |
-| [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-11 |
-| [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-11 |
-| [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-11 |
-| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-12 |
-| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-11 |
-| [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-11 |
-| [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-11 |
-| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 2 | 2026-12-11 |
-| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-11 |
-| [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-11 |
-| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-11 |
-| [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-11 |
-| [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-11 |
-| **Total** | **510** | |
-
-<!-- END SOURCE COUNTS -->
-
-The date shows when we last checked the source links, in UTC. Links to GitHub
-skills point to the revisions we checked.
+Open **Details** to compare inputs, outputs, software and requirements where
+documented. Missing information means *not recorded*, not *not required*.
+Check the original skill for current instructions, licence terms and data
+handling. Listing a skill does not establish that it is installed, compatible
+with your system or scientifically validated.
 
 ## Search from the command line
 
 Run these examples from the repository folder with Python 3.10 or later.
-No extra packages are needed.
+No additional packages, network connection or API credentials are required.
 
 ```sh
+python3 bioskills.py search 'cell segmentation' --limit 5
+python3 bioskills.py search 'expresión diferencial' --limit 3
+python3 bioskills.py search 'nf-core' --source clawbio
 python3 bioskills.py search --category proteomics --category databases
-python3 bioskills.py search --category other
-python3 bioskills.py search 'transcriptómica espacial' --source clawbio
-python3 bioskills.py show scivisagentskills:napari-viz
+python3 bioskills.py show clawbio:cell-detection
 python3 bioskills.py facets
 ```
 
-`search` returns JSON. It matches skill names, descriptions and categories.
-Repeat `--category` to combine categories, as in the proteomics example above.
-`facets` lists the category IDs and sources, and `show` looks up a skill by ID.
-The older `--area` and `--kind` filters are still available for legacy tags.
+`search` returns JSON ranked by relevance. Repeating `--category` requires
+**all** the selected categories. Use `facets` for category and source IDs
+and `show` for the full record. The older `--area` and `--kind` filters
+remain available but cover only part of the catalogue.
 
-## Plugins
+## Skills by source
 
-[Anthropic's bio-research](plugins/bio-research.md) lists 6 skills and 11 MCP
-connectors. It is listed separately and is not included in the catalogue totals.
+We count each skill once per source, even if it belongs to several
+categories. Two projects may offer skills with the same name. Compare
+the source and the full ID before choosing one.
 
-## Updating the index
+<!-- BEGIN SOURCE COUNTS -->
 
-To add or update a skill in `catalog.json`, check the original source, record
-its revision and date, and use the IDs in `categories.json`. Use `other` on
-its own if no category fits. Describe what the skill does in your own words.
-Do not copy the source instructions or code. If a source cannot be checked,
-keep its last successful date.
+| Original source | Skills | Source checked (UTC date) |
+|---|---:|---|
+| [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-12 |
+| [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 2 | 2026-12-12 |
+| [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-12 |
+| [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-12 |
+| [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-12 |
+| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-12 |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-12 |
+| [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-12 |
+| [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-12 |
+| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 2 | 2026-12-12 |
+| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-12 |
+| [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-12 |
+| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-12 |
+| [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-12 |
+| [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-12 |
+| **Total** | **510** | |
 
-```sh
-python3 bioskills.py sync-readme
-python3 bioskills.py check
-python3 -m unittest discover -s tests
-```
+<!-- END SOURCE COUNTS -->
 
-`sync-readme` regenerates the source counts and both browse views. The GitHub
-check compares them with the catalogue.
+Dates refer to source checks in UTC. GitHub links point to the revisions
+we checked. ClawBio links open the current catalogue; the stored checksum
+identifies the version of the directory we consulted. Coverage is selective.
+A source check confirms that a reference exists, not that the workflow runs.
+
+[Anthropic’s bio-research plugin](plugins/bio-research.md) is listed
+separately. Its six skills and eleven MCP connectors are not included in
+these totals.
+
+## Contribute and cite
+
+[Suggest a skill or correct a description](CONTRIBUTING.md). Please include
+a link to the original source and an example of a question the skill answers.
+
+To cite BioSkills, use [CITATION.cff](CITATION.cff) and identify the revision
+you used. Cite the original methods, software and datasets separately.
+
+The [MIT licence](LICENSE) applies to the original BioSkills code. Each
+third-party skill, dataset and software package retains its own terms.

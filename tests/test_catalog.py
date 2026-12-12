@@ -1,4 +1,5 @@
 import copy
+from html import escape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -58,8 +59,8 @@ class CatalogueTest(unittest.TestCase):
                 bioskills.sync_readme(self.data, path)
             bioskills.sync_readme(self.data, path, write=True)
             bioskills.sync_readme(self.data, path)
-            self.assertIn(f"{len(self.data['entries']):,} indexed skills", path.read_text())
-            stale = path.read_text().replace("indexed skills", "stale skill count")
+            self.assertIn(f"{len(self.data['entries']):,} skills", path.read_text())
+            stale = path.read_text().replace(" skills ·", "stale skill count")
             path.write_text(stale)
             with self.assertRaisesRegex(ValueError, "out of date"):
                 bioskills.sync_readme(self.data, path)
@@ -93,7 +94,7 @@ class CatalogueTest(unittest.TestCase):
                                      set(page.ids))
                 for row in self.data["entries"]:
                     self.assertLessEqual(set(row["references"]), set(page.links))
-                    self.assertIn(row["description"], html)
+                    self.assertIn(escape(row["description"]), html)
 
     def test_rejects_duplicate_and_unapproved_fields(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -109,6 +110,28 @@ class CatalogueTest(unittest.TestCase):
             path.write_text(json.dumps(extra))
             with self.assertRaisesRegex(ValueError, "entry fields"):
                 bioskills.load_catalog(path)
+
+    def test_scientific_metadata(self):
+        for row in self.data["entries"]:
+            with self.subTest(id=row["id"]):
+                self.assertTrue(row.get("keywords"))
+                self.assertNotIn("See the original entry", row["description"])
+
+    def test_rejects_malformed_skill_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "categories.json").write_text(json.dumps(self.data.category_labels))
+            path = root / "catalog.json"
+            for field, value in (("keywords", []), ("inputs", "FASTQ"),
+                                 ("outputs", [""]), ("execution", [True]),
+                                 ("software", ["Scanpy", "scanpy"]),
+                                 ("requirements", ["API key\n"]), ("license", ["MIT"])):
+                with self.subTest(field=field):
+                    bad = copy.deepcopy(self.data)
+                    bad["entries"][0][field] = value
+                    path.write_text(json.dumps(bad))
+                    with self.assertRaisesRegex(ValueError, "invalid " + field):
+                        bioskills.load_catalog(path)
 
     def test_reference_is_bound_to_source_and_revision(self):
         with tempfile.TemporaryDirectory() as tmp:

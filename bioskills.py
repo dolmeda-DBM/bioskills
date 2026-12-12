@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline search and validation for the BioSkills reference index."""
+"""Offline search and validation for the BioSkills catalogue."""
 
 import argparse
 from collections import Counter
@@ -25,6 +25,7 @@ class CatalogData(dict):
 
 BEGIN = "<!-- BEGIN SOURCE COUNTS -->"
 END = "<!-- END SOURCE COUNTS -->"
+DETAIL_FIELDS = ("keywords", "inputs", "outputs", "software", "requirements", "execution")
 AREAS = {
     "pharmacology": "farmacologia pharmacology",
     "epigenomics": "epigenomica epigenomics",
@@ -108,8 +109,23 @@ def load_catalog(path):
                            "description"}
         if has_categories:
             expected_fields.add("categories")
-        requirements(set(row) == expected_fields, "invalid entry fields")
+        allowed = expected_fields.union(DETAIL_FIELDS, {"license"})
+        requirements(expected_fields <= set(row) <= allowed, "invalid entry fields")
         key, sid, name = row["id"], row["source"], row["name"]
+        for field in DETAIL_FIELDS:
+            if field not in row:
+                continue
+            values = row[field]
+            requirements(isinstance(values, list) and 1 <= len(values) <= 32
+                         and all(isinstance(v, str) and v == v.strip() and v.isprintable()
+                                 and 0 < len(v) <= 140 for v in values)
+                         and len({v.casefold() for v in values}) == len(values),
+                         f"invalid {field}: {key}")
+        if "license" in row:
+            value = row["license"]
+            requirements(isinstance(value, str) and value == value.strip()
+                         and value.isprintable() and 0 < len(value) <= 90,
+                         f"invalid license: {key}")
         desc = row["description"]
         requirements(isinstance(desc, str) and desc == desc.strip() and 0 < len(desc) <= 180
                      and all(c.isprintable() for c in desc), f"invalid description: {key}")
@@ -157,32 +173,145 @@ def with_source(data, row):
     return {**row, "source_label": source["label"], "source_url": source["url"]}
 
 
-def search(data, query="", area=None, kind=None, source=None, categories=None):
-    if categories is None:
-        categories = []
-    elif isinstance(categories, str):
+def _words(text):
+    return re.findall(r"[a-z0-9]+", normalize(text))
+
+
+def _search_terms():
+    return json.loads((ROOT / "search_terms.json").read_text(encoding="utf-8"))
+
+
+def _tokenizer(terms):
+    """Translate the longest matching phrase first; do not stem tool names."""
+    requirements(isinstance(terms, dict) and set(terms) == {"ignore", "optional", "aliases"},
+                 "invalid search vocabulary")
+    for field in ("ignore", "optional"):
+        items = terms[field]
+        requirements(isinstance(items, list) and all(isinstance(item, str) and
+                     re.fullmatch(r"[a-z0-9]+", item) for item in items)
+                     and len(items) == len(set(items)), f"invalid {field} terms")
+    requirements(not set(terms["ignore"]).intersection(terms["optional"]),
+                 "a search term cannot be both ignored and optional")
+    requirements(isinstance(terms["aliases"], dict) and terms["aliases"], "missing aliases")
+    phrases = {}
+    for equivalent, aliases in terms["aliases"].items():
+        requirements(re.fullmatch(r"[a-z0-9]+(?: [a-z0-9]+)*", equivalent)
+                     and isinstance(aliases, list) and aliases, f"invalid aliases for {equivalent}")
+        for alias in aliases:
+            requirements(isinstance(alias, str) and alias == alias.strip() and alias.isprintable(),
+                         f"invalid alias for {equivalent}")
+            key = tuple(_words(alias))
+            requirements(key and key not in phrases, f"invalid or repeated alias: {alias}")
+            phrases[key] = equivalent.split()
+    longest = max(map(len, phrases))
+    ignored = set(terms["ignore"])
+
+    def tokens(text):
+        words = _words(text)
+        i = 0
+        while i < len(words):
+            for n in range(min(longest, len(words) - i), 0, -1):
+                mapped = phrases.get(tuple(words[i:i + n]))
+                if mapped:
+                    yield from mapped
+                    i += n
+                    break
+            else:
+                if words[i] not in ignored:
+                    yield words[i]
+                i += 1
+    return tokens
+
+
+def _fields(row, labels):
+    # Higher weight for what the skill does than for where it is filed.
+    yield 18, row["name"]
+    for field in ("keywords", "software"):
+        for value in row.get(field, []):
+            yield 14, value
+    yield 10, row["description"]
+    for field in ("inputs", "outputs"):
+        for value in row.get(field, []):
+            yield 7, value
+    for field in ("requirements", "execution"):
+        for value in row.get(field, []):
+            yield 4, value
+    if row.get("license"):
+        yield 4, row["license"]
+    for slug in row.get("categories", []):
+        yield 3, slug
+        yield 3, labels.get(slug, "")
+    for tag in row["areas"] + row["kinds"]:
+        yield 2, tag
+
+
+def _ranker(query, labels, sources):
+    """Reward terms in one field, especially in the original order.
+
+    Keep scoring in sync with search.js. Optional words can improve a match
+    but cannot stand in for a missing scientific term.
+    """
+    terms = _search_terms()
+    tokens = _tokenizer(terms)
+    phrase = " ".join(tokens(query))
+    wanted = set(phrase.split())
+    required = wanted.difference(terms["optional"]) or wanted
+    literal = " ".join(_words(query))
+
+    def score(row):
+        if not literal:
+            return 0
+        if literal in (" ".join(_words(row["id"])), " ".join(_words(row["name"]))):
+            return 10000
+        if not required:
+            return 0
+        source = row["source"]
+        source_hit = literal in (" ".join(_words(source)), " ".join(_words(sources[source]["label"])))
+        hits = {}
+        # A full multi-word tool name embedded in a longer question.
+        name = list(tokens(row["name"]))
+        bonus = 18 if len(name) > 1 and wanted.issuperset(name) else 0
+        lead = 0
+        for weight, text in _fields(row, labels):
+            words = list(tokens(text))
+            for word in words:
+                if word in wanted:
+                    hits[word] = max(weight, hits.get(word, 0))
+            if len(wanted) > 1 and wanted.issubset(words):
+                intact = f" {phrase} " in " " + " ".join(words) + " "
+                bonus = max(bonus, weight if intact else weight // 2)
+                # The opening clause often names the main task, not a side use.
+                if text == row["description"]:
+                    lead = max(0, 9 - max(words.index(word) for word in wanted))
+        if not required.issubset(hits):
+            return 1 if source_hit else 0
+        return sum(hits.values()) + bonus + lead
+
+    return score
+
+
+def search(data, query="", area=None, kind=None, source=None, categories=None, limit=None):
+    """Return matching skills by relevance, then by stable source-qualified ID."""
+    if isinstance(categories, str):
         categories = [categories]
-    words = normalize(query).split()
-    for row in sorted(data["entries"], key=lambda item: item["id"]):
+    labels = getattr(data, "category_labels", data.get("categories", {}))
+    score = _ranker(query, labels, data["sources"]) if query.strip() else None
+    ranked = []
+    for row in data["entries"]:
         if ((area and area not in row["areas"]) or (kind and kind not in row["kinds"])
                 or (source and source != row["source"])
-                or any(category not in row.get("categories", []) for category in categories)):
+                or any(tag not in row.get("categories", []) for tag in categories or [])):
             continue
-        category_labels = getattr(data, "category_labels", data.get("categories", {}))
-        words_to_match = [row["id"], row["name"], row["description"], data["sources"][row["source"]]["label"],
-                          *row["areas"], *row["kinds"],
-                          *(AREAS[k] for k in row["areas"]), *(KINDS[k] for k in row["kinds"]),
-                          *row.get("categories", []),
-                          *(category_labels[k] for k in row.get("categories", [])
-                            if k in category_labels)]
-        haystack = normalize(" ".join(words_to_match)).replace("-", " ")
-        if all(word.replace("-", " ") in haystack for word in words):
-            yield with_source(data, row)
+        points = score(row) if score else 1
+        if points:
+            ranked.append((-points, row["id"], row))
+    for _, _, row in sorted(ranked)[:limit]:
+        yield with_source(data, row)
 
 
 def render_counts(data):
     counts = Counter(row["source"] for row in data["entries"])
-    lines = [BEGIN, "", "| Original source | Skills indexed | Source checked (UTC date) |",
+    lines = [BEGIN, "", "| Original source | Skills | Source checked (UTC date) |",
              "|---|---:|---|"]
     for sid, source in sorted(data["sources"].items()):
         lines.append(f"| [{source['label']}]({source['url']}) | {counts[sid]} "
@@ -196,7 +325,7 @@ def sync_readme(data, readme, write=False):
     new = old
     size_begin = "<!-- BEGIN CATALOGUE SIZE -->"
     size_end = "<!-- END CATALOGUE SIZE -->"
-    size = f"**{len(data['entries']):,} indexed skills · {len(data['sources']):,} sources**"
+    size = f"**{len(data['entries']):,} skills · {len(data['sources']):,} sources**"
     for begin, end, content in (
         (size_begin, size_end, "\n".join((size_begin, size, size_end))),
         (BEGIN, END, render_counts(data)),
@@ -284,6 +413,7 @@ def main(argv=None):
     find.add_argument("--kind", choices=sorted(KINDS))
     find.add_argument("--source")
     find.add_argument("--category", dest="categories", action="append")
+    find.add_argument("--limit", type=int, help="Return at most this many ranked results")
     show = sub.add_parser("show")
     show.add_argument("id")
     sub.add_parser("facets")
@@ -293,12 +423,13 @@ def main(argv=None):
     try:
         data = load_catalog(ROOT / "catalog.json")
         if args.command == "search":
+            requirements(args.limit is None or args.limit > 0, "limit must be positive")
             requirements(args.source is None or args.source in data["sources"], "unknown source")
             category_labels = getattr(data, "category_labels", data.get("categories", {}))
             for category in args.categories or []:
                 requirements(category in category_labels, f"unknown category: {category}")
             output = list(search(data, args.query, args.area, args.kind, args.source,
-                                 args.categories))
+                                 args.categories, args.limit))
         elif args.command == "show":
             output = next((with_source(data, row) for row in data["entries"]
                            if args.id == row["id"]), None)
@@ -309,6 +440,7 @@ def main(argv=None):
                       "sources": sorted(data["sources"])}
         else:
             from render_catalogue import sync_pages
+            _tokenizer(_search_terms())
             write = args.command == "sync-readme"
             sync_readme(data, ROOT / "README.md", write=write)
             sync_markdown_views(data, ROOT, write=write)

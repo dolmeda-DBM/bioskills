@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use BioSkills, please cite this software and the original tools and datasets used in your research."
+title: "BioSkills: a searchable catalogue of skills for biomedical research"
+type: software
+authors:
+  - family-names: "Olmeda Casadomé"
+    given-names: "David"
+    orcid: "https://orcid.org/0000-0001-5513-5621"
+repository-code: "https://github.com/dolmeda-DBM/bioskills"
+url: "https://dolmeda-dbm.github.io/bioskills/"
+license: MIT
+keywords:
+  - bioinformatics
+  - biomedical research
+  - microscopy
+  - literature search
+  - scientific writing

@@ -1,0 +1,214 @@
+/* Design follows the teal and coral outlines of the microscopy figure. */
+:root {
+  --ink: #132a3c;
+  --muted: #506575;
+  --teal: #006c66;
+  --line: #d7e1e4;
+  --navy: #071b2b;
+  --mint: #83efe1;
+  font: 100%/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  accent-color: var(--teal);
+}
+*, *::before, *::after { box-sizing: border-box }
+body, h1, h2, h3, p, dl, dd, fieldset, legend { margin: 0; padding: 0 }
+[hidden] { display: none !important }
+input, button, select { font: inherit; color: inherit; min-width: 0 }
+button, summary, select { cursor: pointer }
+button { padding: 0; border: 0; background: none; color: var(--teal); font-weight: 600 }
+a { color: var(--teal); text-underline-offset: .2em }
+a:hover, button:hover { text-decoration: underline; text-underline-offset: .2em }
+:focus-visible { outline: 3px solid #0074b0; outline-offset: 3px }
+.sr:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.wrap { width: min(1180px, 90%); margin-inline: auto }
+.masthead, nav, .brand, .examples, .toolbar, .links, #share, .tags, #selection {
+  display: flex;
+  align-items: center;
+}
+.masthead { min-height: 74px; justify-content: space-between }
+nav { gap: clamp(1rem, 3vw, 2rem); font-size: .94rem; font-weight: 600 }
+nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none }
+.masthead a { color: var(--ink) }
+.masthead a:hover { color: var(--teal) }
+.brand { gap: .45rem; font-weight: 740; font-size: 1.55rem; letter-spacing: -.05em }
+nav a span { margin-left: .3em }
+nav a:last-child span { color: var(--teal) }
+
+/* Keep the figure on the right, with a solid background under the search form. */
+.hero { position: relative; overflow: hidden; background: var(--navy); color: white }
+.micrograph {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: clamp(820px, 75%, 960px);
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  mask-image: linear-gradient(90deg, transparent 34%, #000 55%);
+}
+.intro { position: relative; width: min(61%, 680px); padding: 2rem 0 1.8rem }
+.metric { color: var(--mint); font-weight: 650; font-size: .82rem; letter-spacing: .11em; text-transform: uppercase }
+h1 { margin: .65rem 0 1.4rem; font: 500 clamp(2.65rem, 4.25vw, 3.9rem)/1.04 Georgia, 'Liberation Serif', serif; letter-spacing: -.035em }
+#search {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .35rem .35rem .35rem 1.1rem;
+  color: var(--ink);
+  background: white;
+  border-radius: .55rem;
+  box-shadow: 0 4px 20px #0001;
+}
+#search svg { color: var(--teal); flex: none }
+#query { background: white; border: 0; padding: .55rem 0; flex: 1; font-size: 1.08rem }
+#query::placeholder { color: var(--muted); opacity: 1 }
+#search:focus-within { outline: 3px solid var(--mint); outline-offset: 3px }
+#query:focus { outline: none }
+#search button, #more {
+  padding: .7rem 1.4rem;
+  border-radius: .33rem;
+  background: var(--teal);
+  color: white;
+}
+#search button:hover, #more:hover { background: #00524e; text-decoration: none }
+.examples { flex-wrap: wrap; gap: .25rem 1rem; margin-top: .65rem; font-size: .875rem; color: #b7cfd5 }
+.examples button { min-height: 32px; color: #fff; font-weight: 450; text-underline-offset: .23em; text-decoration: underline #6a929c }
+.examples button:hover { color: var(--mint); text-decoration-color: currentColor }
+.examples :focus-visible { outline-color: var(--mint) }
+.notice { padding: 3rem 0 }
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(245px, 26%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 4vw, 4rem);
+  margin-block: 2rem 3.5rem;
+}
+aside { min-width: 0; padding-right: clamp(1.25rem, 2.7vw, 2.5rem); border-right: 1px solid var(--line) }
+summary { display: flex; align-items: center; gap: .5rem; min-height: 40px; font-weight: 650; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary::after, .toggle::after {
+  content: "";
+  margin-left: .25rem;
+  width: .5rem;
+  height: .5rem;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: translateY(-2px) rotate(45deg);
+}
+details[open] > summary::after, .toggle[aria-expanded=true]::after { transform: translateY(2px) rotate(225deg) }
+#filters summary { font-size: 1.16rem }
+#filters summary::after { margin-left: auto; margin-right: .25rem }
+#filters[open] summary { margin-bottom: 1.2rem }
+#filters > label, legend { display: block; font-size: .98rem; font-weight: 650 }
+select {
+  display: block;
+  width: 100%;
+  padding: .55rem .6rem;
+  background: white;
+  border: 1px solid #98acb5;
+  border-radius: .35rem;
+  margin-block: .4rem 1.5rem;
+}
+fieldset { min-width: 0; border: none }
+fieldset p { font-size: .85rem; color: var(--muted); margin: .15rem 0 .4rem }
+#categories { max-height: 55vh; overflow-y: auto; padding: 0 .45rem; margin-inline: -.45rem; scroll-padding: .5rem }
+#categories label {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  cursor: pointer;
+  font-size: .91rem;
+  line-height: 1.4;
+  padding: .46rem 0;
+}
+#categories label:hover, #categories label:has(:checked) { color: var(--teal) }
+#categories label:has(:checked) { font-weight: 650 }
+#categories input { width: 1rem; height: 1rem; flex: none; margin: .16rem 0 0 }
+#categories span { margin-left: auto; font-size: .83rem; color: var(--muted); font-variant-numeric: tabular-nums }
+.toolbar { justify-content: space-between; gap: .75rem; flex-wrap: wrap }
+h2 { font-size: 1.55rem; letter-spacing: -.035em; scroll-margin-top: 1rem }
+#share { gap: .45rem; min-height: 40px; font-size: .91rem }
+#selection, .tags, .links { flex-wrap: wrap; gap: .5rem }
+#selection:not(:empty) { margin-top: .75rem }
+#selection button { font-size: .86rem; padding: .38rem .55rem; overflow-wrap: anywhere; text-align: left }
+#selection .chip { background: #e0f6f1; color: #04534d; border-radius: .3rem }
+#results { border-top: 2px solid var(--ink); margin-top: 1rem }
+article { position: relative; padding: 1.35rem 0 1rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere }
+h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.025em; scroll-margin-top: 1rem }
+article .source { color: var(--muted); font-size: .9rem; margin-top: .25rem }
+article p { margin: .65rem 0; max-width: 76ch }
+.tags span { padding: .22rem .5rem; background: #eff5f5; color: #284c53; border-radius: .25rem; font-size: .82rem }
+.links { margin-top: .5rem; gap: .3rem 1.25rem; font-size: .9rem }
+.links a, .links button { font-weight: 600; color: var(--teal); min-height: 40px; display: inline-flex; align-items: center }
+.links a { text-decoration: none }
+.links a:hover { text-decoration: underline }
+.toggle { gap: .45rem }
+dl {
+  flex: 1 0 100%;
+  display: grid;
+  grid-template-columns: minmax(6rem, max-content) 1fr;
+  gap: .5rem 1rem;
+  border-left: 3px solid #49b3a5;
+  padding: 1rem;
+  background: #f5f9fa;
+}
+dt { color: var(--muted) }
+dd { min-width: 0 }
+#more { display: block; margin: 1.5rem auto }
+footer { background: #f3f7f8; padding: 2rem 0; color: var(--muted); font-size: .9rem }
+footer p { max-width: 85ch; margin-bottom: .6rem }
+footer nav { flex-wrap: wrap; row-gap: 0 }
+#feedback:not(:empty) { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%); background: var(--navy); color: white; padding: .75rem 1rem; border-radius: .35rem; width: max-content; max-width: 90% }
+
+@media (max-width: 1050px) {
+  .micrograph { opacity: .8; mask-image: linear-gradient(90deg, transparent 49%, #000 77%) }
+  .intro { width: 67% }
+  .examples { gap: .2rem .75rem }
+}
+@media (max-width: 800px) {
+  .masthead { min-height: 64px }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-block: 1.25rem 2rem }
+  aside { border: 0; padding: 0 }
+  #filters { border-bottom: 1px solid var(--line); padding-bottom: .65rem }
+  #categories { max-height: 40vh }
+  #categories label { padding: .65rem 0 }
+  .intro { width: min(100%, 560px); padding-block: 1.8rem 1.2rem }
+  .micrograph { width: 100%; mask-image: linear-gradient(90deg, transparent 34%, #0009 75%, #000 100%); opacity: .6 }
+  .examples { text-shadow: 0 1px 5px #051120 }
+}
+@media (max-width: 560px) {
+  .wrap { width: 91% }
+  .brand { font-size: 1.22rem; gap: .25rem }
+  .brand svg { width: 28px }
+  .masthead nav { gap: .85rem; font-size: .82rem }
+  .masthead nav span { display: none }
+  h1 { font-size: clamp(1.95rem, 8.8vw, 2.7rem); line-height: 1.08; margin: .4rem 0 1.1rem }
+  .metric { font-size: .75rem }
+  .micrograph { opacity: .38 }
+  #search { padding-left: .75rem; gap: .45rem }
+  #query { font-size: 1rem }
+  #search svg { display: none }
+  #search button { padding: .64rem .87rem }
+  .examples { gap: 0 .65rem; font-size: .8rem }
+  .examples span { display: none }
+  h2 { font-size: 1.25rem }
+  #share { font-size: .83rem }
+  #results { margin-top: .75rem }
+  .links { gap: .35rem .9rem }
+  dl { display: block }
+  dd:not(:last-child) { margin-bottom: .6rem }
+}
+@media (max-width: 360px) {
+  .brand svg { display: none }
+  .masthead nav { gap: .58rem }
+  .masthead { flex-wrap: wrap }
+}

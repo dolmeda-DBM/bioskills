@@ -50,7 +50,10 @@ nav a, .index a { display: inline-block; padding: .2rem .45rem; }
 .group { margin: 1.5rem 0 2.25rem; }
 .group > h2 { scroll-margin-top: 1rem; }
 .card { border: 1px solid #cbd5e1; border-radius: .45rem; margin: .75rem 0; padding: .8rem 1rem; scroll-margin-top: 1rem; }
-.card h3 { font-size: 1.1rem; }
+.card h3 { font-size: 1.1rem; overflow-wrap: anywhere; }
+summary { cursor: pointer; color: #075985; }
+dt { font-weight: 600; }
+dd { margin: 0 0 .4rem; overflow-wrap: anywhere; }
 .card p { margin: .35rem 0 .6rem; }
 .meta { color: #52616b; font-size: .92rem; }
 .badge { background: #eef4f7; border-radius: 999px; display: inline-block; margin: .12rem .25rem .12rem 0; padding: .08rem .5rem; }
@@ -116,13 +119,22 @@ def _card(row, *, card_id, area_targets=None, category_labels=None):
         metadata.append(f"<span>Areas: {areas}</span>")
     if kinds:
         metadata.append(f"<span>Types: {kinds}</span>")
+    detail = []
+    for field in ("inputs", "outputs", "software", "execution", "requirements", "license", "keywords"):
+        if not row.get(field):
+            continue
+        label = "Skill licence" if field == "license" else field.title()
+        value = row[field] if field == "license" else "; ".join(row[field])
+        detail.append(f"<dt>{label}</dt><dd>{_text(value)}</dd>")
+    extra = ("<details><summary>Skill details</summary><dl>" + "".join(detail)
+             + "</dl></details>") if detail else ""
     references = _reference_links(row)
     if references:
         metadata.append(f"<span>{references}</span>")
     return (
         f'<article class="card" id="{_text(card_id)}">'
         f"<h3>{name}</h3>"
-        f"{description_html}"
+        f"{description_html}{extra}"
         f'<p class="meta">{"<br>".join(metadata)}</p>'
         "</article>"
     )

@@ -1,0 +1,68 @@
+"""Smoke tests for the downloadable skill and the static catalogue."""
+
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from urllib.parse import parse_qs, urlsplit
+
+import bioskills
+
+
+ROOT = bioskills.ROOT
+
+
+class SiteFiles(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.files = []
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if name in ("src", "href") and value and not urlsplit(value).scheme:
+                self.files.append(value)
+
+
+class DistributionTests(unittest.TestCase):
+    def test_minimal_installation(self):
+        with tempfile.TemporaryDirectory() as work:
+            folder = Path(work) / "bioskills"
+            folder.mkdir()
+            for filename in ("SKILL.md", "bioskills.py", "catalog.json",
+                             "categories.json", "search_terms.json"):
+                shutil.copyfile(ROOT / filename, folder / filename)
+            output = subprocess.check_output(
+                [sys.executable, "-I", str(folder / "bioskills.py"),
+                 "search", "proteomics databases", "--limit", "5"],
+                cwd=work, timeout=30,
+            )
+            self.assertIn("clawbio:pride-fetch", [row["id"] for row in json.loads(output)])
+
+    def test_static_site_files(self):
+        page = SiteFiles()
+        page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+        self.assertIn("site.js", page.files)
+        self.assertIn("search.js", page.files)
+        for link in page.files:
+            self.assertFalse(link.startswith("/"), link)
+            self.assertTrue((ROOT / urlsplit(link).path).exists(), link)
+        for filename in ("catalog.json", "categories.json", "search_terms.json"):
+            self.assertTrue((ROOT / filename).is_file())
+
+    def test_readme_search_links(self):
+        data = bioskills.load_catalog(ROOT / "catalog.json")
+        text = (ROOT / "README.md").read_text(encoding="utf-8")
+        links = re.findall(r"\(https://dolmeda-dbm\.github\.io/bioskills/#([^)]+)\)", text)
+        self.assertTrue(links)
+        for fragment in links:
+            with self.subTest(fragment=fragment):
+                args = parse_qs(fragment)
+                hits = list(bioskills.search(data, args.get("q", [""])[0],
+                                             categories=args.get("category"),
+                                             source=args.get("source", [None])[0], limit=1))
+                self.assertTrue(hits)
