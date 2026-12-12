@@ -125,6 +125,10 @@
 - **`segneuron-inference`** — Segment and reconstruct neurons from volume electron microscopy images. EM-Skills · [Original](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/segneuron-inference/SKILL.md)
 - **`suggest-em-annotations`** — Select electron microscopy subvolumes for expert annotation and review. EM-Skills · [Original](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/suggest-em-annotations/SKILL.md)
 
+## Fiji Skill (1)
+
+- **`fiji-skill`** — Segment microscopy images, measure regions of interest (ROIs) and process image batches using native Fiji/ImageJ commands or macros. Fiji Skill · [Original](https://github.com/YusukeKimata-Moo/fiji-skill/blob/00a7c7649234eb77d24ea125e44dbfd7420a3fb2/SKILL.md)
+
 ## K-Dense Scientific Agent Skills (151)
 
 - **`13c-metabolic-flux`** — Analyze isotope-tracing measurements for metabolic flux. K-Dense Scientific Agent Skills · [Original](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/13c-metabolic-flux/SKILL.md)

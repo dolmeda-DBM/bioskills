@@ -8,7 +8,7 @@ microscopy images, searching proteomics databases or reviewing the literature.
 Browse the catalogue on GitHub or search it with the **`bioskills` skill**.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**509 indexed skills · 14 sources**
+**510 indexed skills · 15 sources**
 <!-- END CATALOGUE SIZE -->
 
 ## How to install the skill
@@ -47,6 +47,7 @@ Follow the link to the original skill for details on its scope and use.
 | [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-11 |
 | [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-11 |
 | [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-11 |
+| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-12 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-11 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-11 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-11 |
@@ -56,7 +57,7 @@ Follow the link to the original skill for details on its scope and use.
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-11 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-11 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-11 |
-| **Total** | **509** | |
+| **Total** | **510** | |
 
 <!-- END SOURCE COUNTS -->
 

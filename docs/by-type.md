@@ -362,7 +362,7 @@ A skill can appear under more than one category.
 - **`wes-clinical-report-en`** — Analyze human genetic associations, linkage, or variant annotations. ClawBio · [Original](https://clawbio.ai/skills.html#wes-clinical-report-en)
 - **`wgs-prs`** — Analyze human genetic associations, linkage, or variant annotations. ClawBio · [Original](https://clawbio.ai/skills.html#wgs-prs)
 
-## Image analysis and microscopy (29)
+## Image analysis and microscopy (30)
 
 - **`analyze_lab_video_cell_behavior`** — Measure cells, tissue features, or other objects in images. LabClaw · [Original](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/analyze_lab_video_cell_behavior/SKILL.md)
 - **`blender-em-cutaway`** — Create Blender cutaway figures from electron microscopy volumes and existing meshes. EM-Skills · [Original](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
@@ -375,6 +375,7 @@ A skill can appear under more than one category.
 - **`discover-vem-datasets`** — Find public volume electron microscopy datasets and check their metadata. EM-Skills · [Original](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/discover-vem-datasets/SKILL.md)
 - **`egohos-segmentation`** — Measure cells, tissue features, or other objects in images. LabClaw · [Original](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/vision/egohos-segmentation/SKILL.md)
 - **`extract_experiment_data_from_video`** — See the original entry for a description. LabClaw · [Original](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/extract_experiment_data_from_video/SKILL.md)
+- **`fiji-skill`** — Segment microscopy images, measure regions of interest (ROIs) and process image batches using native Fiji/ImageJ commands or macros. Fiji Skill · [Original](https://github.com/YusukeKimata-Moo/fiji-skill/blob/00a7c7649234eb77d24ea125e44dbfd7420a3fb2/SKILL.md)
 - **`gel-annotation`** — Label bands and lanes in gel images. BenchAid · [Original](https://github.com/farnunglab/benchaid/blob/b5e9e7659f415ef09d151be3ce47a34d7e9f0c60/skills/gel-annotation/SKILL.md)
 - **`histolab`** — Measure cells, tissue features, or other objects in images. K-Dense Scientific Agent Skills · [Original](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/histolab/SKILL.md)
 - **`histolab`** — Measure cells, tissue features, or other objects in images. LabClaw · [Original](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/histolab/SKILL.md)

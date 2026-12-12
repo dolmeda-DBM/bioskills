@@ -70,6 +70,11 @@
       "label": "Bench to Paper Skills",
       "url": "https://github.com/javrodriguez/bench-to-paper-skills",
       "checked_at": "2026-12-11T18:21:44+00:00"
+    },
+    "fiji-skill": {
+      "label": "Fiji Skill",
+      "url": "https://github.com/YusukeKimata-Moo/fiji-skill",
+      "checked_at": "2026-12-12T05:51:07+00:00"
     }
   },
   "entries": [
@@ -9182,6 +9187,25 @@
         "https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/search-existing-modules/SKILL.md"
       ],
       "description": "Find reusable modules in the Nextflow Registry."
+    },
+    {
+      "id": "fiji-skill:fiji-skill",
+      "source": "fiji-skill",
+      "name": "fiji-skill",
+      "revision": "00a7c7649234eb77d24ea125e44dbfd7420a3fb2",
+      "areas": [
+        "imaging"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "microscopy"
+      ],
+      "references": [
+        "https://github.com/YusukeKimata-Moo/fiji-skill/blob/00a7c7649234eb77d24ea125e44dbfd7420a3fb2/SKILL.md"
+      ],
+      "description": "Segment microscopy images, measure regions of interest (ROIs) and process image batches using native Fiji/ImageJ commands or macros."
     }
   ]
 }
