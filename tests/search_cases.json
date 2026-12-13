@@ -48,5 +48,15 @@
   {"query":"Manuscript review", "expect":["k-dense:peer-review"], "top":5},
   {"query":"Peer review", "expect":["labclaw:peer-review"]},
   {"query":"Prepare a scientific poster with LaTeX", "expect":["k-dense:latex-posters"]},
-  {"query":"Which tools can I use for scientific visualisation?", "expect":["labclaw:scientific-visualization"]}
+  {"query":"Which tools can I use for scientific visualisation?", "expect":["labclaw:scientific-visualization"]},
+  {"query":"Word Track Changes", "expect":["academic-writing-skills:academic-writing-skills"]},
+  {"query":"response to reviewers", "expect":["academic-writing-skills:academic-writing-skills"]},
+  {"query":"citation audit", "expect":["academic-writing-skills:academic-writing-skills"]},
+  {"query":"review memo", "expect":["academic-writing-skills:paper-review"]},
+  {"query":"manuscript critique", "expect":["academic-writing-skills:paper-review"]},
+  {"query":"Tanimoto similarity", "expect":["nvidia-bionemo:nvmolkit-usage"]},
+  {"query":"cuEquivariance PyTorch", "expect":["nvidia-bionemo:cuequivariance-torch"]},
+  {"query":"OpenMM benchmark", "expect":["nvidia-bionemo:cupotential-benchmark"]},
+  {"query":"KERMT training monitor", "expect":["nvidia-bionemo:kermt-monitor"]},
+  {"query":"KERMT molecular embeddings", "expect":["nvidia-bionemo:kermt-embed"]}
 ]

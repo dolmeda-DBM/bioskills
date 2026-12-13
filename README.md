@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**510 skills · 15 sources**
+**529 skills · 16 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -38,6 +38,8 @@ offline without Python.
 | Where can I find published mass spectrometry datasets? | [Proteomics databases](https://dolmeda-dbm.github.io/bioskills/#category=proteomics&category=databases) |
 | How can I screen papers and document the search strategy? | [Literature screening](https://dolmeda-dbm.github.io/bioskills/#q=literature+screening) |
 | Can I draft a Methods section from a pipeline run manifest? | [Methods section](https://dolmeda-dbm.github.io/bioskills/#q=methods+section+pipeline+manifest) |
+| Can I revise a manuscript with tracked changes in Word? | [Word Track Changes](https://dolmeda-dbm.github.io/bioskills/#q=Word+Track+Changes) |
+| How can I assess a paper without rewriting it? | [Review memo](https://dolmeda-dbm.github.io/bioskills/#q=review+memo) |
 
 Search in English. The browser searches the downloaded catalogue
 on your device. **Copy search link** includes the query and filters in the
@@ -78,22 +80,23 @@ the source and the full ID before choosing one.
 
 | Original source | Skills | Source checked (UTC date) |
 |---|---:|---|
-| [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-12 |
-| [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 2 | 2026-12-12 |
-| [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-12 |
-| [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-12 |
-| [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-12 |
-| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-12 |
-| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-12 |
-| [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-12 |
-| [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-12 |
-| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 2 | 2026-12-12 |
-| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-12 |
-| [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-12 |
-| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-12 |
-| [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-12 |
-| [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-12 |
-| **Total** | **510** | |
+| [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 2 | 2026-12-13 |
+| [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-13 |
+| [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 2 | 2026-12-13 |
+| [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-13 |
+| [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-13 |
+| [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-13 |
+| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-13 |
+| [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
+| [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
+| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 19 | 2026-12-13 |
+| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
+| [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
+| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
+| [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
+| [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
+| **Total** | **529** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -101,6 +104,16 @@ Dates refer to source checks in UTC. GitHub links point to the revisions
 we checked. ClawBio links open the current catalogue; the stored checksum
 identifies the version of the directory we consulted. Coverage is selective.
 A source check confirms that a reference exists, not that the workflow runs.
+
+The [Academic Writing Skills](https://dolmeda-dbm.github.io/bioskills/#source=academic-writing-skills)
+filter shows the two English entries. Choose `academic-writing-skills` for
+drafting and revision or `paper-review` for a critique without edits by
+default. Translations are not counted as separate tools.
+
+The [NVIDIA BioNeMo](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-bionemo)
+selection covers library tools and KERMT, not the entire toolkit. Check
+**Details** for hardware requirements: inspecting a KERMT training log,
+for example, does not require the GPU used for training.
 
 [Anthropic’s bio-research plugin](plugins/bio-research.md) is listed
 separately. Its six skills and eleven MCP connectors are not included in

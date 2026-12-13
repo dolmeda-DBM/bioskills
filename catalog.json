@@ -4,77 +4,82 @@
     "anthropic-life-sciences": {
       "label": "Anthropic Life Sciences",
       "url": "https://github.com/anthropics/life-sciences",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "benchaid": {
       "label": "BenchAid",
       "url": "https://github.com/farnunglab/benchaid",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "clawbio": {
       "label": "ClawBio",
       "url": "https://clawbio.ai/skills.html",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "k-dense": {
       "label": "K-Dense Scientific Agent Skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "labclaw": {
       "label": "LabClaw",
       "url": "https://github.com/wu-yc/LabClaw",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "openai-life-science": {
       "label": "OpenAI Life Science Research",
       "url": "https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "scivisagentskills": {
       "label": "SciVisAgentSkills",
       "url": "https://github.com/KuangshiAi/SciVisAgentSkills",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:05+00:00"
     },
     "marciob-research-papers": {
       "label": "Research Papers by marciob",
       "url": "https://github.com/marciob/skill-research-papers",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "paper-search-pro": {
       "label": "Paper Search Pro",
       "url": "https://github.com/O0000-code/paper-search-pro",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "em-skills": {
       "label": "EM-Skills",
       "url": "https://github.com/yanchaoz/EM-Skills",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "paperjury": {
       "label": "PaperJury",
       "url": "https://github.com/Spark-To-Paper-Skills/paperjury",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "nvidia-bionemo": {
       "label": "NVIDIA BioNeMo Agent Toolkit",
       "url": "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "seqera-nextflow": {
       "label": "Seqera Nextflow Plugin",
       "url": "https://github.com/seqeralabs/nextflow-plugin",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "bench-to-paper": {
       "label": "Bench to Paper Skills",
       "url": "https://github.com/javrodriguez/bench-to-paper-skills",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
     },
     "fiji-skill": {
       "label": "Fiji Skill",
       "url": "https://github.com/YusukeKimata-Moo/fiji-skill",
-      "checked_at": "2026-12-12T07:32:02+00:00"
+      "checked_at": "2026-12-13T13:31:06+00:00"
+    },
+    "academic-writing-skills": {
+      "label": "Academic Writing Skills",
+      "url": "https://github.com/WenyuChiou/academic-writing-skills",
+      "checked_at": "2026-12-13T13:31:06+00:00"
     }
   },
   "entries": [
@@ -12930,7 +12935,8 @@
       "description": "Compare CPU and GPU outputs when adapting an existing genomics workflow to NVIDIA Parabricks.",
       "keywords": [
         "GPU acceleration",
-        "genomics workflow"
+        "genomics workflow",
+        "BioNeMo"
       ],
       "inputs": [
         "Existing workflow"
@@ -12941,7 +12947,10 @@
       "software": [
         "NVIDIA Parabricks"
       ],
-      "license": "CC-BY-4.0 (skill text)"
+      "license": "CC-BY-4.0 AND Apache-2.0",
+      "requirements": [
+        "NVIDIA GPU for accelerated runs"
+      ]
     },
     {
       "id": "nvidia-bionemo:parabricks",
@@ -12966,7 +12975,8 @@
       "keywords": [
         "GPU",
         "runtime checks",
-        "pbrun"
+        "pbrun",
+        "BioNeMo"
       ],
       "outputs": [
         "Command plan"
@@ -12974,7 +12984,10 @@
       "software": [
         "NVIDIA Parabricks"
       ],
-      "license": "CC-BY-4.0 (skill text)"
+      "license": "CC-BY-4.0 AND Apache-2.0",
+      "requirements": [
+        "GPU not needed for planning; NVIDIA GPU for Parabricks execution"
+      ]
     },
     {
       "id": "openai-life-science:bgee-skill",
@@ -14520,6 +14533,829 @@
         "Fiji or ImageJ for image processing"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "academic-writing-skills:academic-writing-skills",
+      "source": "academic-writing-skills",
+      "name": "academic-writing-skills",
+      "revision": "dda89236d43e40dbc47fb255a94cccee0b033e72",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/WenyuChiou/academic-writing-skills/blob/dda89236d43e40dbc47fb255a94cccee0b033e72/skills/academic-writing-skills/SKILL.md"
+      ],
+      "description": "Outline or revise a manuscript, check claims against the supplied evidence and align the abstract, supplements and responses to reviewers.",
+      "keywords": [
+        "academic writing",
+        "scientific writing",
+        "manuscript editing",
+        "Word Track Changes",
+        "citation audit",
+        "response to reviewers",
+        "rebuttal letter",
+        "proofreading",
+        "DOCX",
+        "LaTeX",
+        "Markdown",
+        "Wenyu Chiou"
+      ],
+      "inputs": [
+        "Draft or outline",
+        "Supporting sources and results",
+        "Reviewer comments, if applicable"
+      ],
+      "outputs": [
+        "Proposed edits",
+        "Citation checks",
+        "Tracked changes in Word documents when supported"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python for optional document checks",
+        "Script execution for Word write-back"
+      ],
+      "execution": [
+        "Host-dependent; optional local scripts"
+      ]
+    },
+    {
+      "id": "academic-writing-skills:paper-review",
+      "source": "academic-writing-skills",
+      "name": "paper-review",
+      "revision": "dda89236d43e40dbc47fb255a94cccee0b033e72",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/WenyuChiou/academic-writing-skills/blob/dda89236d43e40dbc47fb255a94cccee0b033e72/skills/paper-review/SKILL.md"
+      ],
+      "description": "Review a manuscript without editing it by default. Prioritise findings by location, check evidence and assess whether revisions address earlier comments.",
+      "keywords": [
+        "peer review",
+        "manuscript critique",
+        "review memo",
+        "paper review",
+        "revision assessment",
+        "reviewer comments",
+        "review without editing",
+        "Wenyu Chiou"
+      ],
+      "inputs": [
+        "Manuscript",
+        "Prior review comments, if available"
+      ],
+      "outputs": [
+        "Prioritised review memo",
+        "Unresolved issues by location"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "For manual installation, the matching English academic-writing-skills entry"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:nvmolkit-usage",
+      "source": "nvidia-bionemo",
+      "name": "nvmolkit-usage",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/nvmolkit-usage/SKILL.md"
+      ],
+      "description": "Work with RDKit molecules in nvMolKit to compute fingerprints, compare molecular similarity and cluster large collections on a GPU.",
+      "keywords": [
+        "cheminformatics",
+        "molecular fingerprints",
+        "Tanimoto similarity",
+        "Butina clustering",
+        "GPU acceleration",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "RDKit molecules"
+      ],
+      "outputs": [
+        "Fingerprints",
+        "Similarity scores",
+        "Clusters"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "nvMolKit",
+        "RDKit"
+      ],
+      "requirements": [
+        "NVIDIA GPU for CUDA operations"
+      ],
+      "execution": [
+        "GPU"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cuequivariance",
+      "source": "nvidia-bionemo",
+      "name": "cuequivariance",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "computational-tools",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cuequivariance/SKILL.md"
+      ],
+      "description": "Define symmetry groups and irreducible representations, then check equivariant tensor products against NumPy calculations.",
+      "keywords": [
+        "symmetry",
+        "irreps",
+        "equivariant tensor products",
+        "segmented polynomials",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Group representations",
+        "Tensor descriptors"
+      ],
+      "outputs": [
+        "Equivariant descriptors",
+        "Numerical checks"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuEquivariance",
+        "NumPy"
+      ],
+      "requirements": [
+        "Python 3.10+"
+      ],
+      "execution": [
+        "CPU reference calculations"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cuequivariance-jax",
+      "source": "nvidia-bionemo",
+      "name": "cuequivariance-jax",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "computational-tools",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cuequivariance-jax/SKILL.md"
+      ],
+      "description": "Implement equivariant polynomials and Flax NNX layers in JAX and check tensor layouts across CPU and CUDA implementations.",
+      "keywords": [
+        "equivariant neural networks",
+        "tensor layouts",
+        "Flax NNX",
+        "JAX",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Equivariant descriptors",
+        "JAX arrays"
+      ],
+      "outputs": [
+        "Polynomial evaluations",
+        "Layer outputs"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuEquivariance",
+        "JAX"
+      ],
+      "requirements": [
+        "Flax for NNX layers"
+      ],
+      "execution": [
+        "CPU or CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cuequivariance-torch",
+      "source": "nvidia-bionemo",
+      "name": "cuequivariance-torch",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "computational-tools",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cuequivariance-torch/SKILL.md"
+      ],
+      "description": "Compare PyTorch equivariant tensor products and graph neural network layers with CPU references to diagnose indexing, layout or gradient errors.",
+      "keywords": [
+        "PyTorch",
+        "equivariant GNN",
+        "tensor products",
+        "gradient checks",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Tensor descriptors",
+        "PyTorch tensors"
+      ],
+      "outputs": [
+        "Reference comparisons",
+        "Gradient checks"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuEquivariance",
+        "PyTorch"
+      ],
+      "execution": [
+        "CPU or CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cupotential-install",
+      "source": "nvidia-bionemo",
+      "name": "cupotential-install",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "physical-sciences",
+        "computational-tools",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cupotential/cupotential-install/SKILL.md"
+      ],
+      "description": "Check an OpenMM environment for cuPotential compatibility and diagnose plugin loading, driver or CUDA runtime problems.",
+      "keywords": [
+        "molecular dynamics",
+        "plugin installation",
+        "CUDA drivers",
+        "environment check",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Python environment"
+      ],
+      "outputs": [
+        "Plugin diagnostics",
+        "CUDA execution check"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuPotential",
+        "OpenMM"
+      ],
+      "requirements": [
+        "CUDA-capable GPU for native cuPotential execution"
+      ],
+      "execution": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cupotential-openmm",
+      "source": "nvidia-bionemo",
+      "name": "cupotential-openmm",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "physical-sciences",
+        "computational-tools",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cupotential/cupotential-openmm/SKILL.md"
+      ],
+      "description": "Adapt an OpenMM simulation for cuPotential while preserving the original force field and settings. Save or resume simulation checkpoints.",
+      "keywords": [
+        "molecular dynamics",
+        "NVT",
+        "NPT",
+        "restart",
+        "simulation checkpoints",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "OpenMM simulation and force field"
+      ],
+      "outputs": [
+        "Simulation results",
+        "Checkpoints"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuPotential",
+        "OpenMM"
+      ],
+      "requirements": [
+        "CUDA-capable GPU for native cuPotential execution"
+      ],
+      "execution": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cupotential-custom-potentials",
+      "source": "nvidia-bionemo",
+      "name": "cupotential-custom-potentials",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "physical-sciences",
+        "computational-tools",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cupotential/cupotential-custom-potentials/SKILL.md"
+      ],
+      "description": "Define custom pair interactions in the OpenMM expression interface and check whether cuPotential supports the requested energy derivatives.",
+      "keywords": [
+        "molecular dynamics",
+        "pair potentials",
+        "interaction energy",
+        "energy derivatives",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Pair energy expressions"
+      ],
+      "outputs": [
+        "Custom pair potentials",
+        "Derivative checks"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuPotential",
+        "OpenMM"
+      ],
+      "requirements": [
+        "CUDA-capable GPU for native cuPotential execution"
+      ],
+      "execution": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cupotential-validate",
+      "source": "nvidia-bionemo",
+      "name": "cupotential-validate",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "physical-sciences",
+        "computational-tools",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cupotential/cupotential-validate/SKILL.md"
+      ],
+      "description": "Compare forces and energies between cuPotential and OpenMM to distinguish numerical discrepancies from problems in the simulation.",
+      "keywords": [
+        "molecular dynamics",
+        "force validation",
+        "energy drift",
+        "finite differences",
+        "accuracy",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Reference and converted simulations"
+      ],
+      "outputs": [
+        "Energy and force comparisons"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuPotential",
+        "OpenMM"
+      ],
+      "requirements": [
+        "CUDA-capable GPU for native cuPotential execution"
+      ],
+      "execution": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:cupotential-benchmark",
+      "source": "nvidia-bionemo",
+      "name": "cupotential-benchmark",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "physical-sciences",
+        "computational-tools",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/cupotential/cupotential-benchmark/SKILL.md"
+      ],
+      "description": "Measure cuPotential performance against standard OpenMM under matched settings, separating startup costs from simulation throughput and checking accuracy.",
+      "keywords": [
+        "molecular dynamics",
+        "benchmark",
+        "simulation speedup",
+        "throughput",
+        "performance",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Molecular system",
+        "Simulation settings"
+      ],
+      "outputs": [
+        "Timings",
+        "Accuracy comparisons"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "cuPotential",
+        "OpenMM"
+      ],
+      "requirements": [
+        "CUDA-capable GPU for native cuPotential execution"
+      ],
+      "execution": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-setup",
+      "source": "nvidia-bionemo",
+      "name": "kermt-setup",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-setup/SKILL.md"
+      ],
+      "description": "Check the Docker and NVIDIA runtime environment for KERMT and verify GPU access from the model container.",
+      "keywords": [
+        "molecular machine learning",
+        "environment check",
+        "container setup",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Host environment"
+      ],
+      "outputs": [
+        "Container image",
+        "GPU readiness check"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-infer",
+      "source": "nvidia-bionemo",
+      "name": "kermt-infer",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-infer/SKILL.md"
+      ],
+      "description": "Estimate molecular properties from a SMILES table using a task-specific KERMT model. Predictions are not experimental measurements.",
+      "keywords": [
+        "molecular machine learning",
+        "molecular property prediction",
+        "SMILES",
+        "inference",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "SMILES CSV",
+        "Fine-tuned KERMT checkpoint"
+      ],
+      "outputs": [
+        "Predicted molecular properties"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-embed",
+      "source": "nvidia-bionemo",
+      "name": "kermt-embed",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-embed/SKILL.md"
+      ],
+      "description": "Extract molecular embeddings from a KERMT encoder and associate the resulting NumPy arrays with molecule identifiers and validity flags.",
+      "keywords": [
+        "molecular machine learning",
+        "molecular embeddings",
+        "feature extraction",
+        "SMILES",
+        "NumPy",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Molecular records",
+        "KERMT encoder checkpoint"
+      ],
+      "outputs": [
+        "Embedding arrays",
+        "Canonical SMILES",
+        "Validity flags"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-finetune",
+      "source": "nvidia-bionemo",
+      "name": "kermt-finetune",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-finetune/SKILL.md"
+      ],
+      "description": "Adapt a pretrained KERMT encoder to a labelled molecular dataset and produce a task-specific model checkpoint.",
+      "keywords": [
+        "molecular machine learning",
+        "fine tuning",
+        "supervised learning",
+        "labelled data",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Labelled CSV",
+        "Pretrained encoder"
+      ],
+      "outputs": [
+        "Fine-tuned checkpoint"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-continue-pretrain",
+      "source": "nvidia-bionemo",
+      "name": "kermt-continue-pretrain",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-continue-pretrain/SKILL.md"
+      ],
+      "description": "Continue KERMT pretraining on a molecular dataset from an existing checkpoint rather than initialising a new encoder.",
+      "keywords": [
+        "molecular machine learning",
+        "continued pretraining",
+        "transfer learning",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "KERMT checkpoint",
+        "Pretraining CSV"
+      ],
+      "outputs": [
+        "Updated model checkpoint"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-pretrain-scratch",
+      "source": "nvidia-bionemo",
+      "name": "kermt-pretrain-scratch",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-pretrain-scratch/SKILL.md"
+      ],
+      "description": "Build a vocabulary from a molecular dataset and pretrain a new KERMT model without a starting checkpoint.",
+      "keywords": [
+        "molecular machine learning",
+        "pretraining from scratch",
+        "vocabulary",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Molecular corpus"
+      ],
+      "outputs": [
+        "Vocabulary",
+        "Pretrained model checkpoint"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-add-cmim-pretrain",
+      "source": "nvidia-bionemo",
+      "name": "kermt-add-cmim-pretrain",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-add-cmim-pretrain/SKILL.md"
+      ],
+      "description": "Convert a GROVER encoder checkpoint to a hybrid KERMT model for continued pretraining with a contrastive objective.",
+      "keywords": [
+        "molecular machine learning",
+        "GROVER",
+        "cMIM",
+        "contrastive learning",
+        "hybrid pretraining",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "GROVER base checkpoint",
+        "Molecular corpus"
+      ],
+      "outputs": [
+        "Hybrid model checkpoint"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "NVIDIA Container Toolkit",
+        "CUDA-capable NVIDIA GPU"
+      ],
+      "execution": [
+        "GPU container"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:kermt-monitor",
+      "source": "nvidia-bionemo",
+      "name": "kermt-monitor",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/open-models-skills/kermt/kermt-monitor/SKILL.md"
+      ],
+      "description": "Read container status and training logs to report progress, epoch, step and validation loss for a detached KERMT run.",
+      "keywords": [
+        "molecular machine learning",
+        "training monitor",
+        "validation loss",
+        "training logs",
+        "BioNeMo"
+      ],
+      "inputs": [
+        "Run metadata",
+        "Training logs"
+      ],
+      "outputs": [
+        "Container status",
+        "Training progress"
+      ],
+      "license": "Apache-2.0",
+      "software": [
+        "KERMT",
+        "Docker"
+      ],
+      "requirements": [
+        "Docker",
+        "jq",
+        "No GPU needed for monitoring"
+      ],
+      "execution": [
+        "Local log inspection"
+      ]
     }
   ]
 }
