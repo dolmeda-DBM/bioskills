@@ -1,3 +1,4 @@
+from collections import Counter
 import copy
 from html import escape
 from html.parser import HTMLParser
@@ -76,10 +77,16 @@ class CatalogueTest(unittest.TestCase):
             bioskills.sync_markdown_views(self.data, root)
             source = (root / "docs" / "by-source.md").read_text()
             grouped = (root / "docs" / "by-type.md").read_text()
+            # A source table can list several entries in the same row.
+            counts = Counter()
+            grouped_counts = Counter()
             for row in self.data["entries"]:
                 for ref in row["references"]:
-                    self.assertEqual(source.count(f"({ref})"), 1)
-                    self.assertEqual(grouped.count(f"({ref})"), len(row["categories"]))
+                    counts[ref] += 1
+                    grouped_counts[ref] += len(row["categories"])
+            for ref, count in counts.items():
+                self.assertEqual(source.count(f"({ref})"), count)
+                self.assertEqual(grouped.count(f"({ref})"), grouped_counts[ref])
             (root / "docs" / "by-source.md").write_text("stale")
             with self.assertRaisesRegex(ValueError, "out of date"):
                 bioskills.sync_markdown_views(self.data, root)
@@ -110,6 +117,63 @@ class CatalogueTest(unittest.TestCase):
             path.write_text(json.dumps(extra))
             with self.assertRaisesRegex(ValueError, "entry fields"):
                 bioskills.load_catalog(path)
+
+    def test_bionemo_catalogue_coverage(self):
+        # NVIDIA Skill Catalog at the cited revision, grouped by source line.
+        revision = "f53daaafc9e6292a15a1c521f46f9bf76dc082ca"
+        rows = [r for r in self.data["entries"] if r["source"] == "nvidia-bionemo"]
+        self.assertEqual(len(rows), 52)
+        self.assertEqual({r["revision"] for r in rows}, {revision})
+        prefix = self.data["sources"]["nvidia-bionemo"]["url"] + "/blob/" + revision + "/"
+        expected = {
+            43: {"protein-binder-design", "complexa-binder-design"},
+            44: {"drug-discovery-pipeline"},
+            45: {"msa-structure-prediction-pipeline"},
+            46: {"boltz2-nim"},
+            47: {"diffdock-nim"},
+            48: {"evo2-nim"},
+            49: {"genmol-nim"},
+            50: {"molmim-nim"},
+            51: {"msa-search-nim"},
+            52: {"openfold2-nim"},
+            53: {"openfold3-nim"},
+            54: {"proteinmpnn-nim"},
+            55: {"rfd4-proteina-nim"},
+            56: {"rfdiffusion-nim"},
+            57: {
+                "rfd4-proteina-setup", "rfd4-proteina-annotated-cif", "rfd4-proteina-generate",
+                "rfd4-proteina-search", "rfd4-proteina-evaluate", "rfd4-proteina-autoresearch",
+                "rfd4-proteina-commitment-curves", "rfd4-proteina-campaign",
+                "rfd4-proteina-package"
+            },
+            58: {
+                "complexa-setup", "complexa-target", "complexa-design", "complexa-sweep",
+                "complexa-evaluate-pdbs"
+            },
+            59: {
+                "kermt-setup", "kermt-infer", "kermt-embed", "kermt-finetune",
+                "kermt-continue-pretrain", "kermt-pretrain-scratch", "kermt-add-cmim-pretrain",
+                "kermt-monitor"
+            },
+            60: {"codonfm-setup", "codonfm-embed", "codonfm-score", "codonfm-finetune"},
+            61: {"parabricks", "genomics-workflow-acceleration"},
+            62: {"nvmolkit-usage"},
+            63: {"cuequivariance", "cuequivariance-jax", "cuequivariance-torch"},
+            64: {
+                "cupotential-install", "cupotential-openmm", "cupotential-custom-potentials",
+                "cupotential-validate", "cupotential-benchmark"
+            },
+        }
+        lines = {name: line for line, names in expected.items() for name in names}
+        self.assertEqual({row["name"] for row in rows}, set(lines))
+        for row in rows:
+            self.assertEqual(len(row["references"]), 1)
+            ref = row["references"][0]
+            name = row["name"]
+            if ref.startswith(prefix + "README.md?"):
+                self.assertEqual(ref, prefix + "README.md?plain=1#L" + str(lines[name]))
+            else:
+                self.assertTrue(ref.endswith("/" + name + "/SKILL.md"))
 
     def test_scientific_metadata(self):
         for row in self.data["entries"]:

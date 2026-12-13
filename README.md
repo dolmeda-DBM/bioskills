@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**529 skills · 16 sources**
+**562 skills · 16 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -90,13 +90,13 @@ the source and the full ID before choosing one.
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-13 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
-| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 19 | 2026-12-13 |
+| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
-| **Total** | **529** | |
+| **Total** | **562** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -111,9 +111,10 @@ drafting and revision or `paper-review` for a critique without edits by
 default. Translations are not counted as separate tools.
 
 The [NVIDIA BioNeMo](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-bionemo)
-selection covers library tools and KERMT, not the entire toolkit. Check
-**Details** for hardware requirements: inspecting a KERMT training log,
-for example, does not require the GPU used for training.
+filter covers all 52 entries in the [official Skill Catalog](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md#skill-catalog):
+11 library skills, 26 open-model skills, 13 NIM skills and 2 workflows.
+Each name has its own record, even when NVIDIA lists several names in one
+table row. Copies distributed with plugins do not count as additional skills.
 
 [Anthropic’s bio-research plugin](plugins/bio-research.md) is listed
 separately. Its six skills and eleven MCP connectors are not included in

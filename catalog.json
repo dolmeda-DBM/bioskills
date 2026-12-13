@@ -59,7 +59,7 @@
     "nvidia-bionemo": {
       "label": "NVIDIA BioNeMo Agent Toolkit",
       "url": "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit",
-      "checked_at": "2026-12-13T13:31:06+00:00"
+      "checked_at": "2026-12-13T13:44:23+00:00"
     },
     "seqera-nextflow": {
       "label": "Seqera Nextflow Plugin",
@@ -15355,6 +15355,757 @@
       ],
       "execution": [
         "Local log inspection"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:protein-binder-design",
+      "source": "nvidia-bionemo",
+      "name": "protein-binder-design",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L43"
+      ],
+      "description": "NVIDIA lists this as the NIM edition of its protein binder design workflow, distinct from the Proteina-Complexa edition.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Workflow",
+        "Protein Binder Design",
+        "NIM edition",
+        "protein modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-binder-design",
+      "source": "nvidia-bionemo",
+      "name": "complexa-binder-design",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L43"
+      ],
+      "description": "The Proteina-Complexa edition of the BioNeMo protein binder design workflow, listed separately from the NIM edition.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Workflow",
+        "Protein Binder Design",
+        "Proteina-Complexa",
+        "protein modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:drug-discovery-pipeline",
+      "source": "nvidia-bionemo",
+      "name": "drug-discovery-pipeline",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L44"
+      ],
+      "description": "BioNeMo’s virtual screening workflow spans computational chemistry and predicted molecular interactions. It is a composite entry, not a single model.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "Generative Virtual Screening workflow",
+        "virtual screening",
+        "computational chemistry"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:msa-structure-prediction-pipeline",
+      "source": "nvidia-bionemo",
+      "name": "msa-structure-prediction-pipeline",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L45"
+      ],
+      "description": "This composite BioNeMo entry covers multiple sequence alignment and protein structure prediction. NVIDIA lists the individual services separately.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "MSA-enabled protein structure prediction workflow",
+        "MSA",
+        "protein structure prediction"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:boltz2-nim",
+      "source": "nvidia-bionemo",
+      "name": "boltz2-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L46"
+      ],
+      "description": "Boltz-2 is the BioNeMo NIM entry for predicted biomolecular structures and binding affinities, not experimental affinity measurements.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "Boltz-2",
+        "Boltz2",
+        "structure prediction",
+        "binding affinity"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:diffdock-nim",
+      "source": "nvidia-bionemo",
+      "name": "diffdock-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L47"
+      ],
+      "description": "DiffDock represents molecular docking in the NIM catalogue. Its predictions concern the spatial pose of a small molecule.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "DiffDock",
+        "molecular docking",
+        "binding pose"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:evo2-nim",
+      "source": "nvidia-bionemo",
+      "name": "evo2-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L48"
+      ],
+      "description": "Evo 2 is a DNA language model. Its BioNeMo entry covers generative genomics and computational variant scores.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "Evo 2",
+        "Evo2",
+        "DNA language model",
+        "genomics"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:genmol-nim",
+      "source": "nvidia-bionemo",
+      "name": "genmol-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L49"
+      ],
+      "description": "The GenMol entry covers generative modelling of small molecules and molecular scaffolds in computational chemistry.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "GenMol",
+        "small molecules",
+        "generative chemistry"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:molmim-nim",
+      "source": "nvidia-bionemo",
+      "name": "molmim-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L50"
+      ],
+      "description": "MolMIM represents small molecules in a latent space. NVIDIA groups this service with its generative chemistry models.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "MolMIM",
+        "latent space",
+        "molecular representations"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:msa-search-nim",
+      "source": "nvidia-bionemo",
+      "name": "msa-search-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L51"
+      ],
+      "description": "MSA-Search is the ColabFold-based multiple sequence alignment entry in the BioNeMo NIM catalogue.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "MSA-Search",
+        "ColabFold",
+        "multiple sequence alignment"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:openfold2-nim",
+      "source": "nvidia-bionemo",
+      "name": "openfold2-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L52"
+      ],
+      "description": "OpenFold2 covers predicted structures of individual protein chains, in contrast to the separate OpenFold3 entry for complexes.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "OpenFold2",
+        "OpenFold 2",
+        "monomer",
+        "protein folding"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:openfold3-nim",
+      "source": "nvidia-bionemo",
+      "name": "openfold3-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L53"
+      ],
+      "description": "OpenFold3 covers structural predictions for biomolecular complexes. The catalogue distinguishes this service from the composite MSA workflow.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "OpenFold3",
+        "OpenFold 3",
+        "biomolecular complexes"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:proteinmpnn-nim",
+      "source": "nvidia-bionemo",
+      "name": "proteinmpnn-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L54"
+      ],
+      "description": "ProteinMPNN is the inverse folding model in the BioNeMo NIM collection. Its subject is the relationship between protein sequence and structure.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "ProteinMPNN",
+        "inverse folding",
+        "protein modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-nim",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L55"
+      ],
+      "description": "This is the NIM edition of RFD4-Proteina, a generative protein model. The open-model collection has separate entries.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "RFD4-Proteina",
+        "RFD4",
+        "generative protein model"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfdiffusion-nim",
+      "source": "nvidia-bionemo",
+      "name": "rfdiffusion-nim",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L56"
+      ],
+      "description": "RFdiffusion is the diffusion-based protein modelling entry in the BioNeMo NIM catalogue.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "NIM",
+        "RFdiffusion",
+        "diffusion models",
+        "protein modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-setup",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-setup",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "The environment and software dependencies of the open RFD4-Proteina model are the subject of this entry.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "model environment"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-annotated-cif",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-annotated-cif",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-preparation-qc",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "This RFD4-Proteina entry concerns structural annotations in crystallographic information files (CIF).",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "CIF",
+        "structural annotations"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-generate",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-generate",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "The RFD4-Proteina open-model collection lists generative protein modelling separately from model evaluation.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "generative modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-search",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-search",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "This RFD4-Proteina entry is about model search, not bibliographic search or retrieval from a structural database.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "model search"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-evaluate",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-evaluate",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "Model evaluation is the focus of this RFD4-Proteina entry. Computational assessments are distinct from experimental validation.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "model evaluation"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-autoresearch",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-autoresearch",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "NVIDIA groups the AutoResearch component with the open RFD4-Proteina model rather than its NIM service.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "AutoResearch"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-commitment-curves",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-commitment-curves",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "This entry documents commitment curves within the open RFD4-Proteina model family.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "commitment curves"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-campaign",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-campaign",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "The campaign record concerns the organisation and tracking of RFD4-Proteina computational studies.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "campaign tracking"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:rfd4-proteina-package",
+      "source": "nvidia-bionemo",
+      "name": "rfd4-proteina-package",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-management",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57"
+      ],
+      "description": "This entry covers packaging and delivery of RFD4-Proteina study outputs, rather than model installation.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "RFD4-Proteina",
+        "results packaging"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-setup",
+      "source": "nvidia-bionemo",
+      "name": "complexa-setup",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L58"
+      ],
+      "description": "The Proteina-Complexa software environment is listed separately from the scientific modelling components.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "Proteina-Complexa",
+        "software environment"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-target",
+      "source": "nvidia-bionemo",
+      "name": "complexa-target",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-preparation-qc",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L58"
+      ],
+      "description": "This Proteina-Complexa entry concerns the representation of molecular targets in the model.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "Proteina-Complexa",
+        "target representation"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-design",
+      "source": "nvidia-bionemo",
+      "name": "complexa-design",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L58"
+      ],
+      "description": "The design component of Proteina-Complexa belongs to the open-model family for computational protein modelling.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "Proteina-Complexa",
+        "protein modelling"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-sweep",
+      "source": "nvidia-bionemo",
+      "name": "complexa-sweep",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L58"
+      ],
+      "description": "NVIDIA lists parameter sweeps as a distinct component of the Proteina-Complexa open-model collection.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "Proteina-Complexa",
+        "parameter sweeps"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:complexa-evaluate-pdbs",
+      "source": "nvidia-bionemo",
+      "name": "complexa-evaluate-pdbs",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-preparation-qc",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L58"
+      ],
+      "description": "This Proteina-Complexa entry concerns computational evaluation of structural models in PDB format.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "Proteina-Complexa",
+        "PDB",
+        "structure evaluation"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:codonfm-setup",
+      "source": "nvidia-bionemo",
+      "name": "codonfm-setup",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "genomics"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L60"
+      ],
+      "description": "The CodonFM environment entry covers the open codon model family and its public Encodon checkpoints.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "CodonFM",
+        "Encodon",
+        "model environment"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:codonfm-embed",
+      "source": "nvidia-bionemo",
+      "name": "codonfm-embed",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L60"
+      ],
+      "description": "CodonFM embeddings provide numerical representations of coding sequences. This entry is distinct from the variant scoring record.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "CodonFM",
+        "Encodon",
+        "coding sequence embeddings"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:codonfm-score",
+      "source": "nvidia-bionemo",
+      "name": "codonfm-score",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L60"
+      ],
+      "description": "The CodonFM scoring entry describes masked-codon variant scores. These predictions are not clinical classifications.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "CodonFM",
+        "masked codons",
+        "variant scores"
+      ]
+    },
+    {
+      "id": "nvidia-bionemo:codonfm-finetune",
+      "source": "nvidia-bionemo",
+      "name": "codonfm-finetune",
+      "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L60"
+      ],
+      "description": "This entry covers supervised adaptation of CodonFM models to labelled datasets rather than extraction of fixed embeddings.",
+      "keywords": [
+        "NVIDIA BioNeMo",
+        "Open model",
+        "CodonFM",
+        "supervised learning",
+        "model adaptation"
       ]
     }
   ]

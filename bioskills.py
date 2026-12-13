@@ -135,13 +135,19 @@ def load_catalog(path):
         if source_url.startswith("https://github.com/"):
             repo = "/".join(urlsplit(source_url).path.strip("/").split("/")[:2])
             prefix = f"https://github.com/{repo}/blob/{row['revision']}/"
-            requirements(all(ref.startswith(prefix) and (
-                                 ref.endswith(f"/{name}/SKILL.md")
-                                 or (name == repo.split("/")[-1] and ref == prefix + "SKILL.md")
-                             )
-                             and re.fullmatch(r"[A-Za-z0-9_./-]+", ref[len(prefix):])
-                             and ".." not in ref[len(prefix):].split("/")
-                             for ref in refs), f"unbound Git reference: {key}")
+            if (sid == "nvidia-bionemo" and repo == "NVIDIA-BioNeMo/bionemo-agent-toolkit"
+                    and len(refs) == 1 and refs[0].startswith(prefix + "README.md?")):
+                requirements(re.fullmatch(r"README[.]md[?]plain=1#L[1-9][0-9]*",
+                                          refs[0][len(prefix):]),
+                             f"unbound Git reference: {key}")
+            else:
+                requirements(all(ref.startswith(prefix) and (
+                                     ref.endswith(f"/{name}/SKILL.md")
+                                     or (name == repo.split("/")[-1] and ref == prefix + "SKILL.md")
+                                 )
+                                 and re.fullmatch(r"[A-Za-z0-9_./-]+", ref[len(prefix):])
+                                 and ".." not in ref[len(prefix):].split("/")
+                                 for ref in refs), f"unbound Git reference: {key}")
         else:
             requirements(refs == [source_url + "#" + name], f"unbound catalogue reference: {key}")
         for field, values in (("areas", AREAS), ("kinds", KINDS)):
