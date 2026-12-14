@@ -6,6 +6,7 @@ an already-loaded catalogue so callers can keep validation and provenance in
 ``bioskills.py``.
 """
 
+from base64 import b64encode
 from collections import defaultdict
 from html import escape
 from pathlib import Path
@@ -44,13 +45,14 @@ _AREA_LABELS = {
 
 _CSS = """
 :root { color-scheme: light; font-family: system-ui, sans-serif; line-height: 1.5; }
-body { color: #17202a; background: #fff; margin: 0; }
+body { color: #17212a; background: #fff; margin: 0; }
 header, main, footer { max-width: 72rem; margin: 0 auto; padding: 1rem; }
 header { border-bottom: 1px solid #ccd5dc; }
 h1 { margin: 0 0 .35rem; font-size: clamp(1.6rem, 3vw, 2.3rem); }
 h2 { margin-top: 2rem; border-bottom: 2px solid #ccd5dc; padding-bottom: .25rem; }
 h3 { margin-bottom: .25rem; }
-a { color: #075985; }
+a { color: #216b68; }
+a:hover { color: #922f35; }
 a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 nav ul, .index, .areas { display: flex; flex-wrap: wrap; gap: .45rem .9rem; list-style: none; padding: 0; }
 nav a, .index a { display: inline-block; padding: .2rem .45rem; }
@@ -59,7 +61,7 @@ nav a, .index a { display: inline-block; padding: .2rem .45rem; }
 .group > h2 { scroll-margin-top: 1rem; }
 .card { border: 1px solid #cbd5e1; border-radius: .45rem; margin: .75rem 0; padding: .8rem 1rem; scroll-margin-top: 1rem; }
 .card h3 { font-size: 1.1rem; overflow-wrap: anywhere; }
-summary { cursor: pointer; color: #075985; }
+summary { cursor: pointer; color: #216b68; }
 dt { font-weight: 600; }
 dd { margin: 0 0 .4rem; overflow-wrap: anywhere; }
 .card p { margin: .35rem 0 .6rem; }
@@ -159,6 +161,12 @@ def _card(row, *, card_id, area_targets=None, category_labels=None):
     )
 
 
+def _svg_uri(filename):
+    """Keep branding available when a single HTML file is saved offline."""
+    svg = (Path(__file__).parent / "assets" / filename).read_bytes()
+    return "data:image/svg+xml;base64," + b64encode(svg).decode("ascii")
+
+
 def _page(title, intro, contents):
     """Build a complete standalone HTML document with inline styling only."""
     return f'''<!doctype html>
@@ -167,11 +175,13 @@ def _page(title, intro, contents):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{_text(title)}</title>
+<link rel="icon" type="image/svg+xml" href="{_svg_uri('favicon.svg')}">
 <style>{_CSS}</style>
 </head>
 <body>
 <header>
-<h1>{_text(title)}</h1>
+<img src="{_svg_uri('bioskills.svg')}" width="182" alt="BioSkills">
+<h1>{_text(title.removeprefix('BioSkills ').capitalize())}</h1>
 <p class="summary">{_text(intro)}</p>
 <p role="note"><strong>Disclaimer.</strong> {_text(DISCLAIMER)}</p>
 <nav aria-label="Catalogue views">

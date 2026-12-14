@@ -1,5 +1,6 @@
 """Smoke tests for the downloadable skill and the static catalogue."""
 
+from base64 import b64encode
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -40,6 +41,20 @@ class DistributionTests(unittest.TestCase):
             with self.subTest(file=file):
                 text = " ".join((ROOT / file).read_text(encoding="utf-8").split())
                 self.assertEqual(text.count(DISCLAIMER), 1)
+
+    def test_catalogue_branding(self):
+        site = (ROOT / "index.html").read_text(encoding="utf-8")
+        logo = (ROOT / "assets/bioskills.svg").read_text(encoding="utf-8")
+        self.assertIn('fill="#17212a"', logo)
+        self.assertIn('Bio<tspan fill="#922f35">Skills</tspan>', logo)
+        for file in ("README.md", "docs/by-source.md", "docs/by-type.md"):
+            self.assertIn('assets/bioskills.svg"', (ROOT / file).read_text(encoding="utf-8"))
+        for filename in ("bioskills.svg", "favicon.svg"):
+            self.assertIn(f'"assets/{filename}"', site)
+            svg = (ROOT / "assets" / filename).read_bytes()
+            embedded = "data:image/svg+xml;base64," + b64encode(svg).decode("ascii")
+            for view in ("by-source.html", "by-type.html"):
+                self.assertIn(embedded, (ROOT / "docs" / view).read_text(encoding="utf-8"))
 
     def test_minimal_installation(self):
         with tempfile.TemporaryDirectory() as work:

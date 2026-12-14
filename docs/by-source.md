@@ -1,3 +1,5 @@
+<img src="../assets/bioskills.svg" alt="BioSkills" width="182">
+
 # Browse by source
 
 [By category](by-type.md) · [Home](../README.md)

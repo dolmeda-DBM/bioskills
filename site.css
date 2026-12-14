@@ -1,8 +1,9 @@
-/* Design follows the teal and coral outlines of the microscopy figure. */
+/* Shared BioSkills wordmark and catalogue palette. */
 :root {
-  --ink: #132a3c;
+  --ink: #17212a;
+  --garnet: #922f35;
   --muted: #506575;
-  --teal: #006c66;
+  --teal: #216b68;
   --line: #d7e1e4;
   --navy: #071b2b;
   --mint: #83efe1;
@@ -37,8 +38,8 @@ a:hover, button:hover { text-decoration: underline; text-underline-offset: .2em 
 nav { gap: clamp(1rem, 3vw, 2rem); font-size: .94rem; font-weight: 600 }
 nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none }
 .masthead a { color: var(--ink) }
-.masthead a:hover { color: var(--teal) }
-.brand { gap: .45rem; font-weight: 740; font-size: 1.55rem; letter-spacing: -.05em }
+.masthead a:hover { color: var(--garnet) }
+.brand img { display: block; width: clamp(100px, 44vw - 42px, 182px); height: auto }
 nav a span { margin-left: .3em }
 nav a:last-child span { color: var(--teal) }
 
@@ -192,8 +193,6 @@ footer nav { flex-wrap: wrap; row-gap: 0 }
 }
 @media (max-width: 560px) {
   .wrap { width: 91% }
-  .brand { font-size: 1.22rem; gap: .25rem }
-  .brand svg { width: 28px }
   .masthead nav { gap: .85rem; font-size: .82rem }
   .masthead nav span { display: none }
   h1 { font-size: clamp(1.95rem, 8.8vw, 2.7rem); line-height: 1.08; margin: .4rem 0 1.1rem }
@@ -213,7 +212,6 @@ footer nav { flex-wrap: wrap; row-gap: 0 }
   dd:not(:last-child) { margin-bottom: .6rem }
 }
 @media (max-width: 360px) {
-  .brand svg { display: none }
   .masthead nav { gap: .58rem }
   .masthead { flex-wrap: wrap }
 }

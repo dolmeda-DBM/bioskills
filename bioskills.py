@@ -377,7 +377,8 @@ def sync_markdown_views(data, root, write=False):
         other = "type" if view == "source" else "source"
         view_label = "category" if view == "type" else view
         other_label = "category" if other == "type" else other
-        lines = [f"# Browse by {view_label}", "",
+        lines = ['<img src="../assets/bioskills.svg" alt="BioSkills" width="182">', "",
+                 f"# Browse by {view_label}", "",
                  f"[By {other_label}](by-{other}.md) · [Home](../README.md)", "",
                  f"> **Disclaimer.** {DISCLAIMER}", ""]
         if view == "type":
