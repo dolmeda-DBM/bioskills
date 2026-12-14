@@ -1,5 +1,3 @@
-<h1><img src="assets/bioskills.svg" alt="BioSkills" width="250"></h1>
-
 ![BioSkills — illustrative microscopy segmentation, UMAP and gene expression heatmap](assets/bioskills-microscopy-banner.webp)
 
 BioSkills helps researchers find agent skills for bioinformatics, microscopy,

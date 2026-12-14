@@ -47,7 +47,10 @@ class DistributionTests(unittest.TestCase):
         logo = (ROOT / "assets/bioskills.svg").read_text(encoding="utf-8")
         self.assertIn('fill="#17212a"', logo)
         self.assertIn('Bio<tspan fill="#922f35">Skills</tspan>', logo)
-        for file in ("README.md", "docs/by-source.md", "docs/by-type.md"):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("assets/bioskills-microscopy-banner.webp", readme.splitlines()[0])
+        self.assertNotIn("assets/bioskills.svg", readme)
+        for file in ("docs/by-source.md", "docs/by-type.md"):
             self.assertIn('assets/bioskills.svg"', (ROOT / file).read_text(encoding="utf-8"))
         for filename in ("bioskills.svg", "favicon.svg"):
             self.assertIn(f'"assets/{filename}"', site)
