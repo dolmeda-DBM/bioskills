@@ -16,7 +16,9 @@ Use public examples, not patient data, private files or unpublished results.
    instructions or code.
 2. In `catalog.json`, use the stable ID `source:name` and keep references
    tied to the source. For GitHub, use the full commit SHA and link directly
-   to the skill’s `SKILL.md` at that revision. For BioNeMo catalogue citations,
+   to the skill’s `SKILL.md` at that revision. For an MCP server without a
+   skill file, use the repository name, the `mcp-server` kind and the pinned
+   root `README.md`. For BioNeMo catalogue citations,
    cite the line in NVIDIA’s official Skill Catalog containing the exact name
    at that commit. Several records may cite the same row. When updating,
    check the names and line numbers against the new revision and update

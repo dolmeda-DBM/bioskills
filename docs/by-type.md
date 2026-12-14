@@ -2,7 +2,7 @@
 
 [By source](by-source.md) · [Home](../README.md)
 
-A skill can appear under more than one category.
+An entry can appear under more than one category.
 
 ## Chemistry and cheminformatics (32)
 
@@ -533,7 +533,7 @@ A skill can appear under more than one category.
 - **`wes-clinical-report-en`** — Compile an English-language clinical report in PDF format from whole-exome sequencing results. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wes-clinical-report-en)
 - **`wgs-prs`** — Calculate polygenic risk scores from whole-genome reads or existing variant calls. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wgs-prs)
 
-## Image analysis and microscopy (27)
+## Image analysis and microscopy (28)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
 - **`bootstrap-em-segmentation`** — Adapt a neuron segmentation workflow to a new volume electron microscopy dataset with targeted expert annotations. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/bootstrap-em-segmentation/SKILL.md)
@@ -548,6 +548,7 @@ A skill can appear under more than one category.
 - **`histolab`** — Generate tissue masks, sample histology tiles and normalise H&E staining across whole slides. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/histolab/SKILL.md)
 - **`histolab`** — Detect tissue and extract image tiles from whole-slide histology scans. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/histolab/SKILL.md)
 - **`mitonet-inference`** — Segment mitochondria in electron micrographs and distinguish individual mitochondria in 3D with MitoNet. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/mitonet-inference/SKILL.md)
+- **`napari-mcp`** — MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots. Royer Lab napari-mcp · [Repository](https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md)
 - **`napari-viz`** — Inspect multichannel microscopy images and render image stacks, labelled regions and surfaces in napari. SciVisAgentSkills · [Repository](https://github.com/KuangshiAi/SciVisAgentSkills/blob/f1a89ca95db4e9b8926b0577b5fc801b24c16faf/napari-viz/SKILL.md)
 - **`nv-reason-pathwsi`** — Query a pathology model on one histology tile or patch in PNG or JPEG format. It does not accept a whole-slide file or provide a diagnosis. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-reason-pathwsi/SKILL.md)
 - **`omero-integration`** — Inspect image metadata, tables, annotations and regions of interest on OMERO servers. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/omero-integration/SKILL.md)
@@ -1130,7 +1131,7 @@ A skill can appear under more than one category.
 - **`hot3d`** — Explore multiview recordings of hand movements and object interactions in HOT3D. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/vision/hot3d/SKILL.md)
 - **`protocol_video_matching`** — Comparison of protocols with video; scope inferred from the skill name. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/protocol_video_matching/SKILL.md)
 
-## Visualization and scientific figures (39)
+## Visualization and scientific figures (40)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
 - **`cloudvolume-video`** — Convert volumetric electron microscopy data for Neuroglancer and make videos and figures from CloudVolume datasets. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/cloudvolume-video/SKILL.md)
@@ -1150,6 +1151,7 @@ A skill can appear under more than one category.
 - **`marker-dominance-mapper`** — Map which marker dominates each region of a spatial dataset from spot-level counts. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#marker-dominance-mapper)
 - **`matplotlib`** — Customise plots and export scientific figures in PNG, PDF or SVG format. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/matplotlib/SKILL.md)
 - **`matplotlib`** — Customise plots for scientific figures using Python. LabClaw · [Link 1](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/matplotlib/SKILL.md), [Link 2](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/visualization/matplotlib/SKILL.md)
+- **`napari-mcp`** — MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots. Royer Lab napari-mcp · [Repository](https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md)
 - **`napari-viz`** — Inspect multichannel microscopy images and render image stacks, labelled regions and surfaces in napari. SciVisAgentSkills · [Repository](https://github.com/KuangshiAi/SciVisAgentSkills/blob/f1a89ca95db4e9b8926b0577b5fc801b24c16faf/napari-viz/SKILL.md)
 - **`networkx`** — Identify communities, calculate centrality and find shortest paths in networks. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/networkx/SKILL.md)
 - **`networkx`** — Build, analyse and visualise networks in Python. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/networkx/SKILL.md)

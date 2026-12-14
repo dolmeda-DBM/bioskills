@@ -46,6 +46,15 @@ async function copy(value, label) {
   }
 }
 
+function countLabel(rows) {
+  const servers = rows.filter(row => row.kinds.includes("mcp-server")).length;
+  const skills = rows.length - servers;
+  const parts = [];
+  if (skills || !servers) parts.push(skills + (skills === 1 ? " skill" : " skills"));
+  if (servers) parts.push(servers + (servers === 1 ? " MCP server" : " MCP servers"));
+  return parts.join(" · ");
+}
+
 function card(skill, categories, sources) {
   const item = element("article");
   const title = element("h3", skill.name);
@@ -54,6 +63,7 @@ function card(skill, categories, sources) {
               element("p", skill.description));
 
   const tags = element("div", undefined, "tags");
+  if (skill.kinds.includes("mcp-server")) tags.append(element("span", "MCP server"));
   for (const id of skill.categories) tags.append(element("span", categories[id]));
 
   const actions = element("div", undefined, "links");
@@ -64,7 +74,7 @@ function card(skill, categories, sources) {
     link.setAttribute("aria-label", text + ": " + skill.id);
     actions.append(link);
   });
-  const copyId = button("Copy ID", () => copy(skill.id, "Skill ID"));
+  const copyId = button("Copy ID", () => copy(skill.id, "Entry ID"));
   copyId.setAttribute("aria-label", "Copy ID: " + skill.id);
   const information = element("dl");
   information.id = "metadata-" + skill.id;
@@ -77,7 +87,7 @@ function card(skill, categories, sources) {
   details.setAttribute("aria-controls", information.id);
   details.setAttribute("aria-label", "Details: " + skill.id);
   const fields = {
-    "Skill ID": skill.id,
+    "Entry ID": skill.id,
     Inputs: skill.inputs,
     Outputs: skill.outputs,
     Software: skill.software,
@@ -174,11 +184,11 @@ function configure(catalogue, categories, terms) {
       (!source.value || source.value === row.source) &&
       active.every(box => row.categories.includes(box.value))
     );
-    heading.textContent = matches.length === 1 ? "1 skill" : matches.length + " skills";
+    heading.textContent = countLabel(matches);
     results.replaceChildren();
     if (!matches.length) {
       const notice = element("p", "Try another term or remove a filter. ", "notice");
-      notice.append(button("Show all skills", () => { clear(); render(); query.focus(); }));
+      notice.append(button("Show all results", () => { clear(); render(); query.focus(); }));
       results.append(notice);
     }
     shown = 0;
@@ -197,7 +207,7 @@ function configure(catalogue, categories, terms) {
   }
 
   filters.open = !matchMedia("(max-width: 800px)").matches;
-  $("#metric").textContent = entries.length + " skills  ·  " + Object.keys(sources).length + " sources";
+  $("#metric").textContent = countLabel(entries) + " · " + Object.keys(sources).length + " sources";
   $("#search").addEventListener("submit", event => {
     event.preventDefault();
     render();

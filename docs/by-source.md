@@ -629,6 +629,10 @@
 
 - **`research-papers`** — Find papers across bibliographic databases, compare their evidence and synthesise findings on a research question. Research Papers by marciob · [Repository](https://github.com/marciob/skill-research-papers/blob/97131ba7007f62374cc689cf7a85fa8fead8bb2b/research-papers/SKILL.md)
 
+## Royer Lab napari-mcp (1)
+
+- **`napari-mcp`** — MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots. Royer Lab napari-mcp · [Repository](https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md)
+
 ## SciVisAgentSkills (1)
 
 - **`napari-viz`** — Inspect multichannel microscopy images and render image stacks, labelled regions and surfaces in napari. SciVisAgentSkills · [Repository](https://github.com/KuangshiAi/SciVisAgentSkills/blob/f1a89ca95db4e9b8926b0577b5fc801b24c16faf/napari-viz/SKILL.md)

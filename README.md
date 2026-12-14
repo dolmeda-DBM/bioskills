@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**588 skills · 17 sources**
+**588 skills · 1 MCP server · 18 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -70,15 +70,15 @@ python3 bioskills.py facets
 and `show` for the full record. The older `--area` and `--kind` filters
 remain available but cover only part of the catalogue.
 
-## Skills by source
+## Entries by source
 
-We count each skill once per source, even if it belongs to several
+We count each entry once per source, even if it belongs to several
 categories. Two projects may offer skills with the same name. Compare
 the source and the full ID before choosing one.
 
 <!-- BEGIN SOURCE COUNTS -->
 
-| Original source | Skills | Source checked (UTC date) |
+| Original source | Entries | Source checked (UTC date) |
 |---|---:|---|
 | [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 2 | 2026-12-13 |
 | [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-13 |
@@ -95,9 +95,10 @@ the source and the full ID before choosing one.
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
+| [Royer Lab napari-mcp](https://github.com/royerlab/napari-mcp) | 1 | 2026-12-14 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
-| **Total** | **588** | |
+| **Total** | **589** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -121,6 +122,11 @@ table row. Copies distributed with plugins do not count as additional skills.
 lists 17 [research tools](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=MedTech+wrapper) and 9 [technical verifiers](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=verifier).
 The verifiers inspect outputs or records; they do not establish clinical
 accuracy. The two test fixtures are not catalogue entries.
+
+[Royer Lab’s napari-mcp](https://dolmeda-dbm.github.io/bioskills/#q=napari-mcp)
+is an MCP server and viewer plugin, not an installable skill. It can control
+a running napari session, execute Python and install packages. Use it only
+in a trusted environment. Searching BioSkills does not start the server.
 
 [Anthropic’s bio-research plugin](plugins/bio-research.md) is listed
 separately. Its six skills and eleven MCP connectors are not included in

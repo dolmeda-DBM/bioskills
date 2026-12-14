@@ -28,6 +28,7 @@ python3 bioskills.py search --category proteomics --category databases
 python3 bioskills.py search 'literature screening' --limit 5
 python3 bioskills.py search 'methods section pipeline manifest' --limit 5
 python3 bioskills.py search 'manuscript review' --limit 5
+python3 bioskills.py search --kind mcp-server
 python3 bioskills.py facets
 python3 bioskills.py show clawbio:pride-fetch
 ```
@@ -44,7 +45,7 @@ than relying on the skill name alone.
 
 Give a short list with the full skill ID, a link from `references` and the
 reason each skill fits. Explain what data it expects and what it returns
-when known. Distinguish workflows from databases, visualisation tools and
+when known. Distinguish MCP servers from skills, workflows, databases, visualisation tools and
 writing aids. Retain the source ID for names shared by several projects.
 
 Say when no suitable match was found, when the scope is inferred only from

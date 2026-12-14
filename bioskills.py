@@ -42,6 +42,7 @@ KINDS = {
     "analysis": "Analysis",
     "database": "Database",
     "planning": "Planning",
+    "mcp-server": "MCP server",
     "visualization": "Visualization",
 }
 
@@ -135,7 +136,11 @@ def load_catalog(path):
         if source_url.startswith("https://github.com/"):
             repo = "/".join(urlsplit(source_url).path.strip("/").split("/")[:2])
             prefix = f"https://github.com/{repo}/blob/{row['revision']}/"
-            if (sid == "nvidia-bionemo" and repo == "NVIDIA-BioNeMo/bionemo-agent-toolkit"
+            if "mcp-server" in row["kinds"]:
+                requirements(name == repo.split("/")[-1] and refs == [prefix + "README.md"]
+                             and re.fullmatch(r"[a-f0-9]{40}", row["revision"]),
+                             f"unbound Git reference: {key}")
+            elif (sid == "nvidia-bionemo" and repo == "NVIDIA-BioNeMo/bionemo-agent-toolkit"
                     and len(refs) == 1 and refs[0].startswith(prefix + "README.md?")):
                 requirements(re.fullmatch(r"README[.]md[?]plain=1#L[1-9][0-9]*",
                                           refs[0][len(prefix):]),
@@ -291,7 +296,7 @@ def _ranker(query, labels, sources):
 
 
 def search(data, query="", area=None, kind=None, source=None, categories=None, limit=None):
-    """Return matching skills by relevance, then by stable source-qualified ID."""
+    """Return matching entries by relevance, then by stable source-qualified ID."""
     if isinstance(categories, str):
         categories = [categories]
     labels = getattr(data, "category_labels", data.get("categories", {}))
@@ -311,7 +316,7 @@ def search(data, query="", area=None, kind=None, source=None, categories=None, l
 
 def render_counts(data):
     counts = Counter(row["source"] for row in data["entries"])
-    lines = [BEGIN, "", "| Original source | Skills | Source checked (UTC date) |",
+    lines = [BEGIN, "", "| Original source | Entries | Source checked (UTC date) |",
              "|---|---:|---|"]
     for sid, source in sorted(data["sources"].items()):
         lines.append(f"| [{source['label']}]({source['url']}) | {counts[sid]} "
@@ -325,7 +330,12 @@ def sync_readme(data, readme, write=False):
     new = old
     size_begin = "<!-- BEGIN CATALOGUE SIZE -->"
     size_end = "<!-- END CATALOGUE SIZE -->"
-    size = f"**{len(data['entries']):,} skills · {len(data['sources']):,} sources**"
+    servers = sum("mcp-server" in row["kinds"] for row in data["entries"])
+    parts = [f"{len(data['entries']) - servers:,} skills"]
+    if servers:
+        parts.append(f"{servers:,} MCP server" + ("s" if servers != 1 else ""))
+    parts.append(f"{len(data['sources']):,} sources")
+    size = "**" + " · ".join(parts) + "**"
     for begin, end, content in (
         (size_begin, size_end, "\n".join((size_begin, size, size_end))),
         (BEGIN, END, render_counts(data)),
@@ -367,7 +377,7 @@ def sync_markdown_views(data, root, write=False):
         lines = [f"# Browse by {view_label}", "",
                  f"[By {other_label}](by-{other}.md) · [Home](../README.md)", ""]
         if view == "type":
-            lines += ["A skill can appear under more than one category.", ""]
+            lines += ["An entry can appear under more than one category.", ""]
         for label, group in sorted(groups.items(), key=lambda item: item[0].casefold()):
             if not group:
                 continue

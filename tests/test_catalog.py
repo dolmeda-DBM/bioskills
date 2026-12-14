@@ -60,11 +60,20 @@ class CatalogueTest(unittest.TestCase):
                 bioskills.sync_readme(self.data, path)
             bioskills.sync_readme(self.data, path, write=True)
             bioskills.sync_readme(self.data, path)
-            self.assertIn(f"{len(self.data['entries']):,} skills", path.read_text())
+            skills = sum("mcp-server" not in row["kinds"] for row in self.data["entries"])
+            self.assertIn(f"{skills:,} skills", path.read_text())
+            self.assertIn("1 MCP server ·", path.read_text())
             stale = path.read_text().replace(" skills ·", "stale skill count")
             path.write_text(stale)
             with self.assertRaisesRegex(ValueError, "out of date"):
                 bioskills.sync_readme(self.data, path)
+
+    def test_napari_server_is_distinct_from_napari_skill(self):
+        rows = list(bioskills.search(self.data, "napari", kind="mcp-server"))
+        self.assertEqual([r["id"] for r in rows], ["royerlab:napari-mcp"])
+        self.assertTrue(rows[0]["references"][0].endswith("/README.md"))
+        self.assertIn("scivisagentskills:napari-viz",
+                      {r["id"] for r in bioskills.search(self.data, "napari")})
 
     def test_description_is_searchable(self):
         hits = list(bioskills.search(self.data, "mass spectrometry datasets", kind="database"))

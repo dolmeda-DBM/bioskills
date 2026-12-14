@@ -18,6 +18,7 @@ _KIND_LABELS = {
     "analysis": "Analysis",
     "database": "Database",
     "planning": "Planning",
+    "mcp-server": "MCP server",
     "visualization": "Visualization",
 }
 _AREA_LABELS = {

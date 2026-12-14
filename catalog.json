@@ -85,6 +85,11 @@
       "label": "NVIDIA MedTech Medical AI Skills",
       "url": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
       "checked_at": "2026-12-14T06:04:37+00:00"
+    },
+    "royerlab": {
+      "label": "Royer Lab napari-mcp",
+      "url": "https://github.com/royerlab/napari-mcp",
+      "checked_at": "2026-12-14T06:10:18+00:00"
     }
   },
   "entries": [
@@ -17025,6 +17030,57 @@
         "Structural verification findings"
       ],
       "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "royerlab:napari-mcp",
+      "source": "royerlab",
+      "name": "napari-mcp",
+      "revision": "44b90a7210132eef5becc0a03a93dc89bc9214cb",
+      "areas": [
+        "imaging"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "microscopy",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md"
+      ],
+      "description": "MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots.",
+      "keywords": [
+        "napari MCP",
+        "Model Context Protocol",
+        "microscopy viewer",
+        "napari plugin",
+        "3D navigation",
+        "time series",
+        "image annotation",
+        "screenshots"
+      ],
+      "inputs": [
+        "Image files or an existing napari session"
+      ],
+      "outputs": [
+        "Viewer updates",
+        "Point annotations",
+        "Screenshots"
+      ],
+      "software": [
+        "napari",
+        "napari-mcp"
+      ],
+      "requirements": [
+        "Python 3.10+",
+        "MCP client",
+        "Trusted environment: the server can run Python and install packages."
+      ],
+      "execution": [
+        "Local server or plugin in an existing napari viewer"
+      ],
+      "license": "BSD-3-Clause"
     }
   ]
 }

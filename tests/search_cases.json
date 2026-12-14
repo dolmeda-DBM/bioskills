@@ -66,5 +66,7 @@
   {"query":"histology tiles PathWSI", "expect":["nvidia-medtech:nv-reason-pathwsi"]},
   {"query":"synthetic brain MRI", "expect":["nvidia-medtech:nv-generate-mr-brain"]},
   {"query":"NIfTI geometry verification", "expect":["nvidia-medtech:dicom-volume-quality-v1"]},
-  {"query":"chest X-ray audit", "expect":["nvidia-medtech:nv-reason-cxr-quality-v1"]}
+  {"query":"chest X-ray audit", "expect":["nvidia-medtech:nv-reason-cxr-quality-v1"]},
+  {"query":"napari MCP server", "expect":["royerlab:napari-mcp"], "top":1},
+  {"query":"napari plugin", "expect":["royerlab:napari-mcp"]}
 ]
