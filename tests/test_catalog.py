@@ -76,6 +76,17 @@ class CatalogueTest(unittest.TestCase):
         self.assertIn("scivisagentskills:napari-viz",
                       {r["id"] for r in bioskills.search(self.data, "napari")})
 
+    def test_ssinder_source_and_namesakes(self):
+        rows = list(bioskills.search(self.data, source="ssinder"))
+        self.assertEqual(len(rows), 17)
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/ssinder/bioinformatics-agent-skills/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+        for name, other in [("bulk-rnaseq", "k-dense"), ("literature-search", "labclaw")]:
+            matches = {r["source"] for r in bioskills.search(self.data, name) if r["name"] == name}
+            self.assertTrue({"ssinder", other} <= matches)
+
     def test_spikelab_roles(self):
         results = list(bioskills.search(self.data, source="spikelab"))
         self.assertEqual(len(results), 6)

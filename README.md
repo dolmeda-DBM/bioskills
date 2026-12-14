@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**611 skills · 2 MCP servers · 20 sources**
+**628 skills · 2 MCP servers · 21 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -102,7 +102,8 @@ the source and the full ID before choosing one.
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
-| **Total** | **613** | |
+| [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
+| **Total** | **630** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -131,6 +132,12 @@ accuracy. The two test fixtures are not catalogue entries.
 covers 18 tasks from scoping a review to responding to reviewers.
 Its `review-writing` entry revises an existing draft, whereas LabClaw’s
 entry of the same name starts from an outline.
+
+[Bioinformatics Agent Skills by ssinder](https://dolmeda-dbm.github.io/bioskills/#source=ssinder)
+includes 17 skills for tasks such as analysing RNA-seq data, exploring
+protein structures, searching the literature and preparing figures.
+The source filter distinguishes `bulk-rnaseq` and `literature-search`
+from the skills of the same name in K-Dense and LabClaw, respectively.
 
 [SpikeLab](https://dolmeda-dbm.github.io/bioskills/#source=spikelab)
 includes five skills and a separate MCP server. For raw electrophysiology

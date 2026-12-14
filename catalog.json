@@ -100,6 +100,11 @@
       "label": "Literature Review Skills by Xuzhen Li",
       "url": "https://github.com/Xuzhen-Li/literature-review-skills",
       "checked_at": "2026-12-14T06:39:51+00:00"
+    },
+    "ssinder": {
+      "label": "Bioinformatics Agent Skills by ssinder",
+      "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+      "checked_at": "2026-12-14T13:30:21+00:00"
     }
   },
   "entries": [
@@ -17937,6 +17942,500 @@
       "software": [
         "Zotero"
       ]
+    },
+    {
+      "id": "ssinder:alphafold-db",
+      "source": "ssinder",
+      "name": "alphafold-db",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/alphafold-db/SKILL.md"
+      ],
+      "description": "Retrieve predicted structures from the AlphaFold Protein Structure Database and report model confidence alongside the structure files.",
+      "keywords": [
+        "AlphaFold DB",
+        "predicted protein structures",
+        "pLDDT"
+      ],
+      "license": "MIT",
+      "outputs": [
+        "Structure files",
+        "Model metadata"
+      ]
+    },
+    {
+      "id": "ssinder:bio-database-fetch",
+      "source": "ssinder",
+      "name": "bio-database-fetch",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "data-management"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "databases",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/bio-database-fetch/SKILL.md"
+      ],
+      "description": "Look up compound properties and CAS numbers in PubChem or retrieve the taxonomic lineage of an organism.",
+      "keywords": [
+        "PubChem",
+        "chemical identifiers",
+        "taxonomy",
+        "PUG-REST"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:bioproject-search",
+      "source": "ssinder",
+      "name": "bioproject-search",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "genomics",
+        "data-management"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "databases",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/bioproject-search/SKILL.md"
+      ],
+      "description": "Search NCBI BioProject records by keyword and export project titles, descriptions and species. The records describe studies, not raw reads.",
+      "keywords": [
+        "BioProject",
+        "NCBI",
+        "project metadata",
+        "E-utilities"
+      ],
+      "license": "MIT",
+      "outputs": [
+        "CSV",
+        "JSON"
+      ]
+    },
+    {
+      "id": "ssinder:bulk-rnaseq",
+      "source": "ssinder",
+      "name": "bulk-rnaseq",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "data-preparation-qc",
+        "pathways-and-multiomics"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/bulk-rnaseq/SKILL.md"
+      ],
+      "description": "Assess read quality, quantify transcripts and test for differential expression in bulk RNA-seq data. Summarise enrichment of GO terms and KEGG pathways.",
+      "keywords": [
+        "RNA sequencing",
+        "transcript abundance",
+        "differential expression",
+        "GO enrichment",
+        "KEGG"
+      ],
+      "license": "MIT",
+      "software": [
+        "FastQC",
+        "Salmon",
+        "DESeq2"
+      ]
+    },
+    {
+      "id": "ssinder:ena-download",
+      "source": "ssinder",
+      "name": "ena-download",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "genomics",
+        "data-management"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "databases",
+        "data-management",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/ena-download/SKILL.md"
+      ],
+      "description": "Download sequencing reads from the European Nucleotide Archive, check file integrity against MD5 checksums and export the associated metadata.",
+      "keywords": [
+        "ENA",
+        "European Nucleotide Archive",
+        "FASTQ",
+        "MD5",
+        "raw reads"
+      ],
+      "license": "MIT",
+      "outputs": [
+        "FASTQ files",
+        "Metadata"
+      ]
+    },
+    {
+      "id": "ssinder:literature-search",
+      "source": "ssinder",
+      "name": "literature-search",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/literature-search/SKILL.md"
+      ],
+      "description": "Search PubMed, OpenAlex and Semantic Scholar, merge records with the same DOI and export references for a citation manager.",
+      "keywords": [
+        "PubMed",
+        "OpenAlex",
+        "Semantic Scholar",
+        "DOI deduplication",
+        "bibliographic search"
+      ],
+      "license": "MIT",
+      "outputs": [
+        "RIS",
+        "BibTeX"
+      ]
+    },
+    {
+      "id": "ssinder:ml-peptide-generation",
+      "source": "ssinder",
+      "name": "ml-peptide-generation",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/ml-peptide-generation/SKILL.md"
+      ],
+      "description": "Machine learning models for peptide sequence generation.",
+      "keywords": [
+        "peptides",
+        "machine learning"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:molecular-dynamics",
+      "source": "ssinder",
+      "name": "molecular-dynamics",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "structural-biology",
+        "physical-sciences"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/molecular-dynamics/SKILL.md"
+      ],
+      "description": "Analyse molecular dynamics trajectories, including conformational clusters, changes in backbone geometry and fluctuations over time.",
+      "keywords": [
+        "molecular dynamics",
+        "trajectories",
+        "RMSD",
+        "RMSF",
+        "Ramachandran plot"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:paper-fulltext-extract",
+      "source": "ssinder",
+      "name": "paper-fulltext-extract",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "literature",
+        "data-management"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "literature",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/paper-fulltext-extract/SKILL.md"
+      ],
+      "description": "Extract sections, figures and references from article PDFs with GROBID and search the resulting collection of structured texts.",
+      "keywords": [
+        "full text extraction",
+        "PDF parsing",
+        "TEI",
+        "literature corpus"
+      ],
+      "license": "MIT",
+      "software": [
+        "GROBID"
+      ],
+      "inputs": [
+        "Article PDFs"
+      ],
+      "outputs": [
+        "JSON",
+        "Markdown",
+        "HTML"
+      ]
+    },
+    {
+      "id": "ssinder:peptide-design",
+      "source": "ssinder",
+      "name": "peptide-design",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/peptide-design/SKILL.md"
+      ],
+      "description": "Computational approaches to peptide design and screening.",
+      "keywords": [
+        "peptides",
+        "computational chemistry"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:protein-docking-hdock",
+      "source": "ssinder",
+      "name": "protein-docking-hdock",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/protein-docking-hdock/SKILL.md"
+      ],
+      "description": "Protein docking with HDOCK, a web service for modelling molecular complexes.",
+      "keywords": [
+        "HDOCK",
+        "protein docking"
+      ],
+      "license": "MIT",
+      "software": [
+        "HDOCK"
+      ],
+      "execution": [
+        "Web service"
+      ]
+    },
+    {
+      "id": "ssinder:protein-docking-lightdock",
+      "source": "ssinder",
+      "name": "protein-docking-lightdock",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/protein-docking-lightdock/SKILL.md"
+      ],
+      "description": "Local protein docking and modelling of molecular complexes with LightDock.",
+      "keywords": [
+        "LightDock",
+        "protein docking"
+      ],
+      "license": "MIT",
+      "software": [
+        "LightDock"
+      ],
+      "execution": [
+        "Local"
+      ]
+    },
+    {
+      "id": "ssinder:protein-interactions",
+      "source": "ssinder",
+      "name": "protein-interactions",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "analysis",
+        "visualization"
+      ],
+      "categories": [
+        "structural-biology",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/protein-interactions/SKILL.md"
+      ],
+      "description": "Summarise protein–ligand contacts reported by PLIP as residue-level annotations and interaction networks.",
+      "keywords": [
+        "protein ligand interactions",
+        "residue contacts",
+        "interaction networks"
+      ],
+      "license": "MIT",
+      "inputs": [
+        "PLIP XML"
+      ],
+      "software": [
+        "PyMOL"
+      ]
+    },
+    {
+      "id": "ssinder:protein-structure",
+      "source": "ssinder",
+      "name": "protein-structure",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "structural-biology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/protein-structure/SKILL.md"
+      ],
+      "description": "Read PDB structures, describe secondary structure and molecular geometry, and retrieve associated UniProt annotations.",
+      "keywords": [
+        "PDB",
+        "DSSP",
+        "UniProt",
+        "secondary structure"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:pymol-structure-visualization",
+      "source": "ssinder",
+      "name": "pymol-structure-visualization",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [],
+      "kinds": [
+        "visualization",
+        "analysis"
+      ],
+      "categories": [
+        "structural-biology",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/pymol-structure-visualization/SKILL.md"
+      ],
+      "description": "Visualise contacts between protein chains in PyMOL and summarise the interface as a network of interacting residues.",
+      "keywords": [
+        "PyMOL",
+        "interchain contacts",
+        "structural visualization",
+        "protein interfaces"
+      ],
+      "license": "MIT",
+      "software": [
+        "PyMOL"
+      ]
+    },
+    {
+      "id": "ssinder:scientific-figures",
+      "source": "ssinder",
+      "name": "scientific-figures",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "statistics"
+      ],
+      "kinds": [
+        "visualization"
+      ],
+      "categories": [
+        "visualization",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/scientific-figures/SKILL.md"
+      ],
+      "description": "Prepare figures for a manuscript, from heatmaps and volcano plots to ROC curves, confusion matrices and SHAP summaries.",
+      "keywords": [
+        "scientific figures",
+        "ROC curves",
+        "confusion matrix",
+        "heatmap",
+        "volcano plot",
+        "SHAP"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ssinder:single-cell-rnaseq",
+      "source": "ssinder",
+      "name": "single-cell-rnaseq",
+      "revision": "a1aa5073a1197ceffab2fc7cec6cd96920f98626",
+      "areas": [
+        "single-cell-rna-seq"
+      ],
+      "kinds": [
+        "analysis",
+        "visualization"
+      ],
+      "categories": [
+        "single-cell",
+        "data-preparation-qc",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/single-cell-rnaseq/SKILL.md"
+      ],
+      "description": "Filter and normalise single-cell RNA-seq data, identify variable genes, cluster cells and visualise annotated populations on a UMAP.",
+      "keywords": [
+        "scRNA-seq",
+        "single cell RNA sequencing",
+        "PCA",
+        "Leiden clustering",
+        "UMAP",
+        "cell annotation"
+      ],
+      "license": "MIT"
     }
   ]
 }
