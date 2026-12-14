@@ -441,7 +441,7 @@ An entry can appear under more than one category.
 - **`tooluniverse-clinical-trial-design`** — Assess whether a planned clinical trial can recruit a sufficient study population. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/med/tooluniverse-clinical-trial-design/SKILL.md)
 - **`what-if-oracle`** — Compare alternative scenarios and contingencies when planning research. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/SKILL.md)
 
-## Gene expression and bulk RNA-seq (20)
+## Gene expression and bulk RNA-seq (21)
 
 - **`accession-to-samplesheet`** — Build an nf-core/rnaseq sample sheet from public sequencing accessions and ENA metadata. Bench to Paper Skills · [Repository](https://github.com/javrodriguez/bench-to-paper-skills/blob/c16db896f67b2f11f67d12f145fd4f04b2e09b1a/skills/accession-to-samplesheet/SKILL.md)
 - **`arrayexpress-fetch`** — Find functional genomics studies in ArrayExpress and retrieve their metadata and data files from BioStudies. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#arrayexpress-fetch)
@@ -454,6 +454,7 @@ An entry can appear under more than one category.
 - **`geo-database`** — Find and retrieve microarray and RNA-seq studies and samples from NCBI GEO. LabClaw · [Link 1](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/geo-database/SKILL.md), [Link 2](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/literature/geo-database/SKILL.md)
 - **`geo-fetch`** — Find GEO series and samples and download gene expression data and study metadata from NCBI. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#geo-fetch)
 - **`human-protein-atlas-skill`** — Compare RNA and protein expression across tissues and cell types in the Human Protein Atlas. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/human-protein-atlas-skill/SKILL.md)
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
 - **`methods-write-up`** — Draft the Methods section of an RNA-seq paper from a pipeline run manifest and flag details that still need confirmation. Bench to Paper Skills · [Repository](https://github.com/javrodriguez/bench-to-paper-skills/blob/c16db896f67b2f11f67d12f145fd4f04b2e09b1a/skills/methods-write-up/SKILL.md)
 - **`nfcore-rnaseq-wrapper`** — Run nf-core/rnaseq to process bulk RNA-seq reads from FASTQ or BAM files and prepare counts for downstream analysis. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nfcore-rnaseq-wrapper)
 - **`pydeseq2`** — Check bulk RNA-seq counts, specify contrasts and estimate differential expression with false discovery rate control. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/pydeseq2/SKILL.md)
@@ -824,7 +825,7 @@ An entry can appear under more than one category.
 - **`fictiv`** — Manage requests for custom part manufacturing through the Fictiv website. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/fictiv/SKILL.md)
 - **`market-research-reports`** — Compile market evidence and compare assumptions underlying size estimates and forecasts. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/market-research-reports/SKILL.md)
 
-## Pathways, networks and multi-omics (29)
+## Pathways, networks and multi-omics (30)
 
 - **`arboreto`** — Rank candidate transcription factor–target relationships from bulk or single-cell expression profiles. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/arboreto/SKILL.md)
 - **`arboreto`** — Infer candidate gene regulatory networks from expression profiles using GRNBoost2 or GENIE3. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/arboreto/SKILL.md)
@@ -833,6 +834,7 @@ An entry can appear under more than one category.
 - **`cobrapy`** — Estimate feasible metabolic fluxes and their ranges under constraints. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/cobrapy/SKILL.md)
 - **`epigraphdb-skill`** — Examine evidence linking exposures, traits and diseases in EpiGraphDB. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/epigraphdb-skill/SKILL.md)
 - **`kegg-database`** — Map genes to KEGG pathways and retrieve information on metabolic networks. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/kegg-database/SKILL.md)
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
 - **`ncats-arax`** — Query the NCATS Translator knowledge graph for linked biomedical entities and supporting sources. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/ncats-arax/SKILL.md)
 - **`networkx`** — Identify communities, calculate centrality and find shortest paths in networks. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/networkx/SKILL.md)
 - **`networkx`** — Build, analyse and visualise networks in Python. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/networkx/SKILL.md)
@@ -944,10 +946,11 @@ An entry can appear under more than one category.
 - **`rfd4-proteina-campaign`** — The campaign record concerns the organisation and tracking of RFD4-Proteina computational studies. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57)
 - **`search-existing-modules`** — Find published Nextflow modules before implementing a new pipeline step. Seqera Nextflow Plugin · [Repository](https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/search-existing-modules/SKILL.md)
 
-## Proteomics (18)
+## Proteomics (19)
 
 - **`affinity-proteomics`** — Analyse affinity proteomics measurements from Olink or SomaScan assays. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#affinity-proteomics)
 - **`human-protein-atlas-skill`** — Compare RNA and protein expression across tissues and cell types in the Human Protein Atlas. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/human-protein-atlas-skill/SKILL.md)
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
 - **`organ-aging-studio`** — Explore how individual proteins contribute to organ-specific age estimates from a proteomic clock. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#organ-aging-studio)
 - **`pride-fetch`** — Find public mass spectrometry datasets in PRIDE and download study metadata and proteomics files. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#pride-fetch)
 - **`pride-skill`** — Search PRIDE for public proteomics studies and inspect mass spectrometry dataset summaries. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/pride-skill/SKILL.md)
@@ -1211,7 +1214,7 @@ An entry can appear under more than one category.
 - **`hot3d`** — Explore multiview recordings of hand movements and object interactions in HOT3D. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/vision/hot3d/SKILL.md)
 - **`protocol_video_matching`** — Comparison of protocols with video; scope inferred from the skill name. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/protocol_video_matching/SKILL.md)
 
-## Visualization and scientific figures (48)
+## Visualization and scientific figures (49)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
 - **`cloudvolume-video`** — Convert volumetric electron microscopy data for Neuroglancer and make videos and figures from CloudVolume datasets. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/cloudvolume-video/SKILL.md)
@@ -1227,6 +1230,7 @@ An entry can appear under more than one category.
 - **`infographics`** — Present statistical summaries, comparisons and timelines as visual explanations. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/infographics/SKILL.md)
 - **`latex-posters`** — Prepare multi-column LaTeX research posters and inspect the compiled PDF before printing. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/latex-posters/SKILL.md)
 - **`latex-posters`** — Lay out conference posters in LaTeX with beamerposter, tikzposter or baposter. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/latex-posters/SKILL.md)
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
 - **`locuscompare-region-render`** — Plot regional association signals for an exposure and an outcome around a lead variant. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#locuscompare-region-render)
 - **`markdown-mermaid-writing`** — Document scientific workflows and relationships with Markdown text and Mermaid diagrams. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/markdown-mermaid-writing/SKILL.md)
 - **`marker-dominance-mapper`** — Map which marker dominates each region of a spatial dataset from spot-level counts. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#marker-dominance-mapper)

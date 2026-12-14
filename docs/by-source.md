@@ -516,6 +516,10 @@
 - **`zarr-python`** — Store and query multidimensional arrays in compressed chunks. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/zarr-python/SKILL.md)
 - **`zinc-database`** — Retrieve chemical structures from ZINC by identifier, SMILES or similarity. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/pharma/zinc-database/SKILL.md)
 
+## lisaR (1)
+
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
+
 ## Literature Review Skills by Xuzhen Li (18)
 
 - **`exemplar-review-analysis`** — Compare three to five published reviews to describe their structure, section lengths, use of figures, citation density and tone. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/exemplar-review-analysis/SKILL.md)

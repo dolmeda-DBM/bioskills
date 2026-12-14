@@ -82,5 +82,11 @@
   {"query":"evidence table page locators", "expect":["literature-review-skills:paper-deep-reading"]},
   {"query":"figure permissions RightsLink", "expect":["literature-review-skills:figure-permissions"]},
   {"query":"journal shortlist", "expect":["literature-review-skills:journal-selection"]},
-  {"query":"submission checklist", "expect":["literature-review-skills:submission-package"]}
+  {"query":"submission checklist", "expect":["literature-review-skills:submission-package"]},
+  {"query":"Which genes link multiple pathways?", "expect":["lisar:lisa-r-analysis"]},
+  {"query":"Which categories show both positive and negative enrichment?", "expect":["lisar:lisa-r-analysis"]},
+  {"query":"How can I group enriched gene sets by biological process?", "expect":["lisar:lisa-r-analysis"]},
+  {"query":"GSEA category significance", "expect":["lisar:lisa-r-analysis"]},
+  {"query":"Interpret DESeq2 results", "expect":["lisar:lisa-r-analysis"]},
+  {"query":"Which genes are shared between biological processes?", "expect":["lisar:lisa-r-analysis"]}
 ]

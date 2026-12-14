@@ -105,6 +105,11 @@
       "label": "Bioinformatics Agent Skills by ssinder",
       "url": "https://github.com/ssinder/bioinformatics-agent-skills",
       "checked_at": "2026-12-14T13:30:21+00:00"
+    },
+    "lisar": {
+      "label": "lisaR",
+      "url": "https://github.com/DBM-OlmedaLab/lisaR",
+      "checked_at": "2026-12-14T19:00:54+00:00"
     }
   },
   "entries": [
@@ -18436,6 +18441,86 @@
         "cell annotation"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "lisar:lisa-r-analysis",
+      "source": "lisar",
+      "name": "lisa-r-analysis",
+      "areas": [
+        "bulk-rna-seq",
+        "proteomics"
+      ],
+      "kinds": [
+        "analysis",
+        "visualization"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "proteomics",
+        "pathways-and-multiomics",
+        "visualization"
+      ],
+      "description": "lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes.",
+      "keywords": [
+        "lisaR",
+        "GSEA",
+        "gene set enrichment analysis",
+        "differential expression",
+        "functional enrichment",
+        "biological processes",
+        "shared genes",
+        "gene contacts",
+        "leading edge",
+        "DESeq2",
+        "limma",
+        "edgeR",
+        "RNA-seq",
+        "MSigDB",
+        "interactive HTML report",
+        "proteomics",
+        "differential protein abundance",
+        "CPTAC",
+        "group gene sets by function",
+        "category-level enrichment",
+        "category significance",
+        "positive and negative enrichment",
+        "enrichment direction",
+        "opposite enrichment directions",
+        "compare enrichment profiles",
+        "interpret differential expression results",
+        "semantic annotation",
+        "genes that link multiple pathways",
+        "pathways that share genes"
+      ],
+      "inputs": [
+        "Complete differential expression results with gene symbols and a signed ranking statistic",
+        "Differential protein abundance results mapped to one row per gene"
+      ],
+      "outputs": [
+        "Gene sets grouped into biological categories and supercategories",
+        "Category-level adjusted P values and lower bounds on the proportion of enriched gene sets",
+        "Counts that show whether gene sets in a category have both positive and negative enrichment scores",
+        "Leading-edge genes shared between biological processes and their supporting gene sets (optional gene contacts)",
+        "Comparison of enrichment patterns across biological categories",
+        "Optional comparison of two enrichment profiles",
+        "Interactive HTML report"
+      ],
+      "software": [
+        "R",
+        "lisaR",
+        "fgsea"
+      ],
+      "requirements": [
+        "R 4.1 or later",
+        "Human MSigDB gene sets for the standard workflow"
+      ],
+      "execution": [
+        "Local analysis in R or RStudio"
+      ],
+      "revision": "0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf",
+      "references": [
+        "https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md"
+      ]
     }
   ]
 }

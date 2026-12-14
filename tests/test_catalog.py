@@ -76,6 +76,17 @@ class CatalogueTest(unittest.TestCase):
         self.assertIn("scivisagentskills:napari-viz",
                       {r["id"] for r in bioskills.search(self.data, "napari")})
 
+    def test_lisar_workflow(self):
+        results = list(bioskills.search(self.data, source="lisar",
+            categories=["bulk-rna-seq", "proteomics", "pathways-and-multiomics"]))
+        self.assertEqual(len(results), 1)
+        record = results[0]
+        self.assertEqual(record["id"], "lisar:lisa-r-analysis")
+        self.assertEqual(record["references"], [
+            f"https://github.com/DBM-OlmedaLab/lisaR/blob/{record['revision']}/skills/lisa-r-analysis/SKILL.md"
+        ])
+        self.assertFalse(list(bioskills.search(self.data, "raw RNA-seq counts", source="lisar")))
+
     def test_ssinder_source_and_namesakes(self):
         rows = list(bioskills.search(self.data, source="ssinder"))
         self.assertEqual(len(rows), 17)
