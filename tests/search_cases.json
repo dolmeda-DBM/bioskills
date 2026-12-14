@@ -68,5 +68,11 @@
   {"query":"NIfTI geometry verification", "expect":["nvidia-medtech:dicom-volume-quality-v1"]},
   {"query":"chest X-ray audit", "expect":["nvidia-medtech:nv-reason-cxr-quality-v1"]},
   {"query":"napari MCP server", "expect":["royerlab:napari-mcp"], "top":1},
-  {"query":"napari plugin", "expect":["royerlab:napari-mcp"]}
+  {"query":"napari plugin", "expect":["royerlab:napari-mcp"]},
+  {"query":"SpikeLab raster plots", "expect":["spikelab:spikelab-analysis-implementer"]},
+  {"query":"spike sorting", "expect":["spikelab:spikelab-spikesorter"]},
+  {"query":"neuroscience education", "expect":["spikelab:spikelab-educator"]},
+  {"query":"SpikeLab unit tests", "expect":["spikelab:spikelab-developer"]},
+  {"query":"SpikeLab API documentation", "expect":["spikelab:spikelab-map-updater"]},
+  {"query":"SpikeLab MCP server", "expect":["spikelab:spikelab-mcp"]}
 ]

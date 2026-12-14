@@ -90,6 +90,11 @@
       "label": "Royer Lab napari-mcp",
       "url": "https://github.com/royerlab/napari-mcp",
       "checked_at": "2026-12-14T06:10:18+00:00"
+    },
+    "spikelab": {
+      "label": "Braingeneers SpikeLab",
+      "url": "https://github.com/braingeneers/SpikeLab",
+      "checked_at": "2026-12-14T06:35:35+00:00"
     }
   },
   "entries": [
@@ -17081,6 +17086,228 @@
         "Local server or plugin in an existing napari viewer"
       ],
       "license": "BSD-3-Clause"
+    },
+    {
+      "id": "spikelab:spikelab-analysis-implementer",
+      "source": "spikelab",
+      "name": "spikelab-analysis-implementer",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [
+        "analysis",
+        "visualization"
+      ],
+      "categories": [
+        "neuroscience",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-analysis-implementer/SKILL.md"
+      ],
+      "description": "Analyse neuronal spike trains from multi-electrode arrays and plot rasters, firing rates and correlations at unit or population level.",
+      "keywords": [
+        "spike train analysis",
+        "MEA electrophysiology",
+        "raster plots",
+        "firing rates",
+        "correlation matrices"
+      ],
+      "inputs": [
+        "Neuronal spike times"
+      ],
+      "outputs": [
+        "Analysis scripts",
+        "Spike train plots",
+        "Summary statistics"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "spikelab:spikelab-spikesorter",
+      "source": "spikelab",
+      "name": "spikelab-spikesorter",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "neuroscience",
+        "data-preparation-qc",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md"
+      ],
+      "description": "Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results.",
+      "keywords": [
+        "spike sorting",
+        "unit curation",
+        "Kilosort2",
+        "Kilosort4",
+        "RT-Sort",
+        "electrophysiology",
+        "MEA"
+      ],
+      "inputs": [
+        "Electrophysiology recordings"
+      ],
+      "outputs": [
+        "Sorted units",
+        "Quality control summaries",
+        "Diagnostic plots"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "spikelab:spikelab-educator",
+      "source": "spikelab",
+      "name": "spikelab-educator",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "neuroscience"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-educator/SKILL.md"
+      ],
+      "description": "Explain spike train analyses, neuroscience concepts and the interpretation of SpikeLab results. This read-only skill does not execute code.",
+      "keywords": [
+        "neuroscience education",
+        "teaching",
+        "interpret spike train results",
+        "electrophysiology"
+      ],
+      "inputs": [
+        "Question or analysis result"
+      ],
+      "outputs": [
+        "Conceptual explanation",
+        "Relevant documentation"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "spikelab:spikelab-developer",
+      "source": "spikelab",
+      "name": "spikelab-developer",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "software-development",
+        "neuroscience"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-developer/SKILL.md"
+      ],
+      "description": "Turn analysis scripts into reusable SpikeLab methods, checking existing implementations and adding tests and MCP support where appropriate.",
+      "keywords": [
+        "library development",
+        "unit tests",
+        "analysis scripts",
+        "API integration"
+      ],
+      "inputs": [
+        "Existing analysis code"
+      ],
+      "outputs": [
+        "Library methods",
+        "Tests",
+        "Proposed changes"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "spikelab:spikelab-map-updater",
+      "source": "spikelab",
+      "name": "spikelab-map-updater",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "software-development",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-map-updater/SKILL.md"
+      ],
+      "description": "Refresh the repository maps that document the SpikeLab API after a library change. These maps describe code, not neuronal activity.",
+      "keywords": [
+        "API documentation",
+        "repository maps",
+        "software maintenance"
+      ],
+      "inputs": [
+        "SpikeLab source tree"
+      ],
+      "outputs": [
+        "Updated API maps"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "spikelab:spikelab-mcp",
+      "source": "spikelab",
+      "name": "spikelab-mcp",
+      "revision": "2925c840754643dfbbf679d8e5e080bb2ebbb384",
+      "areas": [],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "neuroscience",
+        "computational-tools",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst"
+      ],
+      "description": "Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace.",
+      "keywords": [
+        "SpikeLab MCP server",
+        "Model Context Protocol",
+        "spike trains",
+        "MEA electrophysiology",
+        "data export",
+        "stdio"
+      ],
+      "inputs": [
+        "Spike train data",
+        "Analysis workspace"
+      ],
+      "outputs": [
+        "Analysis results",
+        "Exported datasets"
+      ],
+      "software": [
+        "SpikeLab"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python 3.10+",
+        "SpikeLab MCP extras",
+        "MCP client"
+      ],
+      "execution": [
+        "Local stdio server"
+      ]
     }
   ]
 }

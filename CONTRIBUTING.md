@@ -18,7 +18,8 @@ Use public examples, not patient data, private files or unpublished results.
    tied to the source. For GitHub, use the full commit SHA and link directly
    to the skill’s `SKILL.md` at that revision. For an MCP server without a
    skill file, use the repository name, the `mcp-server` kind and the pinned
-   root `README.md`. For BioNeMo catalogue citations,
+   root `README.md`. For servers bundled with a larger library, use a
+   distinct ID and validate the exact upstream server guide, as for SpikeLab. For BioNeMo catalogue citations,
    cite the line in NVIDIA’s official Skill Catalog containing the exact name
    at that commit. Several records may cite the same row. When updating,
    check the names and line numbers against the new revision and update

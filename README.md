@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**588 skills · 1 MCP server · 18 sources**
+**593 skills · 2 MCP servers · 19 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -98,7 +98,8 @@ the source and the full ID before choosing one.
 | [Royer Lab napari-mcp](https://github.com/royerlab/napari-mcp) | 1 | 2026-12-14 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
-| **Total** | **589** | |
+| [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
+| **Total** | **595** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -122,6 +123,11 @@ table row. Copies distributed with plugins do not count as additional skills.
 lists 17 [research tools](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=MedTech+wrapper) and 9 [technical verifiers](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=verifier).
 The verifiers inspect outputs or records; they do not establish clinical
 accuracy. The two test fixtures are not catalogue entries.
+
+[SpikeLab](https://dolmeda-dbm.github.io/bioskills/#source=spikelab)
+includes five skills and a separate MCP server. For raw electrophysiology
+recordings, look for spike sorting. For spike times already assigned to
+units, look for spike train analysis and visualisation.
 
 [Royer Lab’s napari-mcp](https://dolmeda-dbm.github.io/bioskills/#q=napari-mcp)
 is an MCP server and viewer plugin, not an installable skill. It can control

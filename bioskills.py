@@ -137,8 +137,11 @@ def load_catalog(path):
             repo = "/".join(urlsplit(source_url).path.strip("/").split("/")[:2])
             prefix = f"https://github.com/{repo}/blob/{row['revision']}/"
             if "mcp-server" in row["kinds"]:
-                requirements(name == repo.split("/")[-1] and refs == [prefix + "README.md"]
-                             and re.fullmatch(r"[a-f0-9]{40}", row["revision"]),
+                if (sid, repo, name) == ("spikelab", "braingeneers/SpikeLab", "spikelab-mcp"):
+                    valid_server = refs == [prefix + "docs/source/guides/mcp_server.rst"]
+                else:
+                    valid_server = name == repo.split("/")[-1] and refs == [prefix + "README.md"]
+                requirements(valid_server and re.fullmatch(r"[a-f0-9]{40}", row["revision"]),
                              f"unbound Git reference: {key}")
             elif (sid == "nvidia-bionemo" and repo == "NVIDIA-BioNeMo/bionemo-agent-toolkit"
                     and len(refs) == 1 and refs[0].startswith(prefix + "README.md?")):

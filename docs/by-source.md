@@ -29,6 +29,15 @@
 - **`servalcat`** — Refine a cryo-EM model against half-maps and calculate difference maps with Servalcat. BenchAid · [Repository](https://github.com/farnunglab/benchaid/blob/b5e9e7659f415ef09d151be3ce47a34d7e9f0c60/skills/servalcat/SKILL.md)
 - **`zebra-label`** — Prepare and print sample labels and barcodes on a Zebra ZD411 printer. BenchAid · [Repository](https://github.com/farnunglab/benchaid/blob/b5e9e7659f415ef09d151be3ce47a34d7e9f0c60/skills/zebra-label/SKILL.md)
 
+## Braingeneers SpikeLab (6)
+
+- **`spikelab-analysis-implementer`** — Analyse neuronal spike trains from multi-electrode arrays and plot rasters, firing rates and correlations at unit or population level. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-analysis-implementer/SKILL.md)
+- **`spikelab-developer`** — Turn analysis scripts into reusable SpikeLab methods, checking existing implementations and adding tests and MCP support where appropriate. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-developer/SKILL.md)
+- **`spikelab-educator`** — Explain spike train analyses, neuroscience concepts and the interpretation of SpikeLab results. This read-only skill does not execute code. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-educator/SKILL.md)
+- **`spikelab-map-updater`** — Refresh the repository maps that document the SpikeLab API after a library change. These maps describe code, not neuronal activity. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-map-updater/SKILL.md)
+- **`spikelab-mcp`** — Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst)
+- **`spikelab-spikesorter`** — Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md)
+
 ## ClawBio (86)
 
 - **`affinity-proteomics`** — Analyse affinity proteomics measurements from Olink or SomaScan assays. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#affinity-proteomics)

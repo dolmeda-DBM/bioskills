@@ -87,7 +87,7 @@ An entry can appear under more than one category.
 - **`ukb-navigator`** — Search UK Biobank data fields and publications to identify variables for a study. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#ukb-navigator)
 - **`wes-clinical-report-en`** — Compile an English-language clinical report in PDF format from whole-exome sequencing results. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wes-clinical-report-en)
 
-## Computational methods and infrastructure (50)
+## Computational methods and infrastructure (52)
 
 - **`arbor`** — Compare competing refinements to a research workflow using repeatable evaluations. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/arbor/SKILL.md)
 - **`bioconductor-bridge`** — Find Bioconductor packages for an analysis, check the R setup and generate starter code. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#bioconductor-bridge)
@@ -134,6 +134,8 @@ An entry can appear under more than one category.
 - **`research-router-skill`** — Break down a broad life science question and select the relevant databases and research skills. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/research-router-skill/SKILL.md)
 - **`rfd4-proteina-setup`** — The environment and software dependencies of the open RFD4-Proteina model are the subject of this entry. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57)
 - **`simpy`** — Simulate discrete events and inspect queues for shared resources. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/simpy/SKILL.md)
+- **`spikelab-map-updater`** — Refresh the repository maps that document the SpikeLab API after a library change. These maps describe code, not neuronal activity. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-map-updater/SKILL.md)
+- **`spikelab-mcp`** — Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst)
 - **`sympy`** — Manipulate exact equations and matrices and export symbolic expressions as LaTeX. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/sympy/SKILL.md)
 - **`sympy`** — Solve equations and manipulate mathematical expressions symbolically. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/sympy/SKILL.md)
 - **`vaex`** — Stream summary statistics and visualise binned observations from large CSV, Parquet, Arrow or HDF5 tables. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/vaex/SKILL.md)
@@ -146,7 +148,7 @@ An entry can appear under more than one category.
 - **`flowio`** — Read flow cytometry event data and inspect FCS channel metadata. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/flowio/SKILL.md)
 - **`flowkit`** — Apply compensation, transform fluorescence measurements and define hierarchical flow cytometry gates. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/flowkit/SKILL.md)
 
-## Data management and sharing (26)
+## Data management and sharing (27)
 
 - **`anndata`** — Manage single-cell observations and feature annotations in H5AD or Zarr files without running a full analysis. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/anndata/SKILL.md)
 - **`anndata`** — Store an expression matrix together with cell and feature annotations in an AnnData object. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/anndata/SKILL.md)
@@ -171,11 +173,12 @@ An entry can appear under more than one category.
 - **`omero-integration`** — Retrieve microscopy images and manage regions of interest on an OMERO server. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/omero-integration/SKILL.md)
 - **`open-notebook`** — Organise papers, web pages and audiovisual sources in a self-hosted research notebook. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/open-notebook/SKILL.md)
 - **`rfd4-proteina-package`** — This entry covers packaging and delivery of RFD4-Proteina study outputs, rather than model installation. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L57)
+- **`spikelab-mcp`** — Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst)
 - **`tiledbvcf`** — Organise genomic variant calls by cohort and retrieve records for selected regions. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/tiledbvcf/SKILL.md)
 - **`zarr-python`** — Configure array chunks, compression and cloud storage for scientific data used by NumPy or Dask. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/zarr-python/SKILL.md)
 - **`zarr-python`** — Store and query multidimensional arrays in compressed chunks. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/zarr-python/SKILL.md)
 
-## Data preparation and quality control (51)
+## Data preparation and quality control (52)
 
 - **`accession-to-samplesheet`** — Build an nf-core/rnaseq sample sheet from public sequencing accessions and ENA metadata. Bench to Paper Skills · [Repository](https://github.com/javrodriguez/bench-to-paper-skills/blob/c16db896f67b2f11f67d12f145fd4f04b2e09b1a/skills/accession-to-samplesheet/SKILL.md)
 - **`analytical-method-validation`** — Plan and document validation or transfer of an analytical method against relevant standards. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/analytical-method-validation/SKILL.md)
@@ -225,6 +228,7 @@ An entry can appear under more than one category.
 - **`scanpy`** — Check, normalise and embed single-cell RNA-seq profiles using PCA and UMAP. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/scanpy/SKILL.md)
 - **`scrna-embedding-audit`** — Compare single-cell embeddings for batch mixing and preservation of cell-type labels. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#scrna-embedding-audit)
 - **`seqtk-downsample`** — Subsample single-end or paired-end FASTQ reads to a target count or fraction with seqtk. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#seqtk-downsample)
+- **`spikelab-spikesorter`** — Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md)
 - **`tooluniverse-single-cell`** — Assess the quality of single-cell RNA-seq data and normalise expression matrices. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-single-cell/SKILL.md)
 - **`vaex`** — Stream summary statistics and visualise binned observations from large CSV, Parquet, Arrow or HDF5 tables. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/vaex/SKILL.md)
 - **`vaex`** — Analyse tables larger than memory without loading all rows at once. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/vaex/SKILL.md)
@@ -754,7 +758,7 @@ An entry can appear under more than one category.
 - **`tooluniverse-metabolomics`** — Find metabolite records and examine published metabolomics studies. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-metabolomics/SKILL.md)
 - **`tooluniverse-metabolomics-analysis`** — Identify and quantify metabolites and examine which metabolic pathways are represented. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-metabolomics-analysis/SKILL.md)
 
-## Neuroscience and physiological signals (9)
+## Neuroscience and physiological signals (14)
 
 - **`bids`** — Organise and check neuroimaging datasets against the Brain Imaging Data Structure standard. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/bids/SKILL.md)
 - **`neurokit2`** — Align physiological recordings and compare variability across events and time intervals. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/neurokit2/SKILL.md)
@@ -765,6 +769,11 @@ An entry can appear under more than one category.
 - **`nv-generate-mr-brain-finetune`** — Adapt the MR-Brain model to a collection of brain MRI volumes in NIfTI format. This produces a model checkpoint rather than synthetic images. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-mr-brain-finetune/SKILL.md)
 - **`nwb-conversion`** — Convert neurophysiology recordings and acquisition metadata to Neurodata Without Borders files. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/nwb-conversion/SKILL.md)
 - **`segneuron-inference`** — Reconstruct neurons from volume electron microscopy data with SegNeuron. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/segneuron-inference/SKILL.md)
+- **`spikelab-analysis-implementer`** — Analyse neuronal spike trains from multi-electrode arrays and plot rasters, firing rates and correlations at unit or population level. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-analysis-implementer/SKILL.md)
+- **`spikelab-developer`** — Turn analysis scripts into reusable SpikeLab methods, checking existing implementations and adding tests and MCP support where appropriate. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-developer/SKILL.md)
+- **`spikelab-educator`** — Explain spike train analyses, neuroscience concepts and the interpretation of SpikeLab results. This read-only skill does not execute code. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-educator/SKILL.md)
+- **`spikelab-mcp`** — Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst)
+- **`spikelab-spikesorter`** — Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md)
 
 ## Other (3)
 
@@ -1012,7 +1021,7 @@ An entry can appear under more than one category.
 - **`scvi-tools`** — Integrate single-cell datasets across batches with probabilistic models. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/scvi-tools/SKILL.md)
 - **`tooluniverse-single-cell`** — Assess the quality of single-cell RNA-seq data and normalise expression matrices. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-single-cell/SKILL.md)
 
-## Software development and testing (13)
+## Software development and testing (15)
 
 - **`bioconductor-bridge`** — Find Bioconductor packages for an analysis, check the R setup and generate starter code. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#bioconductor-bridge)
 - **`clawpathy-autoresearch`** — Compare successive revisions of a skill against a task-specific evaluation rubric. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#clawpathy-autoresearch)
@@ -1027,6 +1036,8 @@ An entry can appear under more than one category.
 - **`search-existing-modules`** — Find published Nextflow modules before implementing a new pipeline step. Seqera Nextflow Plugin · [Repository](https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/search-existing-modules/SKILL.md)
 - **`skill-builder`** — Create a ClawBio skill skeleton from a JSON or YAML specification. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#skill-builder)
 - **`skill-completeness-v1`** — Audit the files and manifest of a MedTech skill or verifier for missing declarations, validation checks and test fixtures. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/skill-completeness-v1/SKILL.md)
+- **`spikelab-developer`** — Turn analysis scripts into reusable SpikeLab methods, checking existing implementations and adding tests and MCP support where appropriate. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-developer/SKILL.md)
+- **`spikelab-map-updater`** — Refresh the repository maps that document the SpikeLab API after a library change. These maps describe code, not neuronal activity. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-map-updater/SKILL.md)
 
 ## Spatial transcriptomics (7)
 
@@ -1131,7 +1142,7 @@ An entry can appear under more than one category.
 - **`hot3d`** — Explore multiview recordings of hand movements and object interactions in HOT3D. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/vision/hot3d/SKILL.md)
 - **`protocol_video_matching`** — Comparison of protocols with video; scope inferred from the skill name. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/protocol_video_matching/SKILL.md)
 
-## Visualization and scientific figures (40)
+## Visualization and scientific figures (42)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
 - **`cloudvolume-video`** — Convert volumetric electron microscopy data for Neuroglancer and make videos and figures from CloudVolume datasets. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/cloudvolume-video/SKILL.md)
@@ -1170,6 +1181,8 @@ An entry can appear under more than one category.
 - **`scientific-visualization`** — Design figures for scientific publications with control over layout and presentation. LabClaw · [Link 1](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/scientific-visualization/SKILL.md), [Link 2](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/visualization/scientific-visualization/SKILL.md)
 - **`seaborn`** — Draw heatmaps, pair plots and regression plots to explore relationships among variables. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/seaborn/SKILL.md)
 - **`seaborn`** — Plot distributions and relationships between variables in tabular datasets. LabClaw · [Link 1](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/seaborn/SKILL.md), [Link 2](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/visualization/seaborn/SKILL.md)
+- **`spikelab-analysis-implementer`** — Analyse neuronal spike trains from multi-electrode arrays and plot rasters, firing rates and correlations at unit or population level. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-analysis-implementer/SKILL.md)
+- **`spikelab-spikesorter`** — Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md)
 - **`umap-learn`** — Generate two- or three-dimensional embeddings with UMAP and compare supervised or aligned projections. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/umap-learn/SKILL.md)
 - **`umap-learn`** — Project high-dimensional observations into a lower-dimensional space with UMAP for visualisation or further analysis. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/umap-learn/SKILL.md)
 - **`visualization`** — Prepare journal figures with plotting tools in R, Python or Julia. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/visualization/SKILL.md)

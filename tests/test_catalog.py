@@ -62,7 +62,8 @@ class CatalogueTest(unittest.TestCase):
             bioskills.sync_readme(self.data, path)
             skills = sum("mcp-server" not in row["kinds"] for row in self.data["entries"])
             self.assertIn(f"{skills:,} skills", path.read_text())
-            self.assertIn("1 MCP server ·", path.read_text())
+            servers = len(self.data["entries"]) - skills
+            self.assertIn(f"{servers} MCP server" + ("s" if servers != 1 else "") + " ·", path.read_text())
             stale = path.read_text().replace(" skills ·", "stale skill count")
             path.write_text(stale)
             with self.assertRaisesRegex(ValueError, "out of date"):
@@ -74,6 +75,16 @@ class CatalogueTest(unittest.TestCase):
         self.assertTrue(rows[0]["references"][0].endswith("/README.md"))
         self.assertIn("scivisagentskills:napari-viz",
                       {r["id"] for r in bioskills.search(self.data, "napari")})
+
+    def test_spikelab_roles(self):
+        results = list(bioskills.search(self.data, source="spikelab"))
+        self.assertEqual(len(results), 6)
+        self.assertEqual(sum(r["references"][0].endswith("/SKILL.md") for r in results), 5)
+        servers = list(bioskills.search(self.data, source="spikelab", kind="mcp-server"))
+        self.assertEqual([r["name"] for r in servers], ["spikelab-mcp"])
+        self.assertTrue(servers[0]["references"][0].endswith("/guides/mcp_server.rst"))
+        hits = bioskills.search(self.data, source="spikelab", categories=["neuroscience", "visualization"])
+        self.assertEqual({r["name"] for r in hits}, {"spikelab-analysis-implementer", "spikelab-spikesorter"})
 
     def test_description_is_searchable(self):
         hits = list(bioskills.search(self.data, "mass spectrometry datasets", kind="database"))
