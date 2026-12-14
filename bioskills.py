@@ -353,7 +353,7 @@ def sync_readme(data, readme, write=False):
 
 
 def sync_markdown_views(data, root, write=False):
-    from render_catalogue import reference_labels
+    from render_catalogue import DISCLAIMER, reference_labels
 
     rows = sorted(data["entries"], key=lambda row: (row["name"].casefold(), row["source"]))
     source_groups = {
@@ -378,7 +378,8 @@ def sync_markdown_views(data, root, write=False):
         view_label = "category" if view == "type" else view
         other_label = "category" if other == "type" else other
         lines = [f"# Browse by {view_label}", "",
-                 f"[By {other_label}](by-{other}.md) · [Home](../README.md)", ""]
+                 f"[By {other_label}](by-{other}.md) · [Home](../README.md)", "",
+                 f"> **Disclaimer.** {DISCLAIMER}", ""]
         if view == "type":
             lines += ["An entry can appear under more than one category.", ""]
         for label, group in sorted(groups.items(), key=lambda item: item[0].casefold()):

@@ -84,6 +84,11 @@ h1 { margin: .65rem 0 1.4rem; font: 500 clamp(2.65rem, 4.25vw, 3.9rem)/1.04 Geor
 .examples button:hover { color: var(--mint); text-decoration-color: currentColor }
 .examples :focus-visible { outline-color: var(--mint) }
 .notice { padding: 3rem 0 }
+.disclaimer {
+  margin-top: 1.25rem; padding: .8rem 1rem; border-left: 3px solid var(--teal);
+  background: #f3f7f8; font-size: .9375rem;
+}
+.disclaimer strong { color: var(--teal) }
 
 .layout {
   display: grid;

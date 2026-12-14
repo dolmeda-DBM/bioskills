@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the reviewed BioSkills catalogue as offline, static HTML pages.
+"""Render the BioSkills catalogue as offline, static HTML pages.
 
 The renderer deliberately has no network or JavaScript dependency.  It accepts
 an already-loaded catalogue so callers can keep validation and provenance in
@@ -10,6 +10,13 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 import re
+
+DISCLAIMER = (
+    "BioSkills only collects references to third-party skills and MCP servers. "
+    "We have not evaluated or validated these tools. "
+    "Inclusion does not imply endorsement. "
+    "You use these tools at your own risk and are responsible for any consequences."
+)
 
 
 # Keep the labels local: the renderer can be imported by small static-site
@@ -166,6 +173,7 @@ def _page(title, intro, contents):
 <header>
 <h1>{_text(title)}</h1>
 <p class="summary">{_text(intro)}</p>
+<p role="note"><strong>Disclaimer.</strong> {_text(DISCLAIMER)}</p>
 <nav aria-label="Catalogue views">
 <ul>
 <li><a href="by-source.html">By source</a></li>
@@ -176,7 +184,7 @@ def _page(title, intro, contents):
 <main>
 {contents}
 </main>
-<footer><p>Offline view of the reviewed BioSkills reference catalogue. Links open the original sources.</p></footer>
+<footer><p>Offline view of the BioSkills reference catalogue. Links open the original sources.</p></footer>
 </body>
 </html>
 '''
@@ -221,7 +229,7 @@ def _source_page(data):
     )
     return _page(
         "BioSkills catalogue by source",
-        f"{len(entries)} reviewed references grouped by their original source.",
+        f"{len(entries)} references grouped by their original source.",
         contents,
     )
 
@@ -243,7 +251,7 @@ def _type_page(data):
         known = category_labels
         prefix = "category-"
         heading = "Categories"
-        intro = f"{len(entries)} reviewed references grouped by category."
+        intro = f"{len(entries)} references grouped by category."
     else:
         # Compatibility for catalogues created before category metadata.
         groups = defaultdict(list)
@@ -253,7 +261,7 @@ def _type_page(data):
         known = _KIND_LABELS
         prefix = "type-"
         heading = "Resource types"
-        intro = f"{len(entries)} reviewed references grouped by resource type."
+        intro = f"{len(entries)} references grouped by resource type."
 
     group_index = []
     sections = []

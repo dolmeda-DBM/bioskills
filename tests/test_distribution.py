@@ -12,6 +12,7 @@ import unittest
 from urllib.parse import parse_qs, urlsplit
 
 import bioskills
+from render_catalogue import DISCLAIMER
 
 
 ROOT = bioskills.ROOT
@@ -29,6 +30,17 @@ class SiteFiles(HTMLParser):
 
 
 class DistributionTests(unittest.TestCase):
+    def test_disclaimer_on_catalogue_surfaces(self):
+        for phrase in ("only collects references", "not evaluated or validated",
+                       "does not imply endorsement", "at your own risk"):
+            self.assertIn(phrase, DISCLAIMER)
+        for file in ("README.md", "SKILL.md", "index.html",
+                     "docs/by-source.md", "docs/by-type.md",
+                     "docs/by-source.html", "docs/by-type.html"):
+            with self.subTest(file=file):
+                text = " ".join((ROOT / file).read_text(encoding="utf-8").split())
+                self.assertEqual(text.count(DISCLAIMER), 1)
+
     def test_minimal_installation(self):
         with tempfile.TemporaryDirectory() as work:
             folder = Path(work) / "bioskills"

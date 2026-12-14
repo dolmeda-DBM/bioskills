@@ -7,10 +7,12 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**593 skills · 2 MCP servers · 19 sources**
+**611 skills · 2 MCP servers · 20 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
+
+> **Disclaimer.** BioSkills only collects references to third-party skills and MCP servers. We have not evaluated or validated these tools. Inclusion does not imply endorsement. You use these tools at your own risk and are responsible for any consequences.
 
 ## How to install the skill
 
@@ -48,8 +50,8 @@ link, so use general terms rather than patient details or unpublished results.
 Open **Details** to compare inputs, outputs, software and requirements where
 documented. Missing information means *not recorded*, not *not required*.
 Check the original skill for current instructions, licence terms and data
-handling. Listing a skill does not establish that it is installed, compatible
-with your system or scientifically validated.
+handling. The source checks below cover catalogue metadata, not tool performance,
+safety or compatibility with your system.
 
 ## Search from the command line
 
@@ -89,6 +91,7 @@ the source and the full ID before choosing one.
 | [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-13 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
+| [Literature Review Skills by Xuzhen Li](https://github.com/Xuzhen-Li/literature-review-skills) | 18 | 2026-12-14 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
 | [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
 | [NVIDIA MedTech Medical AI Skills](https://github.com/NVIDIA-Medtech/medical-AI-skills) | 26 | 2026-12-14 |
@@ -99,7 +102,7 @@ the source and the full ID before choosing one.
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
-| **Total** | **595** | |
+| **Total** | **613** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -123,6 +126,11 @@ table row. Copies distributed with plugins do not count as additional skills.
 lists 17 [research tools](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=MedTech+wrapper) and 9 [technical verifiers](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=verifier).
 The verifiers inspect outputs or records; they do not establish clinical
 accuracy. The two test fixtures are not catalogue entries.
+
+[Literature Review Skills by Xuzhen Li](https://dolmeda-dbm.github.io/bioskills/#source=literature-review-skills)
+covers 18 tasks from scoping a review to responding to reviewers.
+Its `review-writing` entry revises an existing draft, whereas LabClaw’s
+entry of the same name starts from an outline.
 
 [SpikeLab](https://dolmeda-dbm.github.io/bioskills/#source=spikelab)
 includes five skills and a separate MCP server. For raw electrophysiology

@@ -74,5 +74,13 @@
   {"query":"neuroscience education", "expect":["spikelab:spikelab-educator"]},
   {"query":"SpikeLab unit tests", "expect":["spikelab:spikelab-developer"]},
   {"query":"SpikeLab API documentation", "expect":["spikelab:spikelab-map-updater"]},
-  {"query":"SpikeLab MCP server", "expect":["spikelab:spikelab-mcp"]}
+  {"query":"SpikeLab MCP server", "expect":["spikelab:spikelab-mcp"]},
+  {"query":"PICO search strategy", "expect":["literature-review-skills:search-strategy-builder"]},
+  {"query":"PRISMA 2020 screening", "expect":["literature-review-skills:literature-screening"]},
+  {"query":"deduplicate references", "expect":["literature-review-skills:search-export-and-dedup"]},
+  {"query":"Zotero fields", "expect":["literature-review-skills:review-writing"]},
+  {"query":"evidence table page locators", "expect":["literature-review-skills:paper-deep-reading"]},
+  {"query":"figure permissions RightsLink", "expect":["literature-review-skills:figure-permissions"]},
+  {"query":"journal shortlist", "expect":["literature-review-skills:journal-selection"]},
+  {"query":"submission checklist", "expect":["literature-review-skills:submission-package"]}
 ]

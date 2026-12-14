@@ -95,6 +95,11 @@
       "label": "Braingeneers SpikeLab",
       "url": "https://github.com/braingeneers/SpikeLab",
       "checked_at": "2026-12-14T06:35:35+00:00"
+    },
+    "literature-review-skills": {
+      "label": "Literature Review Skills by Xuzhen Li",
+      "url": "https://github.com/Xuzhen-Li/literature-review-skills",
+      "checked_at": "2026-12-14T06:39:51+00:00"
     }
   },
   "entries": [
@@ -17307,6 +17312,630 @@
       ],
       "execution": [
         "Local stdio server"
+      ]
+    },
+    {
+      "id": "literature-review-skills:review-orchestrator",
+      "source": "literature-review-skills",
+      "name": "review-orchestrator",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-orchestrator/SKILL.md"
+      ],
+      "description": "Identify the current stage of a literature review from its project records and recommend the next task, stopping when an author decision is still pending.",
+      "keywords": [
+        "review workflow",
+        "human approval",
+        "review project status",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Project configuration",
+        "Review log"
+      ],
+      "outputs": [
+        "Current stage",
+        "Next task or outstanding decision"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-project-setup",
+      "source": "literature-review-skills",
+      "name": "review-project-setup",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "evidence-synthesis",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-project-setup/SKILL.md"
+      ],
+      "description": "Set up a narrative, systematic, scoping or umbrella review by recording the topic, audience, timeline and available search resources.",
+      "keywords": [
+        "review protocol setup",
+        "scoping review",
+        "umbrella review",
+        "narrative review",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Topic and review type",
+        "Audience and timeline"
+      ],
+      "outputs": [
+        "Review project folders",
+        "Project configuration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-scoping-and-gaps",
+      "source": "literature-review-skills",
+      "name": "review-scoping-and-gaps",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "evidence-synthesis",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-scoping-and-gaps/SKILL.md"
+      ],
+      "description": "Survey the literature around a topic, compare candidate questions and document evidence gaps and feasibility before the authors choose a scope.",
+      "keywords": [
+        "research gaps",
+        "landscape scan",
+        "review feasibility",
+        "scoping review",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Proposed review topic"
+      ],
+      "outputs": [
+        "Candidate questions",
+        "Gap statements",
+        "Feasibility counts"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:search-strategy-builder",
+      "source": "literature-review-skills",
+      "name": "search-strategy-builder",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/search-strategy-builder/SKILL.md"
+      ],
+      "description": "Translate a PICO, PEO or SPIDER question into database-specific search strings and document the search for PRISMA-S reporting.",
+      "keywords": [
+        "PICO search strategy",
+        "MeSH",
+        "PRISMA-S",
+        "PubMed",
+        "Scopus",
+        "Web of Science",
+        "PEO",
+        "SPIDER",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Review question and concepts"
+      ],
+      "outputs": [
+        "Search strings",
+        "Hit counts",
+        "Search methods text"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:search-export-and-dedup",
+      "source": "literature-review-skills",
+      "name": "search-export-and-dedup",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/search-export-and-dedup/SKILL.md"
+      ],
+      "description": "Combine search results from multiple databases, remove duplicate citations and record identification counts for the PRISMA flow diagram.",
+      "keywords": [
+        "deduplicate references",
+        "citation deduplication",
+        "PRISMA identification",
+        "database exports",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Approved search strings",
+        "Optional database exports"
+      ],
+      "outputs": [
+        "Source CSV files",
+        "Deduplicated references",
+        "Identification counts"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:literature-screening",
+      "source": "literature-review-skills",
+      "name": "literature-screening",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/literature-screening/SKILL.md"
+      ],
+      "description": "Apply eligibility criteria to titles, abstracts and full texts. Record exclusions and reconcile PRISMA 2020 flow counts with the deduplicated library.",
+      "keywords": [
+        "literature screening",
+        "PRISMA 2020",
+        "eligibility criteria",
+        "full text screening",
+        "Cohen kappa",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Deduplicated library",
+        "Inclusion and exclusion criteria"
+      ],
+      "outputs": [
+        "Screening decisions",
+        "Reasons for exclusion",
+        "PRISMA flow counts"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:zotero-library-sync",
+      "source": "literature-review-skills",
+      "name": "zotero-library-sync",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/zotero-library-sync/SKILL.md"
+      ],
+      "description": "Locate open-access PDFs for included papers, document retrieval routes and flag missing texts. Zotero import and collection management are optional.",
+      "keywords": [
+        "open access PDFs",
+        "full text retrieval",
+        "Unpaywall",
+        "Zotero library",
+        "Europe PMC",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Included references"
+      ],
+      "outputs": [
+        "PDF retrieval log",
+        "Missing full texts",
+        "Optional Zotero collection"
+      ],
+      "license": "MIT",
+      "software": [
+        "Zotero"
+      ]
+    },
+    {
+      "id": "literature-review-skills:paper-deep-reading",
+      "source": "literature-review-skills",
+      "name": "paper-deep-reading",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "evidence-synthesis",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/paper-deep-reading/SKILL.md"
+      ],
+      "description": "Extract findings from individual papers into an evidence table, linking each finding to a page in the source text.",
+      "keywords": [
+        "evidence extraction",
+        "page locators",
+        "evidence table",
+        "structured reading notes",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Included full-text papers"
+      ],
+      "outputs": [
+        "Paper notes",
+        "Evidence rows with page numbers"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:exemplar-review-analysis",
+      "source": "literature-review-skills",
+      "name": "exemplar-review-analysis",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/exemplar-review-analysis/SKILL.md"
+      ],
+      "description": "Compare three to five published reviews to describe their structure, section lengths, use of figures, citation density and tone.",
+      "keywords": [
+        "journal style brief",
+        "exemplar reviews",
+        "citation density",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Recent review articles"
+      ],
+      "outputs": [
+        "Editorial style brief"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-outline-builder",
+      "source": "literature-review-skills",
+      "name": "review-outline-builder",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-outline-builder/SKILL.md"
+      ],
+      "description": "Build a thematic outline linking section claims to evidence identifiers, proposed figures and a word budget. Include limitations and open questions.",
+      "keywords": [
+        "review outline",
+        "evidence mapping",
+        "word budget",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Evidence table",
+        "Target length"
+      ],
+      "outputs": [
+        "Annotated outline",
+        "Section word budgets"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-figures-and-tables",
+      "source": "literature-review-skills",
+      "name": "review-figures-and-tables",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "research-writing",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-figures-and-tables/SKILL.md"
+      ],
+      "description": "Plan figures and synthesis tables for a review, distinguishing original artwork from adapted or reused material in a figure ledger.",
+      "keywords": [
+        "synthesis tables",
+        "figure planning",
+        "argument map",
+        "figure ledger",
+        "SVG",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Review outline",
+        "Evidence table"
+      ],
+      "outputs": [
+        "Figure plan",
+        "Comparison tables",
+        "Artwork provenance"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-section-drafter",
+      "source": "literature-review-skills",
+      "name": "review-section-drafter",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-section-drafter/SKILL.md"
+      ],
+      "description": "Draft one review section from its outline and supporting evidence, qualifying claims according to the strength of the findings.",
+      "keywords": [
+        "section drafting",
+        "evidence based writing",
+        "limitations",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Approved outline",
+        "Evidence table"
+      ],
+      "outputs": [
+        "Review section draft"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:journal-selection",
+      "source": "literature-review-skills",
+      "name": "journal-selection",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/journal-selection/SKILL.md"
+      ],
+      "description": "Compare journals that publish reviews using scope, invitation rules, indexing, fees and turnaround information from dated journal pages.",
+      "keywords": [
+        "journal shortlist",
+        "article processing charges",
+        "APC",
+        "journal selection",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Manuscript scope",
+        "Journal requirements"
+      ],
+      "outputs": [
+        "Journal comparison",
+        "Suggested venue"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:manuscript-polishing",
+      "source": "literature-review-skills",
+      "name": "manuscript-polishing",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/manuscript-polishing/SKILL.md"
+      ],
+      "description": "Edit a completed review for journal style and length, audit claims against the evidence table and identify overstatements.",
+      "keywords": [
+        "manuscript polishing",
+        "word limit",
+        "claim audit",
+        "DOCX",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Review draft",
+        "Style brief",
+        "Evidence table"
+      ],
+      "outputs": [
+        "Edited manuscript",
+        "Change log"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:figure-permissions",
+      "source": "literature-review-skills",
+      "name": "figure-permissions",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/figure-permissions/SKILL.md"
+      ],
+      "description": "Check reuse terms for each adapted or reproduced figure, record the credit line and draft permission requests for the author to send.",
+      "keywords": [
+        "figure permissions",
+        "RightsLink",
+        "image reuse",
+        "attribution",
+        "copyright",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Figure ledger",
+        "Source licences"
+      ],
+      "outputs": [
+        "Permissions record",
+        "Draft requests",
+        "Credit lines"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:submission-package",
+      "source": "literature-review-skills",
+      "name": "submission-package",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/submission-package/SKILL.md"
+      ],
+      "description": "Prepare a journal-specific cover letter, title page, declarations, reviewer suggestions and an upload checklist. Submission stays with the authors.",
+      "keywords": [
+        "cover letter",
+        "CRediT",
+        "submission checklist",
+        "conflict declarations",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Manuscript",
+        "Journal author instructions"
+      ],
+      "outputs": [
+        "Submission documents",
+        "Upload checklist"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:reviewer-response",
+      "source": "literature-review-skills",
+      "name": "reviewer-response",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/reviewer-response/SKILL.md"
+      ],
+      "description": "Draft a point-by-point response to reviewers that links numbered comments to changes actually made in the manuscript.",
+      "keywords": [
+        "response to reviewers",
+        "rebuttal letter",
+        "revision tracking",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Reviewer comments",
+        "Documented manuscript changes"
+      ],
+      "outputs": [
+        "Point-by-point response draft"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "literature-review-skills:review-writing",
+      "source": "literature-review-skills",
+      "name": "review-writing",
+      "revision": "0d1b1d4f137d33a26520e8b6b831143465d48244",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/review-writing/SKILL.md"
+      ],
+      "description": "Restructure an existing literature review around questions or mechanisms. For Word drafts, preserve live Zotero citation fields and check the rendered pages.",
+      "keywords": [
+        "review revision",
+        "Zotero fields",
+        "Word manuscript",
+        "DOCX",
+        "argument structure",
+        "Xuzhen Li"
+      ],
+      "inputs": [
+        "Existing review draft or Word document"
+      ],
+      "outputs": [
+        "Revised review manuscript",
+        "Page checks"
+      ],
+      "license": "MIT",
+      "software": [
+        "Zotero"
       ]
     }
   ]
