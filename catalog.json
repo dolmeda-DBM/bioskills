@@ -80,6 +80,11 @@
       "label": "Academic Writing Skills",
       "url": "https://github.com/WenyuChiou/academic-writing-skills",
       "checked_at": "2026-12-13T13:31:06+00:00"
+    },
+    "nvidia-medtech": {
+      "label": "NVIDIA MedTech Medical AI Skills",
+      "url": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
+      "checked_at": "2026-12-14T06:04:37+00:00"
     }
   },
   "entries": [
@@ -4881,7 +4886,8 @@
       "description": "Find and retrieve public DICOM images from the NCI cancer imaging archive.",
       "categories": [
         "clinical-research",
-        "databases"
+        "databases",
+        "medical-imaging"
       ],
       "keywords": [
         "IDC",
@@ -6275,7 +6281,8 @@
       "description": "Check DICOM metadata, image frames and compression and review de-identification of medical images.",
       "categories": [
         "clinical-research",
-        "data-preparation-qc"
+        "data-preparation-qc",
+        "medical-imaging"
       ],
       "keywords": [
         "DICOM",
@@ -6307,7 +6314,8 @@
       "description": "Assess predictive models on electronic health records, medical images and physiological signals.",
       "categories": [
         "clinical-research",
-        "machine-learning"
+        "machine-learning",
+        "medical-imaging"
       ],
       "keywords": [
         "predictive modelling",
@@ -10458,7 +10466,8 @@
       "description": "Inspect medical imaging files and their DICOM metadata in Python.",
       "categories": [
         "clinical-research",
-        "data-preparation-qc"
+        "data-preparation-qc",
+        "medical-imaging"
       ],
       "keywords": [
         "DICOM",
@@ -16107,6 +16116,915 @@
         "supervised learning",
         "model adaptation"
       ]
+    },
+    {
+      "id": "nvidia-medtech:dicom-metadata-extract",
+      "source": "nvidia-medtech",
+      "name": "dicom-metadata-extract",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/dicom-metadata-extract/SKILL.md"
+      ],
+      "description": "Read selected DICOM header fields without loading pixels and flag populated identifiers. The flags do not establish that the image is anonymous.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "DICOM metadata extraction",
+        "PHI tags",
+        "header fields"
+      ],
+      "inputs": [
+        "Single DICOM file"
+      ],
+      "outputs": [
+        "Header metadata",
+        "PHI tag flags"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "requirements": [
+        "No GPU required for this utility"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:dicom-series-preflight",
+      "source": "nvidia-medtech",
+      "name": "dicom-series-preflight",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/dicom-series-preflight/SKILL.md"
+      ],
+      "description": "Check headers across a DICOM series for inconsistent orientation, spacing, dimensions or frame counts before conversion.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "DICOM series preflight",
+        "slice spacing",
+        "orientation",
+        "quality control"
+      ],
+      "inputs": [
+        "DICOM series directory"
+      ],
+      "outputs": [
+        "JSON findings",
+        "Pass, warning or failure"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "requirements": [
+        "No GPU required for this utility"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:dicom-series-to-volume",
+      "source": "nvidia-medtech",
+      "name": "dicom-series-to-volume",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/dicom-series-to-volume/SKILL.md"
+      ],
+      "description": "Convert a single CT series from DICOM to a NIfTI volume in Hounsfield units and record its spatial transform. Multi-frame DICOM is not supported.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "DICOM to NIfTI",
+        "CT conversion",
+        "Hounsfield units",
+        "affine"
+      ],
+      "inputs": [
+        "Single CT DICOM series"
+      ],
+      "outputs": [
+        "NIfTI volume",
+        "Spatial geometry record"
+      ],
+      "license": "Apache-2.0",
+      "requirements": [
+        "No GPU required for this utility"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:enable-monai-mlflow-tracking",
+      "source": "nvidia-medtech",
+      "name": "enable-monai-mlflow-tracking",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "medical-imaging",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/enable-monai-mlflow-tracking/SKILL.md"
+      ],
+      "description": "Add live MLflow tracking to a MONAI bundle through a separate configuration overlay for training, evaluation or inference.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "MONAI MLflow tracking",
+        "live experiment tracking",
+        "configuration overlay"
+      ],
+      "inputs": [
+        "MONAI bundle configuration in JSON or YAML"
+      ],
+      "outputs": [
+        "Tracking overlay"
+      ],
+      "license": "CC-BY-4.0 AND Apache-2.0",
+      "software": [
+        "MONAI",
+        "MLflow"
+      ],
+      "requirements": [
+        "No GPU required for this utility"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:medtech-model-evidence-export",
+      "source": "nvidia-medtech",
+      "name": "medtech-model-evidence-export",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "medical-imaging",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/medtech-model-evidence-export/SKILL.md"
+      ],
+      "description": "Export selected metadata, settings and quality metrics from a completed medical imaging run to MLflow. Unlike live tracking, this works after inference.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "post hoc export",
+        "model evidence",
+        "MLflow"
+      ],
+      "inputs": [
+        "Completed inference run or evidence pack"
+      ],
+      "outputs": [
+        "MLflow records",
+        "Optional review artefacts"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "MLflow"
+      ],
+      "requirements": [
+        "No GPU required for this utility"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-monai-autoresearch",
+      "source": "nvidia-medtech",
+      "name": "nv-monai-autoresearch",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "medical-imaging",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-monai-autoresearch/SKILL.md"
+      ],
+      "description": "Organise medical imaging experiments with MONAI research templates and check the resulting records. This is not a standalone inference model.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "medical imaging research",
+        "experiment records",
+        "MIAgent"
+      ],
+      "inputs": [
+        "Research task and experiment records"
+      ],
+      "outputs": [
+        "Checked experiment records"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-MONAI-Autoresearch"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-generate-ct-rflow",
+      "source": "nvidia-medtech",
+      "name": "nv-generate-ct-rflow",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-ct-rflow/SKILL.md"
+      ],
+      "description": "Generate synthetic CT volumes with corresponding anatomical label masks for imaging research.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "synthetic CT",
+        "computed tomography",
+        "anatomy masks",
+        "rectified flow"
+      ],
+      "inputs": [
+        "Generation settings in JSON"
+      ],
+      "outputs": [
+        "Synthetic CT volumes",
+        "Anatomical masks"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Generate-CTMR"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-generate-mr",
+      "source": "nvidia-medtech",
+      "name": "nv-generate-mr",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-mr/SKILL.md"
+      ],
+      "description": "Generate synthetic body MRI volumes with the body MR model, distinct from the dedicated brain MRI model.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "synthetic body MRI",
+        "magnetic resonance imaging",
+        "rflow-mr"
+      ],
+      "inputs": [
+        "Generation settings in JSON"
+      ],
+      "outputs": [
+        "Synthetic body MRI volumes"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Generate-CTMR"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-generate-mr-brain",
+      "source": "nvidia-medtech",
+      "name": "nv-generate-mr-brain",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning",
+        "neuroscience"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-mr-brain/SKILL.md"
+      ],
+      "description": "Generate synthetic brain MRI volumes for research, including T1, T2, FLAIR, SWI and MR angiography.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "synthetic brain MRI",
+        "FLAIR",
+        "MRA",
+        "SWI"
+      ],
+      "inputs": [
+        "Generation settings in JSON"
+      ],
+      "outputs": [
+        "Synthetic brain MRI volumes"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Generate-CTMR MR-Brain"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-generate-mr-brain-finetune",
+      "source": "nvidia-medtech",
+      "name": "nv-generate-mr-brain-finetune",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning",
+        "neuroscience"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-mr-brain-finetune/SKILL.md"
+      ],
+      "description": "Adapt the MR-Brain model to a collection of brain MRI volumes in NIfTI format. This produces a model checkpoint rather than synthetic images.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "brain MRI fine tuning",
+        "MR-Brain",
+        "NIfTI"
+      ],
+      "inputs": [
+        "JSON listing of brain MRI volumes"
+      ],
+      "outputs": [
+        "PyTorch checkpoint"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Generate-CTMR MR-Brain"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-generate-vae-finetune",
+      "source": "nvidia-medtech",
+      "name": "nv-generate-vae-finetune",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-generate-vae-finetune/SKILL.md"
+      ],
+      "description": "Fine-tune the MAISI variational autoencoder on CT or MRI volumes for research on medical image synthesis.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "MAISI VAE",
+        "variational autoencoder",
+        "fine tuning",
+        "NIfTI"
+      ],
+      "inputs": [
+        "JSON listing of CT or MRI volumes"
+      ],
+      "outputs": [
+        "PyTorch checkpoint"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Generate-CTMR"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-reason-ct",
+      "source": "nvidia-medtech",
+      "name": "nv-reason-ct",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-reason-ct/SKILL.md"
+      ],
+      "description": "Evaluate the text response of NV-Reason-CT to a question about a single chest or abdominal CT volume. Research use only.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "CT reasoning",
+        "chest CT",
+        "abdominal CT",
+        "visual question answering"
+      ],
+      "inputs": [
+        "3D NIfTI CT volume",
+        "Text prompt"
+      ],
+      "outputs": [
+        "Model response"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Reason-CT"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-reason-cxr",
+      "source": "nvidia-medtech",
+      "name": "nv-reason-cxr",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-reason-cxr/SKILL.md"
+      ],
+      "description": "Check the interface or run a research test of a chest X-ray reasoning model. Its responses are not radiology reports.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "chest X-ray",
+        "chest radiograph",
+        "CXR reasoning"
+      ],
+      "inputs": [
+        "Test configuration",
+        "PNG or JPEG chest radiograph for inference"
+      ],
+      "outputs": [
+        "Interface checks or model response"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Reason-CXR"
+      ],
+      "requirements": [
+        "CUDA GPU for local inference"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-reason-pathwsi",
+      "source": "nvidia-medtech",
+      "name": "nv-reason-pathwsi",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning",
+        "microscopy"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-reason-pathwsi/SKILL.md"
+      ],
+      "description": "Query a pathology model on one histology tile or patch in PNG or JPEG format. It does not accept a whole-slide file or provide a diagnosis.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "digital pathology",
+        "histology tiles",
+        "whole slide imaging",
+        "WSI patches",
+        "PathWSI"
+      ],
+      "inputs": [
+        "PNG or JPEG pathology patch",
+        "Text prompt"
+      ],
+      "outputs": [
+        "Research model response"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Reason-PathWSI"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-segment-ct",
+      "source": "nvidia-medtech",
+      "name": "nv-segment-ct",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-segment-ct/SKILL.md"
+      ],
+      "description": "Segment anatomical structures in a CT volume with VISTA3D and record the resulting label map for technical review.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "CT segmentation",
+        "computed tomography",
+        "VISTA3D",
+        "anatomical labels"
+      ],
+      "inputs": [
+        "CT volume in NIfTI format"
+      ],
+      "outputs": [
+        "NIfTI label map",
+        "Run evidence"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Segment-CT",
+        "VISTA3D"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-segment-ctmr",
+      "source": "nvidia-medtech",
+      "name": "nv-segment-ctmr",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-segment-ctmr/SKILL.md"
+      ],
+      "description": "Produce anatomical label maps from CT or MRI volumes with the multimodal NV-Segment-CTMR model.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "MRI segmentation",
+        "CT MRI segmentation",
+        "anatomical labels"
+      ],
+      "inputs": [
+        "CT or MRI volume in NIfTI format"
+      ],
+      "outputs": [
+        "NIfTI label map",
+        "Run evidence"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Segment-CTMR"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:nv-segment-ct-finetune",
+      "source": "nvidia-medtech",
+      "name": "nv-segment-ct-finetune",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-segment-ct-finetune/SKILL.md"
+      ],
+      "description": "Fine-tune VISTA3D on labelled CT volumes for a research segmentation task and retain the resulting model checkpoint.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "MedTech wrapper",
+        "CT segmentation fine tuning",
+        "VISTA3D",
+        "labelled imaging data"
+      ],
+      "inputs": [
+        "Labelled CT NIfTI dataset"
+      ],
+      "outputs": [
+        "PyTorch checkpoint",
+        "Training records"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "software": [
+        "NV-Segment-CT",
+        "VISTA3D"
+      ],
+      "requirements": [
+        "CUDA GPU"
+      ]
+    },
+    {
+      "id": "nvidia-medtech:ct-segmentation-finetune-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "ct-segmentation-finetune-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/ct-segmentation-finetune-quality-v1/SKILL.md"
+      ],
+      "description": "Audit the saved checkpoint, training trajectory and dataset checks from a CT segmentation fine-tuning run.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "CT training audit",
+        "checkpoint quality",
+        "technical verification"
+      ],
+      "inputs": [
+        "NV-Segment-CT fine-tuning evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:ct-segmentation-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "ct-segmentation-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/ct-segmentation-quality-v1/SKILL.md"
+      ],
+      "description": "Check CT segmentation label maps for readability and anatomical plausibility, including fragmentation and volume bounds. This is not a clinical accuracy test.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "CT segmentation quality",
+        "label map quality control",
+        "technical verification"
+      ],
+      "inputs": [
+        "CT segmentation evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:ct-synthesis-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "ct-synthesis-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/ct-synthesis-quality-v1/SKILL.md"
+      ],
+      "description": "Compare synthetic CT images with their masks for matching geometry, plausible Hounsfield units and consistent labels.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "synthetic CT quality",
+        "mask geometry",
+        "technical verification"
+      ],
+      "inputs": [
+        "NV-Generate-CT evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:dicom-metadata-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "dicom-metadata-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/dicom-metadata-quality-v1/SKILL.md"
+      ],
+      "description": "Check whether a DICOM metadata report contains the required header facts and consistent identifier flags. This does not certify de-identification.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "DICOM metadata quality",
+        "PHI audit",
+        "technical verification"
+      ],
+      "inputs": [
+        "DICOM metadata extraction evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:dicom-preflight-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "dicom-preflight-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/dicom-preflight-quality-v1/SKILL.md"
+      ],
+      "description": "Audit the verdict from a DICOM series preflight against recorded findings on corruption, orientation, identifier flags and consistency.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "DICOM preflight audit",
+        "series quality",
+        "technical verification"
+      ],
+      "inputs": [
+        "DICOM preflight evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:dicom-volume-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "dicom-volume-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/dicom-volume-quality-v1/SKILL.md"
+      ],
+      "description": "Compare the recorded geometry of a DICOM conversion with the actual NIfTI volume to detect discrepancies in the spatial transform.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "NIfTI geometry verification",
+        "DICOM conversion audit",
+        "technical verification"
+      ],
+      "inputs": [
+        "Conversion evidence pack",
+        "NIfTI volume"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:mr-synthesis-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "mr-synthesis-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/mr-synthesis-quality-v1/SKILL.md"
+      ],
+      "description": "Check synthetic body or brain MRI volumes for expected geometry and finite, nonconstant intensity values.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "synthetic MRI quality",
+        "intensity checks",
+        "technical verification"
+      ],
+      "inputs": [
+        "MR synthesis evidence pack",
+        "Generated NIfTI volumes"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:nv-reason-cxr-quality-v1",
+      "source": "nvidia-medtech",
+      "name": "nv-reason-cxr-quality-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "medical-imaging",
+        "data-preparation-qc",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/nv-reason-cxr-quality-v1/SKILL.md"
+      ],
+      "description": "Check image hashes, runtime identity and response format in a chest X-ray model test. The checks do not assess diagnostic accuracy.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "chest X-ray audit",
+        "CXR response format",
+        "technical verification"
+      ],
+      "inputs": [
+        "NV-Reason-CXR evidence pack"
+      ],
+      "outputs": [
+        "Technical verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
+    },
+    {
+      "id": "nvidia-medtech:skill-completeness-v1",
+      "source": "nvidia-medtech",
+      "name": "skill-completeness-v1",
+      "revision": "14bd24eab105ef7e187117096084f6511bb83814",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/skill-completeness-v1/SKILL.md"
+      ],
+      "description": "Audit the files and manifest of a MedTech skill or verifier for missing declarations, validation checks and test fixtures.",
+      "keywords": [
+        "NVIDIA MedTech",
+        "verifier",
+        "skill completeness",
+        "manifest audit",
+        "test fixtures"
+      ],
+      "inputs": [
+        "Skill or verifier directory"
+      ],
+      "outputs": [
+        "Structural verification findings"
+      ],
+      "license": "Apache-2.0 AND CC-BY-4.0"
     }
   ]
 }

@@ -7,7 +7,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**562 skills · 16 sources**
+**588 skills · 17 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -91,12 +91,13 @@ the source and the full ID before choosing one.
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
 | [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
+| [NVIDIA MedTech Medical AI Skills](https://github.com/NVIDIA-Medtech/medical-AI-skills) | 26 | 2026-12-14 |
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
-| **Total** | **562** | |
+| **Total** | **588** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -115,6 +116,11 @@ filter covers all 52 entries in the [official Skill Catalog](https://github.com/
 11 library skills, 26 open-model skills, 13 NIM skills and 2 workflows.
 Each name has its own record, even when NVIDIA lists several names in one
 table row. Copies distributed with plugins do not count as additional skills.
+
+[NVIDIA MedTech](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech)
+lists 17 [research tools](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=MedTech+wrapper) and 9 [technical verifiers](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=verifier).
+The verifiers inspect outputs or records; they do not establish clinical
+accuracy. The two test fixtures are not catalogue entries.
 
 [Anthropic’s bio-research plugin](plugins/bio-research.md) is listed
 separately. Its six skills and eleven MCP connectors are not included in

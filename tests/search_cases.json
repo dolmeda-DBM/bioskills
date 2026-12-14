@@ -58,5 +58,13 @@
   {"query":"cuEquivariance PyTorch", "expect":["nvidia-bionemo:cuequivariance-torch"]},
   {"query":"OpenMM benchmark", "expect":["nvidia-bionemo:cupotential-benchmark"]},
   {"query":"KERMT training monitor", "expect":["nvidia-bionemo:kermt-monitor"]},
-  {"query":"KERMT molecular embeddings", "expect":["nvidia-bionemo:kermt-embed"]}
+  {"query":"KERMT molecular embeddings", "expect":["nvidia-bionemo:kermt-embed"]},
+  {"query":"DICOM to NIfTI", "expect":["nvidia-medtech:dicom-series-to-volume"]},
+  {"query":"MONAI MLflow tracking", "expect":["nvidia-medtech:enable-monai-mlflow-tracking"]},
+  {"query":"CT segmentation", "expect":["nvidia-medtech:nv-segment-ct"]},
+  {"query":"MRI segmentation", "expect":["nvidia-medtech:nv-segment-ctmr"]},
+  {"query":"histology tiles PathWSI", "expect":["nvidia-medtech:nv-reason-pathwsi"]},
+  {"query":"synthetic brain MRI", "expect":["nvidia-medtech:nv-generate-mr-brain"]},
+  {"query":"NIfTI geometry verification", "expect":["nvidia-medtech:dicom-volume-quality-v1"]},
+  {"query":"chest X-ray audit", "expect":["nvidia-medtech:nv-reason-cxr-quality-v1"]}
 ]

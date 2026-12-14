@@ -33,5 +33,6 @@
   "evidence-synthesis": "Evidence synthesis and critical appraisal",
   "computational-tools": "Computational methods and infrastructure",
   "software-development": "Software development and testing",
-  "other": "Other"
+  "other": "Other",
+  "medical-imaging": "Medical imaging"
 }

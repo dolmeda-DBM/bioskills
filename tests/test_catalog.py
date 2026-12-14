@@ -175,6 +175,17 @@ class CatalogueTest(unittest.TestCase):
             else:
                 self.assertTrue(ref.endswith("/" + name + "/SKILL.md"))
 
+    def test_medtech_roles(self):
+        rows = list(bioskills.search(self.data, source="nvidia-medtech"))
+        self.assertEqual(len(rows), 26)
+        for query, folder, count in (("MedTech wrapper", "skills", 17),
+                                     ("verifier", "verifiers", 9)):
+            expected = {r["id"] for r in rows if r["references"][0].endswith(
+                f"/{folder}/{r['name']}/SKILL.md")}
+            self.assertEqual(len(expected), count)
+            results = bioskills.search(self.data, query, source="nvidia-medtech")
+            self.assertEqual({r["id"] for r in results}, expected)
+
     def test_scientific_metadata(self):
         for row in self.data["entries"]:
             with self.subTest(id=row["id"]):
