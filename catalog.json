@@ -115,6 +115,11 @@
       "label": "K-Dense Drug Discovery Agent Skills",
       "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
       "checked_at": "2026-12-15T05:30:42+00:00"
+    },
+    "neurite-quant": {
+      "label": "Brightfield Neurite Quant by Tingxi Tang",
+      "url": "https://github.com/TingxiTang/brightfield-neurite-quant",
+      "checked_at": "2026-12-15T06:12:06+00:00"
     }
   },
   "entries": [
@@ -19401,6 +19406,61 @@
         "RNA therapeutics"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "neurite-quant:neurite-quant",
+      "source": "neurite-quant",
+      "name": "neurite-quant",
+      "revision": "a0190393892a179dfb47ea01aeb2c4e03b57db37",
+      "areas": [
+        "imaging"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "microscopy",
+        "neuroscience",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md"
+      ],
+      "description": "Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field.",
+      "keywords": [
+        "neurite tracing",
+        "neurite outgrowth",
+        "brightfield microscopy",
+        "phase contrast",
+        "Fiji",
+        "ImageJ",
+        "Labkit",
+        "skeleton analysis",
+        "QC overlays"
+      ],
+      "inputs": [
+        "Single-plane TIFF, PNG or JPEG images",
+        "Pixel size in micrometres"
+      ],
+      "outputs": [
+        "Per-image CSV measurements",
+        "Quality control overlays"
+      ],
+      "software": [
+        "Fiji",
+        "Labkit",
+        "Ridge Detection",
+        "Skeletonize3D",
+        "AnalyzeSkeleton"
+      ],
+      "requirements": [
+        "Project files and bundled classifier",
+        "Python 3 for batch processing"
+      ],
+      "execution": [
+        "Local"
+      ],
+      "license": "MIT for code and documentation; see ASSETS.md for classifier and image terms"
     }
   ]
 }

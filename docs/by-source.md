@@ -62,6 +62,10 @@
 - **`spikelab-mcp`** — Access SpikeLab through a Model Context Protocol server to load, analyse and export neuronal spike trains in an analysis workspace. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/docs/source/guides/mcp_server.rst)
 - **`spikelab-spikesorter`** — Sort spikes in electrophysiology recordings with Kilosort2, Kilosort4 or RT-Sort. Review unit quality and visualise the sorting results. Braingeneers SpikeLab · [Repository](https://github.com/braingeneers/SpikeLab/blob/2925c840754643dfbbf679d8e5e080bb2ebbb384/src/spikelab/agent/skills/spikelab-spikesorter/SKILL.md)
 
+## Brightfield Neurite Quant by Tingxi Tang (1)
+
+- **`neurite-quant`** — Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field. Brightfield Neurite Quant by Tingxi Tang · [Repository](https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md)
+
 ## ClawBio (86)
 
 - **`affinity-proteomics`** — Analyse affinity proteomics measurements from Olink or SomaScan assays. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#affinity-proteomics)

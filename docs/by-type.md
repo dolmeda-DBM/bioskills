@@ -206,7 +206,7 @@ An entry can appear under more than one category.
 - **`zarr-python`** — Store and query multidimensional arrays in compressed chunks. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/zarr-python/SKILL.md)
 - **`zotero-library-sync`** — Locate open-access PDFs for included papers, document retrieval routes and flag missing texts. Zotero import and collection management are optional. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/zotero-library-sync/SKILL.md)
 
-## Data preparation and quality control (57)
+## Data preparation and quality control (58)
 
 - **`accession-to-samplesheet`** — Build an nf-core/rnaseq sample sheet from public sequencing accessions and ENA metadata. Bench to Paper Skills · [Repository](https://github.com/javrodriguez/bench-to-paper-skills/blob/c16db896f67b2f11f67d12f145fd4f04b2e09b1a/skills/accession-to-samplesheet/SKILL.md)
 - **`analytical-method-validation`** — Plan and document validation or transfer of an analytical method against relevant standards. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/analytical-method-validation/SKILL.md)
@@ -241,6 +241,7 @@ An entry can appear under more than one category.
 - **`markitdown`** — Convert research documents to Markdown for text analysis and retrieval. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/markitdown/SKILL.md)
 - **`mr-synthesis-quality-v1`** — Check synthetic body or brain MRI volumes for expected geometry and finite, nonconstant intensity values. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/mr-synthesis-quality-v1/SKILL.md)
 - **`multiqc-reporter`** — Combine quality metrics from FastQC, STAR, Picard and other tools into a MultiQC report. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#multiqc-reporter)
+- **`neurite-quant`** — Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field. Brightfield Neurite Quant by Tingxi Tang · [Repository](https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md)
 - **`nv-reason-cxr-quality-v1`** — Check image hashes, runtime identity and response format in a chest X-ray model test. The checks do not assess diagnostic accuracy. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/verifiers/nv-reason-cxr-quality-v1/SKILL.md)
 - **`ontology-term-resolution`** — Match scientific labels to ontology identifiers and validate existing CURIEs. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/ontology-term-resolution/SKILL.md)
 - **`polars`** — Process tables with lazy queries, parallel execution and streaming when data exceed memory. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/polars/SKILL.md)
@@ -641,7 +642,7 @@ An entry can appear under more than one category.
 - **`wes-clinical-report-en`** — Compile an English-language clinical report in PDF format from whole-exome sequencing results. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wes-clinical-report-en)
 - **`wgs-prs`** — Calculate polygenic risk scores from whole-genome reads or existing variant calls. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wgs-prs)
 
-## Image analysis and microscopy (28)
+## Image analysis and microscopy (29)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
 - **`bootstrap-em-segmentation`** — Adapt a neuron segmentation workflow to a new volume electron microscopy dataset with targeted expert annotations. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/bootstrap-em-segmentation/SKILL.md)
@@ -658,6 +659,7 @@ An entry can appear under more than one category.
 - **`mitonet-inference`** — Segment mitochondria in electron micrographs and distinguish individual mitochondria in 3D with MitoNet. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/mitonet-inference/SKILL.md)
 - **`napari-mcp`** — MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots. Royer Lab napari-mcp · [Repository](https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md)
 - **`napari-viz`** — Inspect multichannel microscopy images and render image stacks, labelled regions and surfaces in napari. SciVisAgentSkills · [Repository](https://github.com/KuangshiAi/SciVisAgentSkills/blob/f1a89ca95db4e9b8926b0577b5fc801b24c16faf/napari-viz/SKILL.md)
+- **`neurite-quant`** — Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field. Brightfield Neurite Quant by Tingxi Tang · [Repository](https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md)
 - **`nv-reason-pathwsi`** — Query a pathology model on one histology tile or patch in PNG or JPEG format. It does not accept a whole-slide file or provide a diagnosis. NVIDIA MedTech Medical AI Skills · [Repository](https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/14bd24eab105ef7e187117096084f6511bb83814/skills/nv-reason-pathwsi/SKILL.md)
 - **`omero-integration`** — Inspect image metadata, tables, annotations and regions of interest on OMERO servers. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/omero-integration/SKILL.md)
 - **`omero-integration`** — Retrieve microscopy images and manage regions of interest on an OMERO server. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/omero-integration/SKILL.md)
@@ -885,9 +887,10 @@ An entry can appear under more than one category.
 - **`tooluniverse-metabolomics`** — Find metabolite records and examine published metabolomics studies. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-metabolomics/SKILL.md)
 - **`tooluniverse-metabolomics-analysis`** — Identify and quantify metabolites and examine which metabolic pathways are represented. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-metabolomics-analysis/SKILL.md)
 
-## Neuroscience and physiological signals (14)
+## Neuroscience and physiological signals (15)
 
 - **`bids`** — Organise and check neuroimaging datasets against the Brain Imaging Data Structure standard. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/bids/SKILL.md)
+- **`neurite-quant`** — Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field. Brightfield Neurite Quant by Tingxi Tang · [Repository](https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md)
 - **`neurokit2`** — Align physiological recordings and compare variability across events and time intervals. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/neurokit2/SKILL.md)
 - **`neurokit2`** — Preprocess and analyse time series of physiological signals. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/med/neurokit2/SKILL.md)
 - **`neuropixels-analysis`** — Correct drift, sort spikes and assess unit quality in Neuropixels recordings with SpikeInterface. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/neuropixels-analysis/SKILL.md)

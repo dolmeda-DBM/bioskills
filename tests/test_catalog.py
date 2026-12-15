@@ -87,6 +87,14 @@ class CatalogueTest(unittest.TestCase):
         ])
         self.assertFalse(list(bioskills.search(self.data, "raw RNA-seq counts", source="lisar")))
 
+    def test_neurite_quant(self):
+        rows = list(bioskills.search(self.data, "neurite tracing", source="neurite-quant",
+            categories=["microscopy", "neuroscience", "data-preparation-qc"]))
+        self.assertEqual([r["id"] for r in rows], ["neurite-quant:neurite-quant"])
+        self.assertEqual(rows[0]["references"], [
+            f"https://github.com/TingxiTang/brightfield-neurite-quant/blob/{rows[0]['revision']}/skills/neurite-quant/SKILL.md"
+        ])
+
     def test_k_dense_drug_discovery(self):
         source = "k-dense-drug-discovery"
         lines = {
