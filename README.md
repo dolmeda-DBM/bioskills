@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**629 skills · 2 MCP servers · 22 sources**
+**666 skills · 2 MCP servers · 23 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -88,6 +88,7 @@ the source and the full ID before choosing one.
 | [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-13 |
 | [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-13 |
+| [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 37 | 2026-12-15 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
 | [lisaR](https://github.com/DBM-OlmedaLab/lisaR) | 1 | 2026-12-14 |
 | [Literature Review Skills by Xuzhen Li](https://github.com/Xuzhen-Li/literature-review-skills) | 18 | 2026-12-14 |
@@ -102,7 +103,7 @@ the source and the full ID before choosing one.
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
-| **Total** | **631** | |
+| **Total** | **668** | |
 
 <!-- END SOURCE COUNTS -->
 
@@ -126,6 +127,12 @@ table row. Copies distributed with plugins do not count as additional skills.
 lists 17 [research tools](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=MedTech+wrapper) and 9 [technical verifiers](https://dolmeda-dbm.github.io/bioskills/#source=nvidia-medtech&q=verifier).
 The verifiers inspect outputs or records; they do not establish clinical
 accuracy. The two test fixtures are not catalogue entries.
+
+[K-Dense Drug Discovery Agent Skills](https://dolmeda-dbm.github.io/bioskills/#source=k-dense-drug-discovery)
+covers 37 topics, from genetic evidence for drug targets to clinical trials
+and post-marketing safety. Each reference points to the corresponding row
+in the K-Dense catalogue. Use the source filter to distinguish these skills
+from those with the same name in K-Dense Scientific Agent Skills.
 
 [Literature Review Skills by Xuzhen Li](https://dolmeda-dbm.github.io/bioskills/#source=literature-review-skills)
 covers 18 tasks from scoping a review to responding to reviewers.

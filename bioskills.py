@@ -143,7 +143,10 @@ def load_catalog(path):
                     valid_server = name == repo.split("/")[-1] and refs == [prefix + "README.md"]
                 requirements(valid_server and re.fullmatch(r"[a-f0-9]{40}", row["revision"]),
                              f"unbound Git reference: {key}")
-            elif (sid == "nvidia-bionemo" and repo == "NVIDIA-BioNeMo/bionemo-agent-toolkit"
+            elif ((sid, repo) in {
+                    ("nvidia-bionemo", "NVIDIA-BioNeMo/bionemo-agent-toolkit"),
+                    ("k-dense-drug-discovery", "K-Dense-AI/drug-discovery-agent-skills"),
+                    }
                     and len(refs) == 1 and refs[0].startswith(prefix + "README.md?")):
                 requirements(re.fullmatch(r"README[.]md[?]plain=1#L[1-9][0-9]*",
                                           refs[0][len(prefix):]),

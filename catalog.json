@@ -110,6 +110,11 @@
       "label": "lisaR",
       "url": "https://github.com/DBM-OlmedaLab/lisaR",
       "checked_at": "2026-12-14T19:00:54+00:00"
+    },
+    "k-dense-drug-discovery": {
+      "label": "K-Dense Drug Discovery Agent Skills",
+      "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+      "checked_at": "2026-12-15T05:30:42+00:00"
     }
   },
   "entries": [
@@ -18521,6 +18526,881 @@
       "references": [
         "https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md"
       ]
+    },
+    {
+      "id": "k-dense-drug-discovery:open-targets",
+      "source": "k-dense-drug-discovery",
+      "name": "open-targets",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "databases",
+        "genomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L140"
+      ],
+      "description": "Open Targets evidence for associations between genes and diseases, including genetic studies and clinical research.",
+      "keywords": [
+        "drug discovery",
+        "Open Targets",
+        "human genetics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:chembl",
+      "source": "k-dense-drug-discovery",
+      "name": "chembl",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "databases",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L141"
+      ],
+      "description": "ChEMBL records of measured compound activity, assay context and structure–activity relationships.",
+      "keywords": [
+        "drug discovery",
+        "ChEMBL",
+        "bioactivity",
+        "structure-activity relationships"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:uniprot-rcsb",
+      "source": "k-dense-drug-discovery",
+      "name": "uniprot-rcsb",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L142"
+      ],
+      "description": "Protein annotations from UniProt and three-dimensional structures in the RCSB Protein Data Bank.",
+      "keywords": [
+        "drug discovery",
+        "UniProt",
+        "RCSB PDB",
+        "protein annotations"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:chemical-space",
+      "source": "k-dense-drug-discovery",
+      "name": "chemical-space",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L143"
+      ],
+      "description": "Chemical space represented in commercial and make-on-demand compound catalogues, including ZINC.",
+      "keywords": [
+        "drug discovery",
+        "chemical space",
+        "compound catalogues",
+        "ZINC"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:patent-landscape",
+      "source": "k-dense-drug-discovery",
+      "name": "patent-landscape",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "literature",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L144"
+      ],
+      "description": "Patent literature on chemical series and the scope of published claims.",
+      "keywords": [
+        "drug discovery",
+        "patents",
+        "intellectual property"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:depmap",
+      "source": "k-dense-drug-discovery",
+      "name": "depmap",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "databases",
+        "pharmacology",
+        "genomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L150"
+      ],
+      "description": "Cancer cell line dependencies and drug sensitivity in the Cancer Dependency Map (DepMap).",
+      "keywords": [
+        "drug discovery",
+        "DepMap",
+        "cancer cell lines",
+        "gene dependency"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:primekg",
+      "source": "k-dense-drug-discovery",
+      "name": "primekg",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "databases",
+        "pathways-and-multiomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L151"
+      ],
+      "description": "Relationships among diseases, genes and drugs in the Precision Medicine Knowledge Graph.",
+      "keywords": [
+        "drug discovery",
+        "PrimeKG",
+        "knowledge graph"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:ncats-arax",
+      "source": "k-dense-drug-discovery",
+      "name": "ncats-arax",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "databases",
+        "pathways-and-multiomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L152"
+      ],
+      "description": "Biomedical relationships in NCATS Translator, with the sources supporting each connection in the graph.",
+      "keywords": [
+        "drug discovery",
+        "ARAX",
+        "NCATS Translator",
+        "knowledge graphs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:target-safety",
+      "source": "k-dense-drug-discovery",
+      "name": "target-safety",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "genomics",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L153"
+      ],
+      "description": "Human genetic evidence for potential safety concerns associated with a therapeutic target.",
+      "keywords": [
+        "drug discovery",
+        "human genetics",
+        "target safety"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:rdkit",
+      "source": "k-dense-drug-discovery",
+      "name": "rdkit",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L159"
+      ],
+      "description": "Chemical structures, molecular descriptors, fingerprints and substructure searches in RDKit.",
+      "keywords": [
+        "drug discovery",
+        "RDKit",
+        "molecular descriptors",
+        "chemical fingerprints"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:datamol",
+      "source": "k-dense-drug-discovery",
+      "name": "datamol",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L160"
+      ],
+      "description": "Standardisation of chemical structures and clustering of compound collections with Datamol.",
+      "keywords": [
+        "drug discovery",
+        "Datamol",
+        "chemical standardisation",
+        "clustering"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:medchem",
+      "source": "k-dense-drug-discovery",
+      "name": "medchem",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L161"
+      ],
+      "description": "Medicinal chemistry criteria and structural alerts in small-molecule libraries.",
+      "keywords": [
+        "drug discovery",
+        "medicinal chemistry",
+        "structural alerts"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:molfeat",
+      "source": "k-dense-drug-discovery",
+      "name": "molfeat",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L167"
+      ],
+      "description": "Molecular representations in molfeat, from chemical fingerprints to features for statistical learning.",
+      "keywords": [
+        "drug discovery",
+        "molfeat",
+        "molecular representations"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:deepchem",
+      "source": "k-dense-drug-discovery",
+      "name": "deepchem",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "machine-learning",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L168"
+      ],
+      "description": "DeepChem models and MoleculeNet benchmarks for molecular properties.",
+      "keywords": [
+        "drug discovery",
+        "DeepChem",
+        "MoleculeNet"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:pytdc",
+      "source": "k-dense-drug-discovery",
+      "name": "pytdc",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "machine-learning",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L169"
+      ],
+      "description": "Therapeutics Data Commons datasets, benchmark splits and evaluation measures for predictive models.",
+      "keywords": [
+        "drug discovery",
+        "Therapeutics Data Commons",
+        "TDC",
+        "benchmarks"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:admet-prediction",
+      "source": "k-dense-drug-discovery",
+      "name": "admet-prediction",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L170"
+      ],
+      "description": "Predictions of absorption, distribution, metabolism, excretion and toxicity (ADMET), distinct from experimental measurements.",
+      "keywords": [
+        "drug discovery",
+        "ADMET",
+        "pharmacokinetics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:autodock-vina",
+      "source": "k-dense-drug-discovery",
+      "name": "autodock-vina",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L176"
+      ],
+      "description": "Small-molecule docking and predicted protein–ligand poses in AutoDock Vina.",
+      "keywords": [
+        "drug discovery",
+        "AutoDock Vina",
+        "molecular docking"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:boltz",
+      "source": "k-dense-drug-discovery",
+      "name": "boltz",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L177"
+      ],
+      "description": "Boltz models of molecular complexes and estimates of binding affinity.",
+      "keywords": [
+        "drug discovery",
+        "Boltz",
+        "structural models"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:diffdock",
+      "source": "k-dense-drug-discovery",
+      "name": "diffdock",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L178"
+      ],
+      "description": "DiffDock predictions of ligand poses in protein structures.",
+      "keywords": [
+        "drug discovery",
+        "DiffDock",
+        "protein-ligand interactions"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:molecular-dynamics",
+      "source": "k-dense-drug-discovery",
+      "name": "molecular-dynamics",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "physical-sciences"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L179"
+      ],
+      "description": "Molecular dynamics simulations and trajectory analysis with OpenMM and MDAnalysis.",
+      "keywords": [
+        "drug discovery",
+        "OpenMM",
+        "MDAnalysis",
+        "molecular dynamics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:esm",
+      "source": "k-dense-drug-discovery",
+      "name": "esm",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L180"
+      ],
+      "description": "The ESM family of protein language models and its applications in structural biology.",
+      "keywords": [
+        "drug discovery",
+        "ESM",
+        "protein language models"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:binding-site-analysis",
+      "source": "k-dense-drug-discovery",
+      "name": "binding-site-analysis",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L181"
+      ],
+      "description": "Structural characterisation of protein pockets and ligand-binding sites.",
+      "keywords": [
+        "drug discovery",
+        "binding sites",
+        "protein pockets"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:free-energy-perturbation",
+      "source": "k-dense-drug-discovery",
+      "name": "free-energy-perturbation",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology",
+        "physical-sciences"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L182"
+      ],
+      "description": "Free energy perturbation and relative binding free energies in molecular simulations.",
+      "keywords": [
+        "drug discovery",
+        "free energy",
+        "FEP"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:antibody-engineering",
+      "source": "k-dense-drug-discovery",
+      "name": "antibody-engineering",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L188"
+      ],
+      "description": "Antibody structure and the conventions used to number antibody residues.",
+      "keywords": [
+        "drug discovery",
+        "antibodies",
+        "antibody nomenclature"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:glycoengineering",
+      "source": "k-dense-drug-discovery",
+      "name": "glycoengineering",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L189"
+      ],
+      "description": "Protein glycosylation in the context of therapeutic biologics.",
+      "keywords": [
+        "drug discovery",
+        "glycobiology",
+        "glycosylation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:protein-binder-design",
+      "source": "k-dense-drug-discovery",
+      "name": "protein-binder-design",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L190"
+      ],
+      "description": "K-Dense’s entry on protein binders in its biologics collection.",
+      "keywords": [
+        "drug discovery",
+        "protein interactions",
+        "biologics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:immunogenicity",
+      "source": "k-dense-drug-discovery",
+      "name": "immunogenicity",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L191"
+      ],
+      "description": "Immunogenicity of therapeutic proteins and the distinction between predicted risk and observed anti-drug antibodies.",
+      "keywords": [
+        "drug discovery",
+        "immunogenicity",
+        "anti-drug antibodies"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:rowan",
+      "source": "k-dense-drug-discovery",
+      "name": "rowan",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L197"
+      ],
+      "description": "Rowan’s cloud platform for computational chemistry and molecular properties.",
+      "keywords": [
+        "drug discovery",
+        "Rowan",
+        "computational chemistry"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:tamarind",
+      "source": "k-dense-drug-discovery",
+      "name": "tamarind",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "computational-tools",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L198"
+      ],
+      "description": "Tamarind’s cloud platform for computational protein research.",
+      "keywords": [
+        "drug discovery",
+        "Tamarind",
+        "cloud computing"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:adaptyv",
+      "source": "k-dense-drug-discovery",
+      "name": "adaptyv",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L199"
+      ],
+      "description": "K-Dense’s reference to Adaptyv as an external laboratory service for protein research.",
+      "keywords": [
+        "drug discovery",
+        "Adaptyv",
+        "research services"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:generative-design",
+      "source": "k-dense-drug-discovery",
+      "name": "generative-design",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L205"
+      ],
+      "description": "Generative models for small molecules in medicinal chemistry.",
+      "keywords": [
+        "drug discovery",
+        "generative models",
+        "chemical structures"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:retrosynthesis",
+      "source": "k-dense-drug-discovery",
+      "name": "retrosynthesis",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L206"
+      ],
+      "description": "Computer-assisted retrosynthesis and synthetic accessibility in medicinal chemistry.",
+      "keywords": [
+        "drug discovery",
+        "retrosynthetic analysis",
+        "synthetic chemistry"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:clinicaltrials",
+      "source": "k-dense-drug-discovery",
+      "name": "clinicaltrials",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "clinical-research",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L212"
+      ],
+      "description": "ClinicalTrials.gov records of investigational therapies, trial sponsors and study status.",
+      "keywords": [
+        "drug discovery",
+        "ClinicalTrials.gov",
+        "trial registry"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:openfda",
+      "source": "k-dense-drug-discovery",
+      "name": "openfda",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "drug-discovery",
+        "clinical-research",
+        "databases",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L213"
+      ],
+      "description": "Post-marketing safety reports in openFDA and FAERS. Reporting signals alone do not establish causality.",
+      "keywords": [
+        "drug discovery",
+        "openFDA",
+        "FAERS",
+        "pharmacovigilance"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:pkpd-translation",
+      "source": "k-dense-drug-discovery",
+      "name": "pkpd-translation",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L214"
+      ],
+      "description": "Translational pharmacokinetics and pharmacodynamics, including relationships between exposure and response.",
+      "keywords": [
+        "drug discovery",
+        "PKPD",
+        "pharmacokinetics",
+        "pharmacodynamics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:degraders",
+      "source": "k-dense-drug-discovery",
+      "name": "degraders",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology",
+        "chemistry"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L220"
+      ],
+      "description": "Therapeutic modalities for targeted protein degradation, including PROTACs and molecular glues.",
+      "keywords": [
+        "drug discovery",
+        "targeted protein degradation",
+        "PROTACs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense-drug-discovery:oligonucleotides",
+      "source": "k-dense-drug-discovery",
+      "name": "oligonucleotides",
+      "revision": "6094df9608a2b91ac5e5592767750eb1dbbcffcb",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L221"
+      ],
+      "description": "Oligonucleotide therapeutics as a distinct drug class, including antisense and small interfering RNA.",
+      "keywords": [
+        "drug discovery",
+        "oligonucleotide therapeutics",
+        "RNA therapeutics"
+      ],
+      "license": "MIT"
     }
   ]
 }

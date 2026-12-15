@@ -87,6 +87,60 @@ class CatalogueTest(unittest.TestCase):
         ])
         self.assertFalse(list(bioskills.search(self.data, "raw RNA-seq counts", source="lisar")))
 
+    def test_k_dense_drug_discovery(self):
+        source = "k-dense-drug-discovery"
+        lines = {
+            "open-targets": 140,
+            "chembl": 141,
+            "uniprot-rcsb": 142,
+            "chemical-space": 143,
+            "patent-landscape": 144,
+            "depmap": 150,
+            "primekg": 151,
+            "ncats-arax": 152,
+            "target-safety": 153,
+            "rdkit": 159,
+            "datamol": 160,
+            "medchem": 161,
+            "molfeat": 167,
+            "deepchem": 168,
+            "pytdc": 169,
+            "admet-prediction": 170,
+            "autodock-vina": 176,
+            "boltz": 177,
+            "diffdock": 178,
+            "molecular-dynamics": 179,
+            "esm": 180,
+            "binding-site-analysis": 181,
+            "free-energy-perturbation": 182,
+            "antibody-engineering": 188,
+            "glycoengineering": 189,
+            "protein-binder-design": 190,
+            "immunogenicity": 191,
+            "rowan": 197,
+            "tamarind": 198,
+            "adaptyv": 199,
+            "generative-design": 205,
+            "retrosynthesis": 206,
+            "clinicaltrials": 212,
+            "openfda": 213,
+            "pkpd-translation": 214,
+            "degraders": 220,
+            "oligonucleotides": 221,
+        }
+        rows = list(bioskills.search(self.data, source=source))
+        self.assertEqual(len(rows), 37)
+        self.assertEqual({row["name"] for row in rows}, set(lines))
+        self.assertEqual(list(bioskills.search(self.data, source=source,
+                                               categories=["drug-discovery"])), rows)
+        for row in rows:
+            self.assertIn("drug discovery", row["keywords"])
+            self.assertEqual(row["references"], [
+                f"https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/{row['revision']}/README.md?plain=1#L{lines[row['name']]}"
+            ])
+        matches = {r["source"] for r in bioskills.search(self.data, "depmap") if r["name"] == "depmap"}
+        self.assertTrue({"k-dense", source} <= matches)
+
     def test_ssinder_source_and_namesakes(self):
         rows = list(bioskills.search(self.data, source="ssinder"))
         self.assertEqual(len(rows), 17)
