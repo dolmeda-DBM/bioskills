@@ -155,6 +155,10 @@
 - **`wgs-prs`** — Calculate polygenic risk scores from whole-genome reads or existing variant calls. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wgs-prs)
 - **`xena-tcga-gene-query`** — Compare gene expression in tumour and normal samples from TCGA through UCSC Xena. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#xena-tcga-gene-query)
 
+## DBM-OlmedaLab (1)
+
+- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. DBM-OlmedaLab · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
+
 ## EM-Skills (9)
 
 - **`blender-em-cutaway`** — Render cutaway views of electron microscopy volumes in Blender while preserving the orientation of the source data. EM-Skills · [Repository](https://github.com/yanchaoz/EM-Skills/blob/c2c6fa34bbd2fb80ddba6c1b1089eac3429ab4d1/skills/blender-em-cutaway/SKILL.md)
@@ -561,10 +565,6 @@
 - **`writing`** — Write research manuscripts for different journals and scientific fields. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/writing/SKILL.md)
 - **`zarr-python`** — Store and query multidimensional arrays in compressed chunks. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/zarr-python/SKILL.md)
 - **`zinc-database`** — Retrieve chemical structures from ZINC by identifier, SMILES or similarity. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/pharma/zinc-database/SKILL.md)
-
-## lisaR (1)
-
-- **`lisa-r-analysis`** — lisaR runs GSEA on complete differential expression tables, groups gene sets by biological process, tests for category-level enrichment and finds shared leading-edge genes. lisaR · [Repository](https://github.com/DBM-OlmedaLab/lisaR/blob/0dc8bb9b2f19fec7afa89013eadb8918aeee2fcf/skills/lisa-r-analysis/SKILL.md)
 
 ## Literature Review Skills by Xuzhen Li (18)
 

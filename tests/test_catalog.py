@@ -77,6 +77,8 @@ class CatalogueTest(unittest.TestCase):
                       {r["id"] for r in bioskills.search(self.data, "napari")})
 
     def test_lisar_workflow(self):
+        self.assertEqual(self.data["sources"]["lisar"]["label"], "DBM-OlmedaLab")
+        self.assertEqual(self.data["sources"]["lisar"]["url"], "https://github.com/DBM-OlmedaLab/lisaR")
         results = list(bioskills.search(self.data, source="lisar",
             categories=["bulk-rna-seq", "proteomics", "pathways-and-multiomics"]))
         self.assertEqual(len(results), 1)
