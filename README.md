@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**667 skills · 2 MCP servers · 24 sources**
+**668 skills · 2 MCP servers · 25 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -87,6 +87,7 @@ the source and the full ID before choosing one.
 | [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-13 |
 | [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-13 |
 | [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
+| [NCI Imaging Data Commons](https://github.com/ImagingDataCommons/imaging-data-commons-skill) | 1 | 2026-12-15 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 151 | 2026-12-13 |
 | [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 37 | 2026-12-15 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
@@ -104,7 +105,7 @@ the source and the full ID before choosing one.
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
-| **Total** | **669** | |
+| **Total** | **670** | |
 
 <!-- END SOURCE COUNTS -->
 

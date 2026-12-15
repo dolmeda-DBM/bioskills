@@ -120,6 +120,11 @@
       "label": "Brightfield Neurite Quant by Tingxi Tang",
       "url": "https://github.com/TingxiTang/brightfield-neurite-quant",
       "checked_at": "2026-12-15T06:12:06+00:00"
+    },
+    "idc": {
+      "label": "NCI Imaging Data Commons",
+      "url": "https://github.com/ImagingDataCommons/imaging-data-commons-skill",
+      "checked_at": "2026-12-15T18:12:52+00:00"
     }
   },
   "entries": [
@@ -19461,6 +19466,62 @@
         "Local"
       ],
       "license": "MIT for code and documentation; see ASSETS.md for classifier and image terms"
+    },
+    {
+      "id": "idc:imaging-data-commons",
+      "source": "idc",
+      "name": "imaging-data-commons",
+      "revision": "e68606778115947ebb65dfcd963e5a4ea66725d7",
+      "areas": [
+        "imaging"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "clinical-research",
+        "databases",
+        "medical-imaging"
+      ],
+      "references": [
+        "https://github.com/ImagingDataCommons/imaging-data-commons-skill/blob/e68606778115947ebb65dfcd963e5a4ea66725d7/SKILL.md"
+      ],
+      "description": "Find public cancer images by site or modality. Preview DICOM series, check provenance and reuse licences, and download images. Official IDC skill 1.9.0 for IDC v25.",
+      "keywords": [
+        "NCI",
+        "IDC",
+        "DICOM",
+        "oncology",
+        "cancer imaging",
+        "radiology",
+        "digital pathology",
+        "CT",
+        "MRI",
+        "PET",
+        "metadata",
+        "data provenance"
+      ],
+      "inputs": [
+        "Cancer type, imaging modality, anatomy or collection identifier"
+      ],
+      "outputs": [
+        "DICOM metadata and images",
+        "Viewer links",
+        "Collection citations and licence information"
+      ],
+      "software": [
+        "NCI Imaging Data Commons",
+        "idc-index"
+      ],
+      "requirements": [
+        "Network access for hosted services and downloads",
+        "Python 3.10+ for idc-index"
+      ],
+      "execution": [
+        "IDC REST API or MCP server",
+        "Local Python"
+      ],
+      "license": "MIT for the skill; check the licence of each dataset"
     }
   ]
 }

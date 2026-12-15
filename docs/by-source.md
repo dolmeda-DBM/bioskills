@@ -587,6 +587,10 @@
 - **`submission-package`** — Prepare a journal-specific cover letter, title page, declarations, reviewer suggestions and an upload checklist. Submission stays with the authors. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/submission-package/SKILL.md)
 - **`zotero-library-sync`** — Locate open-access PDFs for included papers, document retrieval routes and flag missing texts. Zotero import and collection management are optional. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/zotero-library-sync/SKILL.md)
 
+## NCI Imaging Data Commons (1)
+
+- **`imaging-data-commons`** — Find public cancer images by site or modality. Preview DICOM series, check provenance and reuse licences, and download images. Official IDC skill 1.9.0 for IDC v25. NCI Imaging Data Commons · [Repository](https://github.com/ImagingDataCommons/imaging-data-commons-skill/blob/e68606778115947ebb65dfcd963e5a4ea66725d7/SKILL.md)
+
 ## NVIDIA BioNeMo Agent Toolkit (52)
 
 - **`boltz2-nim`** — Boltz-2 is the BioNeMo NIM entry for predicted biomolecular structures and binding affinities, not experimental affinity measurements. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L46)

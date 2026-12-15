@@ -89,6 +89,16 @@ class CatalogueTest(unittest.TestCase):
         ])
         self.assertFalse(list(bioskills.search(self.data, "raw RNA-seq counts", source="lisar")))
 
+    def test_idc_original_and_k_dense_are_distinct(self):
+        rows = list(bioskills.search(self.data, "imaging-data-commons",
+                                     categories=["medical-imaging", "databases"]))
+        matches = {r["source"]: r for r in rows if r["name"] == "imaging-data-commons"}
+        self.assertIn("k-dense", matches)
+        original = matches["idc"]
+        self.assertEqual(original["references"], [
+            f"https://github.com/ImagingDataCommons/imaging-data-commons-skill/blob/{original['revision']}/SKILL.md"
+        ])
+
     def test_neurite_quant(self):
         rows = list(bioskills.search(self.data, "neurite tracing", source="neurite-quant",
             categories=["microscopy", "neuroscience", "data-preparation-qc"]))
