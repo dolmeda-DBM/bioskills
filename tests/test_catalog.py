@@ -180,6 +180,20 @@ class CatalogueTest(unittest.TestCase):
             matches = {r["source"] for r in bioskills.search(self.data, name) if r["name"] == name}
             self.assertTrue({"ssinder", other} <= matches)
 
+    def test_aris_canonical_references(self):
+        rows = list(bioskills.search(self.data, source="aris"))
+        self.assertEqual(len({r["name"] for r in rows}), 99)
+        servers = {r["name"] for r in rows if "mcp-server" in r["kinds"]}
+        self.assertEqual(servers, set(['antigravity-exec', 'claude-review', 'codex-exec', 'codex-image2', 'cursor-exec', 'gemini-review', 'grok-exec', 'llm-chat', 'manual-review', 'minimax-chat', 'model-worker']))
+        for row in rows:
+            name = row["name"]
+            filename = "server.py" if name in ("llm-chat", "minimax-chat") else "README.md"
+            path = f"mcp-servers/{name}/{filename}" if name in servers else f"skills/{name}/SKILL.md"
+            self.assertEqual(row["references"], [self.data["sources"]["aris"]["url"] +
+                                                  "/blob/" + row["revision"] + "/" + path])
+        self.assertIn("aris:citation-audit", {r["id"] for r in bioskills.search(
+            self.data, "citation verification", source="aris", categories=["literature"])})
+
     def test_spikelab_roles(self):
         results = list(bioskills.search(self.data, source="spikelab"))
         self.assertEqual(len(results), 6)

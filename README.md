@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**669 skills · 2 MCP servers · 26 sources**
+**757 skills · 13 MCP servers · 27 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -83,6 +83,7 @@ the source and the full ID before choosing one.
 | [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 2 | 2026-12-13 |
 | [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 1 | 2026-12-15 |
 | [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 3 | 2026-12-13 |
+| [ARIS - Auto-Research-In-Sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 99 | 2026-12-15 |
 | [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 2 | 2026-12-13 |
 | [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-13 |
 | [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-13 |
@@ -106,7 +107,7 @@ the source and the full ID before choosing one.
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
-| **Total** | **671** | |
+| **Total** | **770** | |
 
 <!-- END SOURCE COUNTS -->
 

@@ -137,7 +137,11 @@ def load_catalog(path):
             repo = "/".join(urlsplit(source_url).path.strip("/").split("/")[:2])
             prefix = f"https://github.com/{repo}/blob/{row['revision']}/"
             if "mcp-server" in row["kinds"]:
-                if (sid, repo, name) == ("spikelab", "braingeneers/SpikeLab", "spikelab-mcp"):
+                if sid == "aris":
+                    filename = "server.py" if name in ("llm-chat", "minimax-chat") else "README.md"
+                    valid_server = (repo == "wanshuiyin/Auto-claude-code-research-in-sleep"
+                                    and refs == [prefix + f"mcp-servers/{name}/{filename}"])
+                elif (sid, repo, name) == ("spikelab", "braingeneers/SpikeLab", "spikelab-mcp"):
                     valid_server = refs == [prefix + "docs/source/guides/mcp_server.rst"]
                 else:
                     valid_server = name == repo.split("/")[-1] and refs == [prefix + "README.md"]

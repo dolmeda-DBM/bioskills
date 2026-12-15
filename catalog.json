@@ -130,6 +130,11 @@
       "label": "Anthropic Knowledge Work Plugins",
       "url": "https://github.com/anthropics/knowledge-work-plugins",
       "checked_at": "2026-12-15T18:17:18+00:00"
+    },
+    "aris": {
+      "label": "ARIS - Auto-Research-In-Sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "checked_at": "2026-12-15T18:27:17+00:00"
     }
   },
   "entries": [
@@ -19587,6 +19592,2466 @@
         "Local or HPC"
       ],
       "license": "Apache-2.0"
+    },
+    {
+      "id": "aris:research-pipeline",
+      "source": "aris",
+      "name": "research-pipeline",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "workflow-management",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-pipeline/SKILL.md"
+      ],
+      "description": "Coordinate an ML research project from idea selection through computational experiments, critical review and manuscript preparation.",
+      "keywords": [
+        "research workflow",
+        "manuscript"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, LaTeX, GPU"
+      ]
+    },
+    {
+      "id": "aris:idea-discovery",
+      "source": "aris",
+      "name": "idea-discovery",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "literature",
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/idea-discovery/SKILL.md"
+      ],
+      "description": "Compare the literature with proposed research ideas, review their novelty and refine an experimental plan.",
+      "keywords": [
+        "research questions",
+        "novelty"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:idea-discovery-robot",
+      "source": "aris",
+      "name": "idea-discovery-robot",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "literature",
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/idea-discovery-robot/SKILL.md"
+      ],
+      "description": "Adapt literature searches and research planning to robotics and embodied AI studies.",
+      "keywords": [
+        "robotics",
+        "embodied AI"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:experiment-bridge",
+      "source": "aris",
+      "name": "experiment-bridge",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "software-development",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/experiment-bridge/SKILL.md"
+      ],
+      "description": "Translate a computational experiment plan into code, run preliminary checks and prepare deployment.",
+      "keywords": [
+        "pilot run",
+        "experiment plan"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "GPU (local / remote / Vast / Modal)"
+      ]
+    },
+    {
+      "id": "aris:auto-review-loop",
+      "source": "aris",
+      "name": "auto-review-loop",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/auto-review-loop/SKILL.md"
+      ],
+      "description": "Alternate external review and revisions until the review criterion or round limit is reached.",
+      "keywords": [
+        "iterative review",
+        "revision"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:auto-review-loop-llm",
+      "source": "aris",
+      "name": "auto-review-loop-llm",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/auto-review-loop-llm/SKILL.md"
+      ],
+      "description": "Iterate research reviews and revisions using a reviewer connected through the llm-chat interface.",
+      "keywords": [
+        "iterative review",
+        "llm-chat"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "llm-chat MCP"
+      ]
+    },
+    {
+      "id": "aris:auto-review-loop-minimax",
+      "source": "aris",
+      "name": "auto-review-loop-minimax",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/auto-review-loop-minimax/SKILL.md"
+      ],
+      "description": "Use MiniMax to review a research project repeatedly and assess changes between rounds.",
+      "keywords": [
+        "iterative review",
+        "MiniMax"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "MiniMax API key"
+      ]
+    },
+    {
+      "id": "aris:paper-writing",
+      "source": "aris",
+      "name": "paper-writing",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-writing/SKILL.md"
+      ],
+      "description": "Coordinate a manuscript outline, figures, section drafts, compilation and revision.",
+      "keywords": [
+        "manuscript",
+        "LaTeX"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, LaTeX"
+      ]
+    },
+    {
+      "id": "aris:rebuttal",
+      "source": "aris",
+      "name": "rebuttal",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/rebuttal/SKILL.md"
+      ],
+      "description": "Separate reviewer comments into individual points and draft and check a response to each.",
+      "keywords": [
+        "response to reviewers",
+        "peer review"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:resubmit-pipeline",
+      "source": "aris",
+      "name": "resubmit-pipeline",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/resubmit-pipeline/SKILL.md"
+      ],
+      "description": "Adapt an existing manuscript to a different publication venue without adding experiments or editing the bibliography.",
+      "keywords": [
+        "resubmission",
+        "venue"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, LaTeX"
+      ]
+    },
+    {
+      "id": "aris:paper-talk",
+      "source": "aris",
+      "name": "paper-talk",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-talk/SKILL.md"
+      ],
+      "description": "Turn a paper into a conference talk with slides, speaker notes and a script.",
+      "keywords": [
+        "scientific presentation",
+        "Beamer",
+        "PPTX"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, LaTeX, python-pptx"
+      ]
+    },
+    {
+      "id": "aris:research-refine-pipeline",
+      "source": "aris",
+      "name": "research-refine-pipeline",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-refine-pipeline/SKILL.md"
+      ],
+      "description": "Combine iterative refinement of a proposed method with planning its computational evaluation.",
+      "keywords": [
+        "method refinement",
+        "study planning"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:patent-pipeline",
+      "source": "aris",
+      "name": "patent-pipeline",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/patent-pipeline/SKILL.md"
+      ],
+      "description": "Organise patent drafting from invention disclosure and claims through jurisdiction-specific formatting.",
+      "keywords": [
+        "patents",
+        "invention disclosure"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:dse-loop",
+      "source": "aris",
+      "name": "dse-loop",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/dse-loop/SKILL.md"
+      ],
+      "description": "Explore design parameters for computer architecture and electronic design automation by comparing successive runs.",
+      "keywords": [
+        "computer architecture",
+        "EDA"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Domain-specific tools"
+      ]
+    },
+    {
+      "id": "aris:meta-optimize",
+      "source": "aris",
+      "name": "meta-optimize",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "software-development",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/meta-optimize/SKILL.md"
+      ],
+      "description": "Inspect ARIS usage logs and propose changes to instructions and default parameters.",
+      "keywords": [
+        "usage logs",
+        "ARIS configuration"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, hook logging"
+      ]
+    },
+    {
+      "id": "aris:meta-apply",
+      "source": "aris",
+      "name": "meta-apply",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "software-development",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/meta-apply/SKILL.md"
+      ],
+      "description": "Apply reviewed ARIS configuration or skill changes through a privileged approval step.",
+      "keywords": [
+        "configuration change",
+        "human approval"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, human-in-loop"
+      ]
+    },
+    {
+      "id": "aris:research-lit",
+      "source": "aris",
+      "name": "research-lit",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-lit/SKILL.md"
+      ],
+      "description": "Search local papers, reference libraries and online sources and deduplicate the papers found across them.",
+      "keywords": [
+        "Zotero",
+        "Obsidian",
+        "academic search"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "sources gated by MCP / SDK availability"
+      ]
+    },
+    {
+      "id": "aris:arxiv",
+      "source": "aris",
+      "name": "arxiv",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/arxiv/SKILL.md"
+      ],
+      "description": "Search arXiv, compare matching preprints and retrieve individual papers for summarisation.",
+      "keywords": [
+        "preprints",
+        "arXiv"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:semantic-scholar",
+      "source": "aris",
+      "name": "semantic-scholar",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/semantic-scholar/SKILL.md"
+      ],
+      "description": "Look up articles, publication venues and citation counts using Semantic Scholar.",
+      "keywords": [
+        "Semantic Scholar",
+        "citation counts"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "rate-limited without S2 API key"
+      ]
+    },
+    {
+      "id": "aris:deepxiv",
+      "source": "aris",
+      "name": "deepxiv",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/deepxiv/SKILL.md"
+      ],
+      "description": "Search DeepXiv and move from short summaries to individual sections of a preprint.",
+      "keywords": [
+        "DeepXiv",
+        "preprint reading"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "deepxiv-sdk"
+      ]
+    },
+    {
+      "id": "aris:exa-search",
+      "source": "aris",
+      "name": "exa-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/exa-search/SKILL.md"
+      ],
+      "description": "Search the web with Exa and retrieve page content from documentation, news and research sites.",
+      "keywords": [
+        "Exa",
+        "web search"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "exa-py + EXA_API_KEY"
+      ]
+    },
+    {
+      "id": "aris:webrouter-search",
+      "source": "aris",
+      "name": "webrouter-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/webrouter-search/SKILL.md"
+      ],
+      "description": "Search across alternative web providers and read a public page as Markdown.",
+      "keywords": [
+        "WebRouter",
+        "web search"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python 3.11+ and webrouter in a dedicated environment"
+      ]
+    },
+    {
+      "id": "aris:keenable-search",
+      "source": "aris",
+      "name": "keenable-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/keenable-search/SKILL.md"
+      ],
+      "description": "Find pages with text snippets through Keenable or retrieve a known page as Markdown.",
+      "keywords": [
+        "Keenable",
+        "web search"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "optional KEENABLE_API_KEY raises rate limits"
+      ]
+    },
+    {
+      "id": "aris:firecrawl-search",
+      "source": "aris",
+      "name": "firecrawl-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/firecrawl-search/SKILL.md"
+      ],
+      "description": "Use Firecrawl to retrieve search results and extract text from HTML pages or PDFs.",
+      "keywords": [
+        "Firecrawl",
+        "web search"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "FIRECRAWL_API_KEY"
+      ]
+    },
+    {
+      "id": "aris:web-debug-search",
+      "source": "aris",
+      "name": "web-debug-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "software-development",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/web-debug-search/SKILL.md"
+      ],
+      "description": "Find technical discussions of software errors across issue trackers and developer forums.",
+      "keywords": [
+        "debugging",
+        "Stack Exchange"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:openalex",
+      "source": "aris",
+      "name": "openalex",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/openalex/SKILL.md"
+      ],
+      "description": "Query OpenAlex for publications, citation relationships, affiliations and funding metadata.",
+      "keywords": [
+        "OpenAlex",
+        "citation graph",
+        "institutions"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "requests"
+      ]
+    },
+    {
+      "id": "aris:gemini-search",
+      "source": "aris",
+      "name": "gemini-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/gemini-search/SKILL.md"
+      ],
+      "description": "Break a research topic into subquestions and alternative terms for literature searches with Gemini.",
+      "keywords": [
+        "literature discovery",
+        "query expansion"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Signed-in Antigravity CLI (agy) or existing Gemini CLI / MCP"
+      ]
+    },
+    {
+      "id": "aris:alphaxiv",
+      "source": "aris",
+      "name": "alphaxiv",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/alphaxiv/SKILL.md"
+      ],
+      "description": "Look up a single preprint through AlphaXiv and retrieve an available overview or article text.",
+      "keywords": [
+        "AlphaXiv",
+        "arXiv"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:comm-lit-review",
+      "source": "aris",
+      "name": "comm-lit-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/comm-lit-review/SKILL.md"
+      ],
+      "description": "Review communications engineering papers starting from an existing knowledge base.",
+      "keywords": [
+        "communications engineering",
+        "literature review"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:novelty-check",
+      "source": "aris",
+      "name": "novelty-check",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/novelty-check/SKILL.md"
+      ],
+      "description": "Compare a proposed idea with recent publications and flag closely related work.",
+      "keywords": [
+        "research novelty",
+        "related work"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:idea-creator",
+      "source": "aris",
+      "name": "idea-creator",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/idea-creator/SKILL.md"
+      ],
+      "description": "Propose ML research ideas, assess feasibility and prioritise them using pilot results.",
+      "keywords": [
+        "hypotheses",
+        "feasibility"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, GPU for pilots"
+      ]
+    },
+    {
+      "id": "aris:research-refine",
+      "source": "aris",
+      "name": "research-refine",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-refine/SKILL.md"
+      ],
+      "description": "Refine a research question into a concrete method and a plan for testing it.",
+      "keywords": [
+        "method design",
+        "validation"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:experiment-plan",
+      "source": "aris",
+      "name": "experiment-plan",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/experiment-plan/SKILL.md"
+      ],
+      "description": "Plan computational experiments around the claims to test, including ablations and resource budgets.",
+      "keywords": [
+        "ablation studies",
+        "compute budget"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:ablation-planner",
+      "source": "aris",
+      "name": "ablation-planner",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/ablation-planner/SKILL.md"
+      ],
+      "description": "Design comparisons that isolate the contribution of individual model components after the main results are available.",
+      "keywords": [
+        "ablation studies",
+        "model components"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:formula-derivation",
+      "source": "aris",
+      "name": "formula-derivation",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/formula-derivation/SKILL.md"
+      ],
+      "description": "Lay out assumptions and intermediate steps in a mathematical derivation.",
+      "keywords": [
+        "mathematics",
+        "assumptions"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:proof-orchestrator",
+      "source": "aris",
+      "name": "proof-orchestrator",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/proof-orchestrator/SKILL.md"
+      ],
+      "description": "Track the state of a mathematical proof across sessions and coordinate checks of intermediate results.",
+      "keywords": [
+        "mathematical proof",
+        "checkpoints"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "None by default; llm-chat MCP only for optional DeepSeek review"
+      ]
+    },
+    {
+      "id": "aris:lean-formalize",
+      "source": "aris",
+      "name": "lean-formalize",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/lean-formalize/SKILL.md"
+      ],
+      "description": "Translate a mathematical argument into Lean, continue a partial proof or inspect an existing formalisation.",
+      "keywords": [
+        "Lean",
+        "formal verification"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Lean project/toolchain; authorized cross-family reviewer for substantial proof checkpoints"
+      ]
+    },
+    {
+      "id": "aris:research-implement-feature",
+      "source": "aris",
+      "name": "research-implement-feature",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-implement-feature/SKILL.md"
+      ],
+      "description": "Build a runnable starting version of a requested research software feature before extending it.",
+      "keywords": [
+        "software implementation",
+        "research code"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:run-experiment",
+      "source": "aris",
+      "name": "run-experiment",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/run-experiment/SKILL.md"
+      ],
+      "description": "Launch computational experiments locally, on remote machines or via hosted GPU providers.",
+      "keywords": [
+        "GPU",
+        "compute jobs"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "GPU (configurable)"
+      ]
+    },
+    {
+      "id": "aris:monitor-experiment",
+      "source": "aris",
+      "name": "monitor-experiment",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/monitor-experiment/SKILL.md"
+      ],
+      "description": "Track progress of computational experiments and collect their results.",
+      "keywords": [
+        "job monitoring",
+        "results"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:analyze-results",
+      "source": "aris",
+      "name": "analyze-results",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/analyze-results/SKILL.md"
+      ],
+      "description": "Summarise experimental results with statistics and comparison tables.",
+      "keywords": [
+        "statistics",
+        "comparison tables"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:experiment-queue",
+      "source": "aris",
+      "name": "experiment-queue",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/experiment-queue/SKILL.md"
+      ],
+      "description": "Queue remote computational runs across multiple configurations and random seeds.",
+      "keywords": [
+        "SSH",
+        "job queue",
+        "random seeds"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "SSH access"
+      ]
+    },
+    {
+      "id": "aris:vast-gpu",
+      "source": "aris",
+      "name": "vast-gpu",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/vast-gpu/SKILL.md"
+      ],
+      "description": "Provision and manage rented GPU instances on Vast.ai, including shutting them down.",
+      "keywords": [
+        "GPU",
+        "Vast.ai"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Vast.ai account + vast-cli"
+      ]
+    },
+    {
+      "id": "aris:serverless-modal",
+      "source": "aris",
+      "name": "serverless-modal",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/serverless-modal/SKILL.md"
+      ],
+      "description": "Submit GPU workloads to Modal and use its on-demand compute resources.",
+      "keywords": [
+        "GPU",
+        "Modal"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "modal + Modal account"
+      ]
+    },
+    {
+      "id": "aris:qzcli",
+      "source": "aris",
+      "name": "qzcli",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/qzcli/SKILL.md"
+      ],
+      "description": "Manage compute jobs on the Qizhi platform through its command-line client.",
+      "keywords": [
+        "GPU",
+        "Qizhi"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "qzcli installed"
+      ]
+    },
+    {
+      "id": "aris:training-check",
+      "source": "aris",
+      "name": "training-check",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/training-check/SKILL.md"
+      ],
+      "description": "Inspect training metrics for non-finite values, diverging loss or idle GPU resources.",
+      "keywords": [
+        "Weights and Biases",
+        "training metrics"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "W&B account"
+      ]
+    },
+    {
+      "id": "aris:system-profile",
+      "source": "aris",
+      "name": "system-profile",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/system-profile/SKILL.md"
+      ],
+      "description": "Profile resource use and bottlenecks in scripts, running processes, memory and GPU interconnects.",
+      "keywords": [
+        "performance profiling",
+        "GPU",
+        "memory"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Profiling tools"
+      ]
+    },
+    {
+      "id": "aris:research-review",
+      "source": "aris",
+      "name": "research-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-review/SKILL.md"
+      ],
+      "description": "Request a single external critique of a research project and its methods.",
+      "keywords": [
+        "critical review",
+        "research methods"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP (or Oracle MCP)"
+      ]
+    },
+    {
+      "id": "aris:experiment-audit",
+      "source": "aris",
+      "name": "experiment-audit",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/experiment-audit/SKILL.md"
+      ],
+      "description": "Compare experimental code and reported results for inconsistencies in how the evidence was generated.",
+      "keywords": [
+        "research integrity",
+        "code audit"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:result-to-claim",
+      "source": "aris",
+      "name": "result-to-claim",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/result-to-claim/SKILL.md"
+      ],
+      "description": "Match intended scientific claims to experimental results and identify unsupported conclusions.",
+      "keywords": [
+        "claim verification",
+        "evidence mapping"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:paper-claim-audit",
+      "source": "aris",
+      "name": "paper-claim-audit",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "reproducibility"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-claim-audit/SKILL.md"
+      ],
+      "description": "Check reported numbers, comparisons and scope statements in a manuscript against the underlying evidence.",
+      "keywords": [
+        "numerical verification",
+        "claims"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:citation-audit",
+      "source": "aris",
+      "name": "citation-audit",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/citation-audit/SKILL.md"
+      ],
+      "description": "Check whether references exist, whether their metadata are correct and whether they fit the citing context.",
+      "keywords": [
+        "bibliography",
+        "citation verification"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, web access"
+      ]
+    },
+    {
+      "id": "aris:citation-crosscheck",
+      "source": "aris",
+      "name": "citation-crosscheck",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/citation-crosscheck/SKILL.md"
+      ],
+      "description": "Compare bibliography fields with independently retrieved web metadata and report discrepancies.",
+      "keywords": [
+        "BibTeX",
+        "reference verification"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "web access; openpyxl (for the .xlsx)"
+      ]
+    },
+    {
+      "id": "aris:proof-checker",
+      "source": "aris",
+      "name": "proof-checker",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/proof-checker/SKILL.md"
+      ],
+      "description": "Review mathematical proofs and classify gaps and errors by type and severity.",
+      "keywords": [
+        "proof verification",
+        "mathematics"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:kill-argument",
+      "source": "aris",
+      "name": "kill-argument",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/kill-argument/SKILL.md"
+      ],
+      "description": "Develop a strong argument for rejecting a paper and assess whether its central objections can be answered.",
+      "keywords": [
+        "adversarial review",
+        "rejection"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:integrity-forensics",
+      "source": "aris",
+      "name": "integrity-forensics",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/integrity-forensics/SKILL.md"
+      ],
+      "description": "Launch an external research integrity audit that records evidence for flagged inconsistencies.",
+      "keywords": [
+        "research integrity",
+        "Anti-Autoresearch"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "git, Codex MCP (via upstream)"
+      ]
+    },
+    {
+      "id": "aris:paper-plan",
+      "source": "aris",
+      "name": "paper-plan",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-plan/SKILL.md"
+      ],
+      "description": "Outline a paper around experimental results, supporting evidence and review conclusions.",
+      "keywords": [
+        "manuscript outline",
+        "claims"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:paper-write",
+      "source": "aris",
+      "name": "paper-write",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-write/SKILL.md"
+      ],
+      "description": "Draft a manuscript section by section in LaTeX for a selected conference format.",
+      "keywords": [
+        "LaTeX",
+        "manuscript drafting"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:paper-figure",
+      "source": "aris",
+      "name": "paper-figure",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-figure/SKILL.md"
+      ],
+      "description": "Make plots and LaTeX comparison tables from computational experiment results.",
+      "keywords": [
+        "matplotlib",
+        "seaborn",
+        "LaTeX"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "matplotlib / seaborn"
+      ]
+    },
+    {
+      "id": "aris:figure-spec",
+      "source": "aris",
+      "name": "figure-spec",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/figure-spec/SKILL.md"
+      ],
+      "description": "Render a structured JSON description of a workflow or architecture as an SVG diagram.",
+      "keywords": [
+        "SVG",
+        "JSON",
+        "workflow diagram"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:paper-illustration",
+      "source": "aris",
+      "name": "paper-illustration",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-illustration/SKILL.md"
+      ],
+      "description": "Create conceptual illustrations of methods and model architectures using image generation.",
+      "keywords": [
+        "scientific illustration",
+        "method diagram"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "GEMINI_API_KEY"
+      ]
+    },
+    {
+      "id": "aris:paper-illustration-image2",
+      "source": "aris",
+      "name": "paper-illustration-image2",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-illustration-image2/SKILL.md"
+      ],
+      "description": "Generate manuscript illustrations through the ARIS image bridge to the desktop application.",
+      "keywords": [
+        "scientific illustration",
+        "image generation"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex app-server + codex-image2 MCP bridge"
+      ]
+    },
+    {
+      "id": "aris:mermaid-diagram",
+      "source": "aris",
+      "name": "mermaid-diagram",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/mermaid-diagram/SKILL.md"
+      ],
+      "description": "Describe workflows, sequences and project timelines as Mermaid diagrams.",
+      "keywords": [
+        "Mermaid",
+        "flowchart"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:pixel-art",
+      "source": "aris",
+      "name": "pixel-art",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/pixel-art/SKILL.md"
+      ],
+      "description": "Create pixel-art illustrations in SVG for documentation and presentations.",
+      "keywords": [
+        "SVG",
+        "pixel art"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:paper-compile",
+      "source": "aris",
+      "name": "paper-compile",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-compile/SKILL.md"
+      ],
+      "description": "Compile LaTeX manuscripts to PDF, troubleshoot build errors and check submission formatting.",
+      "keywords": [
+        "LaTeX",
+        "PDF"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "LaTeX (latexmk, pdfinfo)"
+      ]
+    },
+    {
+      "id": "aris:auto-paper-improvement-loop",
+      "source": "aris",
+      "name": "auto-paper-improvement-loop",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/auto-paper-improvement-loop/SKILL.md"
+      ],
+      "description": "Review and revise manuscript content in successive rounds, then check formatting.",
+      "keywords": [
+        "manuscript revision",
+        "formatting"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:proof-writer",
+      "source": "aris",
+      "name": "proof-writer",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "computational-tools",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/proof-writer/SKILL.md"
+      ],
+      "description": "Draft mathematical proofs, lemmas and propositions for machine learning theory papers.",
+      "keywords": [
+        "theorem",
+        "mathematical proof"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:writing-systems-papers",
+      "source": "aris",
+      "name": "writing-systems-papers",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/writing-systems-papers/SKILL.md"
+      ],
+      "description": "Organise a computer systems paper by section and paragraph within a conference page limit.",
+      "keywords": [
+        "systems research",
+        "paragraph structure"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:grant-proposal",
+      "source": "aris",
+      "name": "grant-proposal",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/grant-proposal/SKILL.md"
+      ],
+      "description": "Draft grant proposals following the structure requested by different research funding programmes.",
+      "keywords": [
+        "research grants",
+        "ERC",
+        "NSF",
+        "DFG"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:paper-slides",
+      "source": "aris",
+      "name": "paper-slides",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-slides/SKILL.md"
+      ],
+      "description": "Prepare conference slides in Beamer and editable PowerPoint formats with accompanying speaker notes.",
+      "keywords": [
+        "Beamer",
+        "PowerPoint",
+        "speaker notes"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "LaTeX, python-pptx"
+      ]
+    },
+    {
+      "id": "aris:slides-polish",
+      "source": "aris",
+      "name": "slides-polish",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/slides-polish/SKILL.md"
+      ],
+      "description": "Review individual presentation slides and adjust typography, spacing and layout.",
+      "keywords": [
+        "slide layout",
+        "PowerPoint"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, python-pptx"
+      ]
+    },
+    {
+      "id": "aris:paper-poster-html",
+      "source": "aris",
+      "name": "paper-poster-html",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-poster-html/SKILL.md"
+      ],
+      "description": "Create a printable conference poster in HTML and CSS using figures from the original paper.",
+      "keywords": [
+        "conference poster",
+        "HTML",
+        "CSS"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Playwright (Chromium), PyMuPDF"
+      ]
+    },
+    {
+      "id": "aris:paper-poster",
+      "source": "aris",
+      "name": "paper-poster",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/paper-poster/SKILL.md"
+      ],
+      "description": "Deprecated redirect to paper-poster-html. The former LaTeX poster workflow is no longer provided here.",
+      "keywords": [
+        "conference poster",
+        "deprecated"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:invention-structuring",
+      "source": "aris",
+      "name": "invention-structuring",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/invention-structuring/SKILL.md"
+      ],
+      "description": "Turn an initial invention description into a structured disclosure for patent drafting.",
+      "keywords": [
+        "patents",
+        "invention disclosure"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:claims-drafting",
+      "source": "aris",
+      "name": "claims-drafting",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/claims-drafting/SKILL.md"
+      ],
+      "description": "Draft independent and dependent patent claims and check common drafting errors.",
+      "keywords": [
+        "patent claims",
+        "patents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:embodiment-description",
+      "source": "aris",
+      "name": "embodiment-description",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/embodiment-description/SKILL.md"
+      ],
+      "description": "Describe specific embodiments of an invention for a patent specification.",
+      "keywords": [
+        "patents",
+        "embodiments"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:specification-writing",
+      "source": "aris",
+      "name": "specification-writing",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/specification-writing/SKILL.md"
+      ],
+      "description": "Prepare a patent specification from an invention disclosure and a set of claims.",
+      "keywords": [
+        "patents",
+        "specification"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:figure-description",
+      "source": "aris",
+      "name": "figure-description",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/figure-description/SKILL.md"
+      ],
+      "description": "Draft formal descriptions of drawings for a patent application.",
+      "keywords": [
+        "patents",
+        "drawings"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:prior-art-search",
+      "source": "aris",
+      "name": "prior-art-search",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/prior-art-search/SKILL.md"
+      ],
+      "description": "Search patent databases and academic publications for prior art relevant to an invention.",
+      "keywords": [
+        "patents",
+        "prior art"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "web access"
+      ]
+    },
+    {
+      "id": "aris:patent-novelty-check",
+      "source": "aris",
+      "name": "patent-novelty-check",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/patent-novelty-check/SKILL.md"
+      ],
+      "description": "Compare an invention with prior art to discuss novelty and non-obviousness.",
+      "keywords": [
+        "patents",
+        "prior art"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:patent-review",
+      "source": "aris",
+      "name": "patent-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/patent-review/SKILL.md"
+      ],
+      "description": "Review a draft patent application from an examiner's perspective.",
+      "keywords": [
+        "patents",
+        "application review"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP"
+      ]
+    },
+    {
+      "id": "aris:jurisdiction-format",
+      "source": "aris",
+      "name": "jurisdiction-format",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/jurisdiction-format/SKILL.md"
+      ],
+      "description": "Adapt a patent application to Chinese, US or European filing formats.",
+      "keywords": [
+        "patents",
+        "filing format"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:research-wiki",
+      "source": "aris",
+      "name": "research-wiki",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/research-wiki/SKILL.md"
+      ],
+      "description": "Organise papers, ideas, experiments and claims in a research wiki with explicit relationships.",
+      "keywords": [
+        "knowledge base",
+        "provenance"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "pure Python stdlib"
+      ]
+    },
+    {
+      "id": "aris:wiki-enrich",
+      "source": "aris",
+      "name": "wiki-enrich",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "data-management",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/wiki-enrich/SKILL.md"
+      ],
+      "description": "Fill incomplete research wiki entries with information retrieved from the corresponding papers.",
+      "keywords": [
+        "knowledge base",
+        "paper summaries"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python stdlib + WebFetch"
+      ]
+    },
+    {
+      "id": "aris:render-html",
+      "source": "aris",
+      "name": "render-html",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/render-html/SKILL.md"
+      ],
+      "description": "Convert ARIS reports in Markdown or JSON into standalone HTML pages for review.",
+      "keywords": [
+        "Markdown",
+        "JSON",
+        "HTML"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python stdlib; Codex MCP for review gate"
+      ]
+    },
+    {
+      "id": "aris:overleaf-sync",
+      "source": "aris",
+      "name": "overleaf-sync",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/overleaf-sync/SKILL.md"
+      ],
+      "description": "Synchronise a local manuscript directory with an Overleaf project through Git.",
+      "keywords": [
+        "Overleaf",
+        "Git",
+        "LaTeX"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Overleaf Premium + macOS Keychain"
+      ]
+    },
+    {
+      "id": "aris:feishu-notify",
+      "source": "aris",
+      "name": "feishu-notify",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/feishu-notify/SKILL.md"
+      ],
+      "description": "Send ARIS workflow notifications to Feishu or Lark and optionally receive replies.",
+      "keywords": [
+        "Feishu",
+        "Lark"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Feishu webhook URL"
+      ]
+    },
+    {
+      "id": "aris:interview-cheatsheet",
+      "source": "aris",
+      "name": "interview-cheatsheet",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/interview-cheatsheet/SKILL.md"
+      ],
+      "description": "Prepare Chinese-language machine learning interview notes with mathematical formulas.",
+      "keywords": [
+        "machine learning",
+        "interview preparation"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Codex MCP, Python"
+      ]
+    },
+    {
+      "id": "aris:antigravity-exec",
+      "source": "aris",
+      "name": "antigravity-exec",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/antigravity-exec/README.md"
+      ],
+      "description": "Connect ARIS to the Antigravity command-line client for review sessions with progress updates.",
+      "keywords": [
+        "MCP",
+        "Antigravity CLI"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:claude-review",
+      "source": "aris",
+      "name": "claude-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "manuscript-review",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/claude-review/README.md"
+      ],
+      "description": "Request a review through the Claude Code command-line client while a separate process handles the work.",
+      "keywords": [
+        "MCP",
+        "review bridge"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:codex-exec",
+      "source": "aris",
+      "name": "codex-exec",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/codex-exec/README.md"
+      ],
+      "description": "Expose Codex command-line sessions to ARIS for external review and follow-up requests.",
+      "keywords": [
+        "MCP",
+        "command line"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:codex-image2",
+      "source": "aris",
+      "name": "codex-image2",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "visualization",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/codex-image2/README.md"
+      ],
+      "description": "Request image generation through the local Codex desktop application.",
+      "keywords": [
+        "MCP",
+        "image generation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:cursor-exec",
+      "source": "aris",
+      "name": "cursor-exec",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/cursor-exec/README.md"
+      ],
+      "description": "Connect ARIS review sessions to the Cursor command-line client.",
+      "keywords": [
+        "MCP",
+        "Cursor CLI"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:gemini-review",
+      "source": "aris",
+      "name": "gemini-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "manuscript-review",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/gemini-review/README.md"
+      ],
+      "description": "Request an external review using the Gemini interface in an ARIS workflow.",
+      "keywords": [
+        "MCP",
+        "review bridge"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:grok-exec",
+      "source": "aris",
+      "name": "grok-exec",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/grok-exec/README.md"
+      ],
+      "description": "Connect review and follow-up requests to persistent Grok command-line sessions.",
+      "keywords": [
+        "MCP",
+        "Grok CLI"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:llm-chat",
+      "source": "aris",
+      "name": "llm-chat",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/llm-chat/server.py"
+      ],
+      "description": "Route ARIS review requests through a configurable chat completion endpoint.",
+      "keywords": [
+        "MCP",
+        "chat API"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:manual-review",
+      "source": "aris",
+      "name": "manual-review",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "manuscript-review",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/manual-review/README.md"
+      ],
+      "description": "Pause an automated review round for a person to provide feedback in a browser or file.",
+      "keywords": [
+        "MCP",
+        "human review"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:minimax-chat",
+      "source": "aris",
+      "name": "minimax-chat",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/minimax-chat/server.py"
+      ],
+      "description": "Connect ARIS to the MiniMax chat completion service.",
+      "keywords": [
+        "MCP",
+        "MiniMax"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "aris:model-worker",
+      "source": "aris",
+      "name": "model-worker",
+      "revision": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/model-worker/README.md"
+      ],
+      "description": "Delegate file drafting to a command-line model session within designated work directories.",
+      "keywords": [
+        "MCP",
+        "file authoring"
+      ],
+      "license": "MIT"
     }
   ]
 }
