@@ -89,6 +89,14 @@ class CatalogueTest(unittest.TestCase):
         ])
         self.assertFalse(list(bioskills.search(self.data, "raw RNA-seq counts", source="lisar")))
 
+    def test_anthropic_nextflow_pipelines(self):
+        for pipeline, category in (("rnaseq", "bulk-rna-seq"), ("sarek", "genomics"),
+                                   ("atacseq", "epigenomics")):
+            rows = list(bioskills.search(self.data, "nf-core/" + pipeline,
+                                         source="anthropic-knowledge-work",
+                                         categories=["workflow-management", category]))
+            self.assertEqual([r["name"] for r in rows], ["nextflow-development"])
+
     def test_idc_original_and_k_dense_are_distinct(self):
         rows = list(bioskills.search(self.data, "imaging-data-commons",
                                      categories=["medical-imaging", "databases"]))

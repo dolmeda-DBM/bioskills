@@ -9,7 +9,7 @@
   {"query":"Analyse flow cytometry data", "expect":["k-dense:flowkit"]},
   {"query":"What can I use for differential expression in bulk RNA-seq?", "expect":["clawbio:rnaseq-de"], "top":5},
   {"query":"Differential expression analysis", "expect":["clawbio:rnaseq-de"], "top":5},
-  {"query":"Which nf-core pipelines can I run?", "expect":["clawbio:nfcore-rnaseq-wrapper","clawbio:nfcore-scrnaseq-wrapper","clawbio:nfcore-sarek-wrapper"], "top":5},
+  {"query":"Which nf-core pipelines can I run?", "expect":["clawbio:nfcore-rnaseq-wrapper","clawbio:nfcore-scrnaseq-wrapper","clawbio:nfcore-sarek-wrapper","anthropic-knowledge-work:nextflow-development"], "top":5},
   {"query":"nf-core/rnaseq", "expect":["clawbio:nfcore-rnaseq-wrapper"]},
   {"query":"Run nfcore with scRNA-seq", "expect":["clawbio:nfcore-scrnaseq-wrapper"]},
   {"query":"How do I run nf-core/sarek?", "expect":["clawbio:nfcore-sarek-wrapper"]},

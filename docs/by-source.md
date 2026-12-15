@@ -11,6 +11,10 @@
 - **`academic-writing-skills`** — Outline or revise a manuscript, check claims against the supplied evidence and align the abstract, supplements and responses to reviewers. Academic Writing Skills · [Repository](https://github.com/WenyuChiou/academic-writing-skills/blob/dda89236d43e40dbc47fb255a94cccee0b033e72/skills/academic-writing-skills/SKILL.md)
 - **`paper-review`** — Review a manuscript without editing it by default. Prioritise findings by location, check evidence and assess whether revisions address earlier comments. Academic Writing Skills · [Repository](https://github.com/WenyuChiou/academic-writing-skills/blob/dda89236d43e40dbc47fb255a94cccee0b033e72/skills/paper-review/SKILL.md)
 
+## Anthropic Knowledge Work Plugins (1)
+
+- **`nextflow-development`** — Run nf-core/rnaseq, nf-core/sarek or nf-core/atacseq on local FASTQ files or public GEO/SRA data. Prepare sample sheets, test the pipeline and check outputs. Anthropic Knowledge Work Plugins · [Repository](https://github.com/anthropics/knowledge-work-plugins/blob/f25a35d97b8f776bae5361a19172c4d23b7694d6/bio-research/skills/nextflow-development/SKILL.md)
+
 ## Anthropic Life Sciences (3)
 
 - **`clinical-trial-forecast`** — Prepare forecasts for a proposed clinical trial. Anthropic Life Sciences · [Repository](https://github.com/anthropics/life-sciences/blob/b39023a486b5b8ae97a5aa4cc2913dd6d5a3951c/clinical-trial-forecast/SKILL.md)
@@ -120,7 +124,7 @@
 - **`multiqc-reporter`** — Combine quality metrics from FastQC, STAR, Picard and other tools into a MultiQC report. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#multiqc-reporter)
 - **`nfcore-rnaseq-wrapper`** — Run nf-core/rnaseq to process bulk RNA-seq reads from FASTQ or BAM files and prepare counts for downstream analysis. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nfcore-rnaseq-wrapper)
 - **`nfcore-sarek-wrapper`** — Run nf-core/sarek for germline or somatic variant calling in exomes and genomes, including paired tumour–normal samples. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nfcore-sarek-wrapper)
-- **`nfcore-scrnaseq-wrapper`** — Process single-cell RNA-seq reads from FASTQ files with nf-core/scrnaseq before downstream cell analysis. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nfcore-scrnaseq-wrapper)
+- **`nfcore-scrnaseq-wrapper`** — Run nf-core/scrnaseq on single-cell RNA-seq FASTQ files to generate gene expression matrices. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nfcore-scrnaseq-wrapper)
 - **`nutrigx`** — Summarise associations between genetic variants and nutrition-related traits from consumer genotype data. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#nutrigx)
 - **`organ-aging-studio`** — Explore how individual proteins contribute to organ-specific age estimates from a proteomic clock. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#organ-aging-studio)
 - **`pathway-enricher`** — Test gene lists for enrichment in Gene Ontology, KEGG, Reactome and WikiPathways with Enrichr. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#pathway-enricher)

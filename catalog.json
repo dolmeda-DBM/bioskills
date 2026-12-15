@@ -125,6 +125,11 @@
       "label": "NCI Imaging Data Commons",
       "url": "https://github.com/ImagingDataCommons/imaging-data-commons-skill",
       "checked_at": "2026-12-15T18:12:52+00:00"
+    },
+    "anthropic-knowledge-work": {
+      "label": "Anthropic Knowledge Work Plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "checked_at": "2026-12-15T18:17:18+00:00"
     }
   },
   "entries": [
@@ -2098,7 +2103,7 @@
       "references": [
         "https://clawbio.ai/skills.html#nfcore-scrnaseq-wrapper"
       ],
-      "description": "Process single-cell RNA-seq reads from FASTQ files with nf-core/scrnaseq before downstream cell analysis.",
+      "description": "Run nf-core/scrnaseq on single-cell RNA-seq FASTQ files to generate gene expression matrices.",
       "categories": [
         "reproducibility",
         "single-cell",
@@ -19522,6 +19527,66 @@
         "Local Python"
       ],
       "license": "MIT for the skill; check the licence of each dataset"
+    },
+    {
+      "id": "anthropic-knowledge-work:nextflow-development",
+      "source": "anthropic-knowledge-work",
+      "name": "nextflow-development",
+      "revision": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "areas": [
+        "bulk-rna-seq",
+        "genomics",
+        "epigenomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "workflow-management",
+        "reproducibility",
+        "bulk-rna-seq",
+        "genomics",
+        "epigenomics"
+      ],
+      "references": [
+        "https://github.com/anthropics/knowledge-work-plugins/blob/f25a35d97b8f776bae5361a19172c4d23b7694d6/bio-research/skills/nextflow-development/SKILL.md"
+      ],
+      "description": "Run nf-core/rnaseq, nf-core/sarek or nf-core/atacseq on local FASTQ files or public GEO/SRA data. Prepare sample sheets, test the pipeline and check outputs.",
+      "keywords": [
+        "Nextflow",
+        "nf-core",
+        "RNA-seq",
+        "WGS",
+        "WES",
+        "variant calling",
+        "ATAC-seq",
+        "chromatin accessibility",
+        "FASTQ",
+        "GEO",
+        "SRA",
+        "samplesheet"
+      ],
+      "inputs": [
+        "Local FASTQ files or GEO/SRA accessions"
+      ],
+      "outputs": [
+        "Sample sheets",
+        "RNA-seq counts, variant calls or chromatin accessibility peaks, depending on the pipeline"
+      ],
+      "software": [
+        "Nextflow",
+        "nf-core/rnaseq",
+        "nf-core/sarek",
+        "nf-core/atacseq"
+      ],
+      "requirements": [
+        "Java",
+        "Docker or Singularity"
+      ],
+      "execution": [
+        "Local or HPC"
+      ],
+      "license": "Apache-2.0"
     }
   ]
 }
