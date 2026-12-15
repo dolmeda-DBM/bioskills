@@ -135,6 +135,11 @@
       "label": "ARIS - Auto-Research-In-Sleep",
       "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "checked_at": "2026-12-15T18:27:17+00:00"
+    },
+    "adaptyv-bio": {
+      "label": "Adaptyv Bio Protein Design Skills",
+      "url": "https://github.com/adaptyvbio/protein-design-skills",
+      "checked_at": "2026-12-15T18:30:37+00:00"
     }
   },
   "entries": [
@@ -14254,7 +14259,7 @@
       "references": [
         "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/uniprot-skill/SKILL.md"
       ],
-      "description": "Retrieve protein function, sequence and annotation records from UniProt.",
+      "description": "Look up proteins in UniProt and retrieve their sequences, functions and annotations.",
       "categories": [
         "databases",
         "proteomics"
@@ -22050,6 +22055,501 @@
       "keywords": [
         "MCP",
         "file authoring"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:boltzgen",
+      "source": "adaptyv-bio",
+      "name": "boltzgen",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L21"
+      ],
+      "description": "BoltzGen. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:bindcraft",
+      "source": "adaptyv-bio",
+      "name": "bindcraft",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L22"
+      ],
+      "description": "BindCraft. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:rfdiffusion",
+      "source": "adaptyv-bio",
+      "name": "rfdiffusion",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L23"
+      ],
+      "description": "RFdiffusion. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:mosaic",
+      "source": "adaptyv-bio",
+      "name": "mosaic",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L24"
+      ],
+      "description": "Mosaic. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:germinal",
+      "source": "adaptyv-bio",
+      "name": "germinal",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L25"
+      ],
+      "description": "Germinal. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:protenix",
+      "source": "adaptyv-bio",
+      "name": "protenix",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L26"
+      ],
+      "description": "Protenix structure prediction. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools",
+        "structure prediction"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:proteinmpnn",
+      "source": "adaptyv-bio",
+      "name": "proteinmpnn",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L27"
+      ],
+      "description": "ProteinMPNN. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:ligandmpnn",
+      "source": "adaptyv-bio",
+      "name": "ligandmpnn",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L28"
+      ],
+      "description": "LigandMPNN. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:solublempnn",
+      "source": "adaptyv-bio",
+      "name": "solublempnn",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L29"
+      ],
+      "description": "SolubleMPNN. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:chai",
+      "source": "adaptyv-bio",
+      "name": "chai",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L30"
+      ],
+      "description": "Chai structure prediction. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools",
+        "structure prediction"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:boltz",
+      "source": "adaptyv-bio",
+      "name": "boltz",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L31"
+      ],
+      "description": "Boltz structure prediction. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools",
+        "structure prediction"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:alphafold",
+      "source": "adaptyv-bio",
+      "name": "alphafold",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L32"
+      ],
+      "description": "AlphaFold structure prediction. Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools",
+        "structure prediction"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:esm",
+      "source": "adaptyv-bio",
+      "name": "esm",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L33"
+      ],
+      "description": "ESM (protein language models). Catalogue reference in the Design tools section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Design tools",
+        "protein language models"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:protein-qc",
+      "source": "adaptyv-bio",
+      "name": "protein-qc",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-preparation-qc",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L39"
+      ],
+      "description": "Protein QC (quality control). Catalogue reference in the Evaluation section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Evaluation",
+        "quality control"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:ipsae",
+      "source": "adaptyv-bio",
+      "name": "ipsae",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L40"
+      ],
+      "description": "ipSAE. Catalogue reference in the Evaluation section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Evaluation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:pdb",
+      "source": "adaptyv-bio",
+      "name": "pdb",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L46"
+      ],
+      "description": "PDB (Protein Data Bank records). Catalogue reference in the Utilities section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Utilities",
+        "Protein Data Bank records"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:uniprot",
+      "source": "adaptyv-bio",
+      "name": "uniprot",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L47"
+      ],
+      "description": "Adaptyv Bio’s catalogue reference for protein sequence lookup in UniProt.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Utilities",
+        "sequence database"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:foldseek",
+      "source": "adaptyv-bio",
+      "name": "foldseek",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L48"
+      ],
+      "description": "Foldseek (structural similarity). Catalogue reference in the Utilities section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Utilities",
+        "structural similarity"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:setup",
+      "source": "adaptyv-bio",
+      "name": "setup",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L49"
+      ],
+      "description": "Setup (software environment). Catalogue reference in the Utilities section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Utilities",
+        "software environment"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:cell-free-expression",
+      "source": "adaptyv-bio",
+      "name": "cell-free-expression",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L55"
+      ],
+      "description": "Cell free expression. Catalogue reference in the Experimental section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Experimental"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:binding-characterization",
+      "source": "adaptyv-bio",
+      "name": "binding-characterization",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L56"
+      ],
+      "description": "Binding characterization. Catalogue reference in the Experimental section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Experimental"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:binder-design",
+      "source": "adaptyv-bio",
+      "name": "binder-design",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L62"
+      ],
+      "description": "Binder design. Catalogue reference in the Orchestration section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Orchestration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:protein-design-workflow",
+      "source": "adaptyv-bio",
+      "name": "protein-design-workflow",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L63"
+      ],
+      "description": "Protein design workflow. Catalogue reference in the Orchestration section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Orchestration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "adaptyv-bio:campaign-manager",
+      "source": "adaptyv-bio",
+      "name": "campaign-manager",
+      "revision": "59dd63374314baa2fb1f9864f190775bd7466647",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/adaptyvbio/protein-design-skills/blob/59dd63374314baa2fb1f9864f190775bd7466647/docs/skills.md?plain=1#L64"
+      ],
+      "description": "Campaign manager. Catalogue reference in the Orchestration section of Adaptyv Bio’s Protein Design Skills.",
+      "keywords": [
+        "Adaptyv Bio",
+        "Orchestration"
       ],
       "license": "MIT"
     }

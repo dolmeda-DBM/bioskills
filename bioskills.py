@@ -147,6 +147,12 @@ def load_catalog(path):
                     valid_server = name == repo.split("/")[-1] and refs == [prefix + "README.md"]
                 requirements(valid_server and re.fullmatch(r"[a-f0-9]{40}", row["revision"]),
                              f"unbound Git reference: {key}")
+            elif sid == "adaptyv-bio":
+                requirements(repo == "adaptyvbio/protein-design-skills" and len(refs) == 1
+                             and refs[0].startswith(prefix)
+                             and re.fullmatch(r"docs/skills[.]md[?]plain=1#L[1-9][0-9]*",
+                                              refs[0][len(prefix):]),
+                             f"unbound Git reference: {key}")
             elif sid == "idc":
                 requirements(repo == "ImagingDataCommons/imaging-data-commons-skill"
                              and name == "imaging-data-commons" and refs == [prefix + "SKILL.md"],

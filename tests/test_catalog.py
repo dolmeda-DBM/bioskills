@@ -180,6 +180,41 @@ class CatalogueTest(unittest.TestCase):
             matches = {r["source"] for r in bioskills.search(self.data, name) if r["name"] == name}
             self.assertTrue({"ssinder", other} <= matches)
 
+    def test_adaptyv_bio_catalogue(self):
+        lines = {
+            "alphafold": 32,
+            "bindcraft": 22,
+            "binder-design": 62,
+            "binding-characterization": 56,
+            "boltz": 31,
+            "boltzgen": 21,
+            "campaign-manager": 64,
+            "cell-free-expression": 55,
+            "chai": 30,
+            "esm": 33,
+            "foldseek": 48,
+            "germinal": 25,
+            "ipsae": 40,
+            "ligandmpnn": 28,
+            "mosaic": 24,
+            "pdb": 46,
+            "protein-design-workflow": 63,
+            "protein-qc": 39,
+            "proteinmpnn": 27,
+            "protenix": 26,
+            "rfdiffusion": 23,
+            "setup": 49,
+            "solublempnn": 29,
+            "uniprot": 47,
+        }
+        rows = list(bioskills.search(self.data, source="adaptyv-bio"))
+        self.assertEqual({row["name"] for row in rows}, set(lines))
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/adaptyvbio/protein-design-skills/blob/{row['revision']}/"
+                f"docs/skills.md?plain=1#L{lines[row['name']]}"
+            ])
+
     def test_aris_canonical_references(self):
         rows = list(bioskills.search(self.data, source="aris"))
         self.assertEqual(len({r["name"] for r in rows}), 99)
