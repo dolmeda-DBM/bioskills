@@ -180,6 +180,21 @@ class CatalogueTest(unittest.TestCase):
             matches = {r["source"] for r in bioskills.search(self.data, name) if r["name"] == name}
             self.assertTrue({"ssinder", other} <= matches)
 
+    def test_researcher_skills_and_mageck(self):
+        rows = list(bioskills.search(self.data, source="researcher-skills"))
+        self.assertEqual(len({r["name"] for r in rows}), 28)
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/vadym-khodak/researcher-skills/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+        for query, source, category, target in [
+            ("figure legends", "researcher-skills", "visualization", "figure-caption"),
+            ("rebuttal", "researcher-skills", "manuscript-review", "peer-review-response"),
+            ("MAGeCK", "k-dense", "statistics", "mageck"),
+        ]:
+            hits = bioskills.search(self.data, query, source=source, categories=[category])
+            self.assertIn(target, {r["name"] for r in hits})
+
     def test_adaptyv_bio_catalogue(self):
         lines = {
             "alphafold": 32,

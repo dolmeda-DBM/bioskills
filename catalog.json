@@ -140,6 +140,11 @@
       "label": "Adaptyv Bio Protein Design Skills",
       "url": "https://github.com/adaptyvbio/protein-design-skills",
       "checked_at": "2026-12-15T18:30:37+00:00"
+    },
+    "researcher-skills": {
+      "label": "Researcher Skills by Vadym Khodak",
+      "url": "https://github.com/vadym-khodak/researcher-skills",
+      "checked_at": "2026-12-16T06:43:17+00:00"
     }
   },
   "entries": [
@@ -22550,6 +22555,686 @@
       "keywords": [
         "Adaptyv Bio",
         "Orchestration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "researcher-skills:bibliography",
+      "source": "researcher-skills",
+      "name": "bibliography",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/bibliography/SKILL.md"
+      ],
+      "description": "Format a bibliography in a named citation style, including APA, MLA, Chicago, IEEE, DSTU or GOST.",
+      "keywords": [
+        "reference formatting",
+        "APA",
+        "MLA",
+        "Chicago",
+        "IEEE",
+        "DSTU",
+        "GOST"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:check-plagiarism",
+      "source": "researcher-skills",
+      "name": "check-plagiarism",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/check-plagiarism/SKILL.md"
+      ],
+      "description": "Flag close paraphrases, possible text reuse and missing attribution for manual review. This is not a comprehensive plagiarism database search.",
+      "keywords": [
+        "academic integrity",
+        "source comparison",
+        "missing citations"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:cite-inline",
+      "source": "researcher-skills",
+      "name": "cite-inline",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/cite-inline/SKILL.md"
+      ],
+      "description": "Insert in-text citation markers in a draft using a supplied list of references.",
+      "keywords": [
+        "in-text citations",
+        "reference list"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:cover-letter",
+      "source": "researcher-skills",
+      "name": "cover-letter",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/cover-letter/SKILL.md"
+      ],
+      "description": "Draft a submission letter explaining the manuscript’s contribution and its fit with a journal.",
+      "keywords": [
+        "journal submission",
+        "editorial correspondence"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:detect-ai-text",
+      "source": "researcher-skills",
+      "name": "detect-ai-text",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/detect-ai-text/SKILL.md"
+      ],
+      "description": "Flag language patterns associated with machine-generated text. These patterns cannot establish who wrote a passage.",
+      "keywords": [
+        "academic integrity",
+        "authorship",
+        "writing style"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:email-supervisor",
+      "source": "researcher-skills",
+      "name": "email-supervisor",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/email-supervisor/SKILL.md"
+      ],
+      "description": "Compose an academic email to a supervisor, editor or reviewer.",
+      "keywords": [
+        "academic correspondence",
+        "editor",
+        "supervisor"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:expand-paragraph",
+      "source": "researcher-skills",
+      "name": "expand-paragraph",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/expand-paragraph/SKILL.md"
+      ],
+      "description": "Develop a short note or outline point into a paragraph for an academic draft.",
+      "keywords": [
+        "academic prose",
+        "outline"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:figure-caption",
+      "source": "researcher-skills",
+      "name": "figure-caption",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/figure-caption/SKILL.md"
+      ],
+      "description": "Draft or edit a figure legend or table caption for a manuscript.",
+      "keywords": [
+        "figure legends",
+        "table captions",
+        "graphs"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:find-claims",
+      "source": "researcher-skills",
+      "name": "find-claims",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/find-claims/SKILL.md"
+      ],
+      "description": "Look for publications that could support a specific statement. Check the paper before citing it as evidence.",
+      "keywords": [
+        "supporting evidence",
+        "citation search"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:grammar-check",
+      "source": "researcher-skills",
+      "name": "grammar-check",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/grammar-check/SKILL.md"
+      ],
+      "description": "Proofread academic prose for grammatical errors and unclear wording.",
+      "keywords": [
+        "proofreading",
+        "grammar",
+        "style"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:improve-structure",
+      "source": "researcher-skills",
+      "name": "improve-structure",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/improve-structure/SKILL.md"
+      ],
+      "description": "Review the order of sections and the progression of an argument, then suggest a revised outline.",
+      "keywords": [
+        "manuscript outline",
+        "section order"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:journal-selector",
+      "source": "researcher-skills",
+      "name": "journal-selector",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/journal-selector/SKILL.md"
+      ],
+      "description": "Compare potential journals by scope, indexing and reported impact factor. Verify current metrics with the source.",
+      "keywords": [
+        "journal selection",
+        "indexing",
+        "scope"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:keywords",
+      "source": "researcher-skills",
+      "name": "keywords",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/keywords/SKILL.md"
+      ],
+      "description": "Propose indexing terms that describe a paper’s topic and make it easier to find in literature databases.",
+      "keywords": [
+        "indexing terms",
+        "discoverability"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:methodology-advisor",
+      "source": "researcher-skills",
+      "name": "methodology-advisor",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/methodology-advisor/SKILL.md"
+      ],
+      "description": "Compare qualitative, quantitative and mixed methods for a research question and explain the choice of approach.",
+      "keywords": [
+        "study design",
+        "qualitative methods",
+        "quantitative methods"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:paraphrase",
+      "source": "researcher-skills",
+      "name": "paraphrase",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/paraphrase/SKILL.md"
+      ],
+      "description": "Rephrase an academic passage while retaining its meaning. Attribution to the source is still required.",
+      "keywords": [
+        "rewording",
+        "academic prose"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:peer-review-response",
+      "source": "researcher-skills",
+      "name": "peer-review-response",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/peer-review-response/SKILL.md"
+      ],
+      "description": "Organise a point-by-point reply to peer reviewers and describe the manuscript changes made in response.",
+      "keywords": [
+        "rebuttal",
+        "reviewer comments",
+        "revision"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:research-proposal",
+      "source": "researcher-skills",
+      "name": "research-proposal",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/research-proposal/SKILL.md"
+      ],
+      "description": "Outline or draft a research proposal or grant application around the aims and proposed study.",
+      "keywords": [
+        "grant application",
+        "research aims",
+        "proposal writing"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:research-question",
+      "source": "researcher-skills",
+      "name": "research-question",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "experimental-design"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/research-question/SKILL.md"
+      ],
+      "description": "Narrow a broad topic to a research question or refine the wording of a hypothesis.",
+      "keywords": [
+        "hypothesis",
+        "study scope"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:review-paper",
+      "source": "researcher-skills",
+      "name": "review-paper",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/review-paper/SKILL.md"
+      ],
+      "description": "Review a paper from four perspectives: strengths, methods, related literature and practical relevance. Combine the comments into prioritised revisions.",
+      "keywords": [
+        "peer review simulation",
+        "methods critique",
+        "manuscript revision"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:search-guide",
+      "source": "researcher-skills",
+      "name": "search-guide",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/search-guide/SKILL.md"
+      ],
+      "description": "Explain how to choose literature databases and combine search terms with Boolean operators.",
+      "keywords": [
+        "Boolean operators",
+        "search strategy",
+        "database selection"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:search-sources",
+      "source": "researcher-skills",
+      "name": "search-sources",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/search-sources/SKILL.md"
+      ],
+      "description": "Find papers on a topic through web searches of scholarly sources, including PubMed and Semantic Scholar.",
+      "keywords": [
+        "PubMed",
+        "Semantic Scholar",
+        "Google Scholar",
+        "academic sources"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:simplify",
+      "source": "researcher-skills",
+      "name": "simplify",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/simplify/SKILL.md"
+      ],
+      "description": "Adapt a dense passage to the background knowledge of a specified audience.",
+      "keywords": [
+        "plain language",
+        "readability"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:statistical-explainer",
+      "source": "researcher-skills",
+      "name": "statistical-explainer",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "statistics",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/statistical-explainer/SKILL.md"
+      ],
+      "description": "Explain reported statistical results in plain language or draft a paragraph for the Results section.",
+      "keywords": [
+        "statistical interpretation",
+        "p-values",
+        "results section"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:suggest-title",
+      "source": "researcher-skills",
+      "name": "suggest-title",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/suggest-title/SKILL.md"
+      ],
+      "description": "Generate alternative titles for a manuscript or thesis from its subject and main contribution.",
+      "keywords": [
+        "manuscript title",
+        "thesis title"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:summarize",
+      "source": "researcher-skills",
+      "name": "summarize",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/summarize/SKILL.md"
+      ],
+      "description": "Condense an individual paper or chapter into its key points rather than synthesising multiple studies.",
+      "keywords": [
+        "article summary",
+        "chapter summary"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:table-to-prose",
+      "source": "researcher-skills",
+      "name": "table-to-prose",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/table-to-prose/SKILL.md"
+      ],
+      "description": "Turn a table of results into narrative text for a Results or Discussion section.",
+      "keywords": [
+        "results section",
+        "data table"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:thesis-defense",
+      "source": "researcher-skills",
+      "name": "thesis-defense",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/thesis-defense/SKILL.md"
+      ],
+      "description": "Prepare a thesis defence presentation and rehearse possible questions and answers.",
+      "keywords": [
+        "viva",
+        "dissertation defence",
+        "oral presentation"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "researcher-skills:write-abstract",
+      "source": "researcher-skills",
+      "name": "write-abstract",
+      "revision": "b86e5396c586441f063089293914f665d3b6257b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/vadym-khodak/researcher-skills/blob/b86e5396c586441f063089293914f665d3b6257b/skills/write-abstract/SKILL.md"
+      ],
+      "description": "Draft or revise an abstract for a paper, thesis or conference submission.",
+      "keywords": [
+        "conference submission",
+        "manuscript abstract",
+        "thesis abstract"
+      ],
+      "license": "MIT declared in plugin metadata; no standalone licence file in this revision"
+    },
+    {
+      "id": "k-dense:mageck",
+      "name": "mageck",
+      "source": "k-dense",
+      "revision": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "areas": [
+        "genomics",
+        "statistics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "statistics",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/mageck/SKILL.md"
+      ],
+      "description": "Statistical analysis and quality control of pooled CRISPR screen data with MAGeCK. Reports gene rankings, effect sizes and false discovery rates.",
+      "keywords": [
+        "MAGeCK",
+        "functional genomics",
+        "CRISPR screens",
+        "quality control",
+        "FDR"
+      ],
+      "software": [
+        "MAGeCK"
       ],
       "license": "MIT"
     }
