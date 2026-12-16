@@ -14,17 +14,40 @@ to answer, the data you have or the software you use.
 
 ## How to install the skill
 
-Copy this prompt into your agent:
+**Claude:** [Download bioskills.zip](https://raw.githubusercontent.com/dolmeda-DBM/bioskills/main/bioskills.zip).
+In [Plugins](https://claude.ai/plugins), choose **Add → Upload plugin** and upload
+the ZIP without unpacking it. If you see **Customize** instead, go to
+**Skills → + → Create skill → Upload a skill**. Enable BioSkills and code
+execution. Your organisation may need to allow both.
+[Claude instructions](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+
+**Other installers:** [Download bioskills.skill](https://raw.githubusercontent.com/dolmeda-DBM/bioskills/main/bioskills.skill)
+(the same archive), or paste this prompt into an agent that can install skills:
 
 ```text
-Install the bioskills skill from https://github.com/dolmeda-DBM/bioskills
+Install or update only the bioskills skill from https://github.com/dolmeda-DBM/bioskills
 using your platform’s skill installer. The skill is at the repository root.
 Keep SKILL.md, bioskills.py, catalog.json, categories.json and search_terms.json
-together. Install only BioSkills, not the skills it lists. After installation,
-search for “proteomics databases” and check that PRIDE is among the results.
+together. Do not install the tools it lists. If you cannot install it, tell me
+what I need to do. Do not report a download as an installation.
+From the installed folder, run python3 bioskills.py status, then search for
+“proteomics databases” with BioSkills. Report the last successful catalogue
+check and whether PRIDE appears in the results.
 ```
 
-You can also [download the ZIP](https://github.com/dolmeda-DBM/bioskills/archive/refs/heads/main.zip)
+**Already using an offline-only copy?** Replace it once with this version.
+After that, searches run locally and the Python tool checks for data updates
+on first use and then at most once per 24 hours when it can keep a cache.
+It only requests a manifest and changed JSON files from
+`raw.githubusercontent.com`. It never sends your search terms or downloads
+executable updates. A change to the Python code or instructions requires a new
+installation.
+
+If a check fails, the tool warns you and uses the last valid catalogue or the
+bundled copy. A temporary environment may check again in a new session.
+Without Python, browsing the bundled files does not refresh them.
+
+For the full website, [download the repository ZIP](https://github.com/dolmeda-DBM/bioskills/archive/refs/heads/main.zip)
 and extract it. Open `docs/by-type.html` or `docs/by-source.html` to browse
 offline without Python.
 
@@ -54,10 +77,15 @@ safety or compatibility with your system.
 ## Search from the command line
 
 Run these examples from the repository folder with Python 3.10 or later.
-No additional packages, network connection or API credentials are required.
+No additional packages or API credentials are required. The search results are
+JSON on standard output; the catalogue status goes to standard error. Use
+`--offline` before the command to prevent all network requests. Checksums
+detect incomplete or inconsistent downloads, not the trustworthiness of a tool.
 
 ```sh
-python3 bioskills.py search 'cell segmentation' --limit 5
+python3 bioskills.py status
+python3 bioskills.py --refresh status
+python3 bioskills.py --offline search 'cell segmentation' --limit 5
 python3 bioskills.py search 'differential expression' --limit 3
 python3 bioskills.py search 'nf-core' --source clawbio
 python3 bioskills.py search --category proteomics --category databases

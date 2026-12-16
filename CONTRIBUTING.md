@@ -54,7 +54,9 @@ python3 -m unittest discover -s tests
 ```
 
 The first command regenerates the README counts and the Markdown and HTML
-views under `docs/`. Please commit those changes with the catalogue. The
+views under `docs/`, as well as `manifest.json`, `bioskills.zip` and
+`bioskills.skill`. Commit them together. The check command verifies the three
+data digests and every file in both archives without contacting GitHub. The
 website reads the same JSON files. To preview it locally, run
 `python3 -m http.server 8000 --bind 127.0.0.1` and open
 [localhost:8000](http://127.0.0.1:8000/).

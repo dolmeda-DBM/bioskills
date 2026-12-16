@@ -59,10 +59,10 @@ class SearchTests(unittest.TestCase):
 
     def test_limit_command_line(self):
         with contextlib.redirect_stdout(io.StringIO()) as out:
-            self.assertEqual(bioskills.main(["search", "nf-core", "--limit", "2"]), 0)
+            self.assertEqual(bioskills.main(["--offline", "search", "nf-core", "--limit", "2"]), 0)
         self.assertEqual([x["id"] for x in json.loads(out.getvalue())], self.results["nf-core"][:2])
         with contextlib.redirect_stderr(io.StringIO()) as err:
-            self.assertEqual(bioskills.main(["search", "--limit", "0"]), 1)
+            self.assertEqual(bioskills.main(["--offline", "search", "--limit", "0"]), 1)
         self.assertIn("limit", err.getvalue())
 
     def test_check_rejects_ambiguous_vocabulary(self):

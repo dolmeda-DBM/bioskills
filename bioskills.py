@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-"""Offline search and validation for the BioSkills catalogue."""
+"""Local search and validation for the BioSkills catalogue."""
 
 import argparse
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
+from hashlib import sha256
+from http.client import HTTPException
+import os
+import tempfile
+import time
+from urllib.request import build_opener, HTTPRedirectHandler
 import json
 from pathlib import Path
 import re
@@ -56,6 +62,10 @@ def load_categories(path=None):
     if not path.exists():
         return {}
     labels = json.loads(path.read_text(encoding="utf-8"))
+    return validate_categories(labels)
+
+
+def validate_categories(labels):
     requirements(isinstance(labels, dict) and bool(labels), "invalid categories file")
     for slug, label in labels.items():
         requirements(isinstance(slug, str) and re.fullmatch(r"[a-z0-9-]+", slug)
@@ -80,10 +90,13 @@ def requirements(ok, message):
 def load_catalog(path):
     path = Path(path)
     data = json.loads(path.read_text(encoding="utf-8"))
+    return validate_catalog(data, load_categories(path.parent / "categories.json"))
+
+
+def validate_catalog(data, categories):
     requirements(set(data) == {"schema_version", "sources", "entries"}
                  and data["schema_version"] == 1, "invalid catalogue schema")
     sources, entries = data["sources"], data["entries"]
-    categories = load_categories(path.parent / "categories.json")
     has_categories = bool(categories) or any("categories" in row for row in entries)
     requirements(bool(sources) and bool(entries), "empty catalogue")
     for sid, source in sources.items():
@@ -270,13 +283,13 @@ def _fields(row, labels):
         yield 2, tag
 
 
-def _ranker(query, labels, sources):
+def _ranker(query, labels, sources, terms=None):
     """Reward terms in one field, especially in the original order.
 
     Keep scoring in sync with search.js. Optional words can improve a match
     but cannot stand in for a missing scientific term.
     """
-    terms = _search_terms()
+    terms = terms or _search_terms()
     tokens = _tokenizer(terms)
     phrase = " ".join(tokens(query))
     wanted = set(phrase.split())
@@ -320,7 +333,8 @@ def search(data, query="", area=None, kind=None, source=None, categories=None, l
     if isinstance(categories, str):
         categories = [categories]
     labels = getattr(data, "category_labels", data.get("categories", {}))
-    score = _ranker(query, labels, data["sources"]) if query.strip() else None
+    score = (_ranker(query, labels, data["sources"], getattr(data, "terms", None))
+             if query.strip() else None)
     ranked = []
     for row in data["entries"]:
         if ((area and area not in row["areas"]) or (kind and kind not in row["kinds"])
@@ -421,8 +435,151 @@ def sync_markdown_views(data, root, write=False):
                          f"{path.name} is out of date; run sync-readme")
 
 
+# The only online operation is a fixed, query-independent set of HTTPS GETs.
+BASE = "https://raw.githubusercontent.com/dolmeda-DBM/bioskills/main/"
+FILES = {"catalog.json": 12_000_000, "categories.json": 200_000, "search_terms.json": 500_000}
+INTERVAL = 86400
+INVALID = (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError,
+           OverflowError, HTTPException, RuntimeError)
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def fetch(name):
+    limit = 4096 if name == "manifest.json" else FILES[name]
+    with build_opener(NoRedirect()).open(BASE + name, timeout=6) as response:
+        requirements(response.status == 200, "unexpected response")
+        raw = response.read(limit + 1)
+    requirements(0 < len(raw) <= limit, "invalid response size")
+    return raw.decode("utf-8")
+
+
+def hashes(files):
+    return {name: sha256(files[name].encode()).hexdigest() for name in FILES}
+
+
+def snapshot(files):
+    requirements(set(files) == FILES.keys(), "unexpected files")
+    labels = validate_categories(json.loads(files["categories.json"]))
+    data = validate_catalog(json.loads(files["catalog.json"]), labels)
+    data.terms = json.loads(files["search_terms.json"])
+    _tokenizer(data.terms)
+    return data
+
+
+def cache_path(bundled):
+    # A new installation must not inherit an older package's cached data.
+    key = sha256(json.dumps(hashes(bundled), sort_keys=True).encode()).hexdigest()[:20]
+    base = os.environ.get("XDG_CACHE_HOME")
+    directory = Path(base) if base and Path(base).is_absolute() else Path.home() / ".cache"
+    return directory / "bioskills" / ("v1-" + key + ".json")
+
+
+def save_cache(path, state):
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
+        temp = Path(handle.name)
+        try:
+            handle.write(json.dumps(state, ensure_ascii=False).encode())
+            handle.close()
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
+def utc(stamp):
+    return datetime.fromtimestamp(stamp, timezone.utc).isoformat(timespec="seconds") if stamp else None
+
+
+def current_catalog(offline=False, refresh=False):
+    now = int(time.time())
+    files = {name: (ROOT / name).read_bytes().decode() for name in FILES}
+    data = snapshot(files)
+    checked = attempted = 0
+    failure = None
+    path = None
+    origin = "bundled"
+    try:
+        path = cache_path(files)
+        requirements(path.stat().st_size <= 3 * sum(FILES.values()), "oversized cache")
+        state = json.loads(path.read_bytes())
+        last, attempt = state["checked"], state["attempted"]
+        requirements(type(last) is int and type(attempt) is int and 0 <= last <= attempt <= now,
+                     "invalid timestamps")
+        requirements(hashes(state["files"]) == state["hashes"], "invalid cache")
+        cached = snapshot(state["files"])
+        error = state.get("failure")
+        requirements(error in (None, "network", "validation"), "invalid cache status")
+        failure = error
+        files, data, checked, attempted = state["files"], cached, last, attempt
+        origin = "cache" if checked else "bundled"
+    except INVALID:
+        pass  # A missing, corrupt or inaccessible cache never disables local search.
+
+    saved = None
+    if not offline and (refresh or now - attempted >= INTERVAL):
+        attempted = now
+        try:
+            manifest = json.loads(fetch("manifest.json"))
+            requirements(manifest["version"] == 1 and set(manifest["sha256"]) == FILES.keys()
+                         and all(re.fullmatch("[0-9a-f]{64}", digest)
+                                 for digest in manifest["sha256"].values()), "invalid manifest")
+            expected = manifest["sha256"]
+            old = hashes(files)
+            candidate = {name: files[name] if old[name] == expected[name] else fetch(name)
+                         for name in FILES}
+            requirements(hashes(candidate) == expected, "incomplete update")
+            updated = snapshot(candidate)
+            files, data, checked = candidate, updated, now
+            origin = "download" if old != expected else origin
+        except (OSError, HTTPException):
+            failure = "network"
+        except INVALID:
+            failure = "validation"  # Never mix revisions after an incomplete transfer.
+        else:
+            failure = None
+        if path is not None:
+            try:
+                save_cache(path, dict(checked=checked, attempted=attempted, failure=failure,
+                                      files=files, hashes=hashes(files)))
+                saved = True
+            except INVALID:
+                saved = False
+        else:
+            saved = False
+
+    count = len(data["entries"])
+    servers = sum("mcp-server" in row["kinds"] for row in data["entries"])
+    sources = len(data["sources"])
+    summary = f"{count - servers} skills, {servers} MCP servers, {sources} sources."
+    if offline:
+        status = "offline"
+        note = "Offline mode; updates not checked."
+    elif failure or not checked or attempted != checked:
+        status = "unverified"
+        note = ("Could not reach the catalogue." if failure == "network" else
+                "Data validation failed. If this persists, reinstall the latest package.")
+        note += " Local catalogue may be outdated. Retry with --refresh."
+    else:
+        status = "verified"
+        note = "Catalogue checked within 24 hours."
+    note += " Last successful check: " + (utc(checked) or "unknown") + "."
+    if saved is False:
+        note += " Cache unavailable; this session only."
+    return data, dict(status=status, origin=origin, checked_at=utc(checked),
+                      attempted_at=utc(attempted), cache_written=saved,
+                      skills=count - servers, mcp_servers=servers, sources=sources,
+                      message=summary + " " + note)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--offline", action="store_true", help="Never contact GitHub")
+    mode.add_argument("--refresh", action="store_true", help="Check now, ignoring the 24-hour interval")
     sub = parser.add_subparsers(dest="command", required=True)
     find = sub.add_parser("search")
     find.add_argument("query", nargs="?", default="")
@@ -434,11 +591,17 @@ def main(argv=None):
     show = sub.add_parser("show")
     show.add_argument("id")
     sub.add_parser("facets")
+    sub.add_parser("status")
     sub.add_parser("check")
     sub.add_parser("sync-readme")
     args = parser.parse_args(argv)
     try:
-        data = load_catalog(ROOT / "catalog.json")
+        if args.command in ("check", "sync-readme"):
+            data = load_catalog(ROOT / "catalog.json")
+        else:
+            data, info = current_catalog(args.offline, args.refresh)
+            if args.command != "status":
+                print("BioSkills:", info["message"], file=sys.stderr)
         if args.command == "search":
             requirements(args.limit is None or args.limit > 0, "limit must be positive")
             requirements(args.source is None or args.source in data["sources"], "unknown source")
@@ -451,6 +614,8 @@ def main(argv=None):
             output = next((with_source(data, row) for row in data["entries"]
                            if args.id == row["id"]), None)
             requirements(output is not None, f"unknown entry: {args.id}")
+        elif args.command == "status":
+            output = info
         elif args.command == "facets":
             output = {"areas": AREAS, "kinds": KINDS,
                       "categories": getattr(data, "category_labels", data.get("categories", {})),
@@ -462,6 +627,8 @@ def main(argv=None):
             sync_readme(data, ROOT / "README.md", write=write)
             sync_markdown_views(data, ROOT, write=write)
             sync_pages(data, ROOT, write=write)
+            from package_skill import sync_downloads
+            sync_downloads(ROOT, write=write)
             output = {"entries": len(data["entries"]), "sources": len(data["sources"])}
         print(json.dumps(output, indent=2, ensure_ascii=False))
         return 0

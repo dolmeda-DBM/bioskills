@@ -68,7 +68,7 @@ class DistributionTests(unittest.TestCase):
                 shutil.copyfile(ROOT / filename, folder / filename)
             output = subprocess.check_output(
                 [sys.executable, "-I", str(folder / "bioskills.py"),
-                 "search", "proteomics databases", "--limit", "5"],
+                 "--offline", "search", "proteomics databases", "--limit", "5"],
                 cwd=work, timeout=30,
             )
             self.assertIn("clawbio:pride-fetch", [row["id"] for row in json.loads(output)])
