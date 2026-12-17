@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**810 skills · 13 MCP servers · 29 sources**
+**811 skills · 13 MCP servers · 30 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -131,13 +131,14 @@ the source and the full ID before choosing one.
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
+| [Rebuttal Skill by TobiasLee](https://github.com/TobiasLee/Rebuttal-Skill) | 1 | 2026-12-17 |
 | [Researcher Skills by Vadym Khodak](https://github.com/vadym-khodak/researcher-skills) | 28 | 2026-12-16 |
 | [Royer Lab napari-mcp](https://github.com/royerlab/napari-mcp) | 1 | 2026-12-14 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
-| **Total** | **823** | |
+| **Total** | **824** | |
 
 <!-- END SOURCE COUNTS -->
 

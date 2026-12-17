@@ -865,6 +865,10 @@
 
 - **`paperjury`** — Edit a computer science conference manuscript or simulate peer review before submission. PaperJury · [Repository](https://github.com/Spark-To-Paper-Skills/paperjury/blob/53c75e86285dc5b38e8d60c6eb0b0adaf4838250/SKILL.md)
 
+## Rebuttal Skill by TobiasLee (1)
+
+- **`Rebuttal-Skill`** — Prioritise reviewer concerns, decide whether to respond or resubmit, and plan analyses. Use completed results to draft replies for the author to revise. Rebuttal Skill by TobiasLee · [Repository](https://github.com/TobiasLee/Rebuttal-Skill/blob/7315391c54b73df96cda47da2a19a5235484c36b/SKILL.md)
+
 ## Research Papers by marciob (1)
 
 - **`research-papers`** — Find papers across bibliographic databases, compare their evidence and synthesise findings on a research question. Research Papers by marciob · [Repository](https://github.com/marciob/skill-research-papers/blob/97131ba7007f62374cc689cf7a85fa8fead8bb2b/research-papers/SKILL.md)

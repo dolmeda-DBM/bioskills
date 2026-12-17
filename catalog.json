@@ -145,6 +145,11 @@
       "label": "Researcher Skills by Vadym Khodak",
       "url": "https://github.com/vadym-khodak/researcher-skills",
       "checked_at": "2026-12-16T06:43:17+00:00"
+    },
+    "rebuttal-skill": {
+      "label": "Rebuttal Skill by TobiasLee",
+      "url": "https://github.com/TobiasLee/Rebuttal-Skill",
+      "checked_at": "2026-12-17T05:11:56+00:00"
     }
   },
   "entries": [
@@ -23237,6 +23242,46 @@
         "MAGeCK"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "rebuttal-skill:Rebuttal-Skill",
+      "source": "rebuttal-skill",
+      "name": "Rebuttal-Skill",
+      "revision": "7315391c54b73df96cda47da2a19a5235484c36b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/TobiasLee/Rebuttal-Skill/blob/7315391c54b73df96cda47da2a19a5235484c36b/SKILL.md"
+      ],
+      "description": "Prioritise reviewer concerns, decide whether to respond or resubmit, and plan analyses. Use completed results to draft replies for the author to revise.",
+      "keywords": [
+        "academic-rebuttal",
+        "response to reviewers",
+        "peer review",
+        "rebuttal letter",
+        "resubmission",
+        "experiment planning",
+        "AI conferences",
+        "reviewer scores"
+      ],
+      "inputs": [
+        "Reviewer comments and scores, abstract, deadline and available resources",
+        "Verified results and manuscript locations for drafting"
+      ],
+      "outputs": [
+        "Prioritised analyses and experiments",
+        "Response draft for author review or a resubmission plan"
+      ],
+      "requirements": [
+        "Check the venue’s AI use and disclosure rules first. Do not upload confidential material."
+      ],
+      "license": "No licence specified in the reviewed revision"
     }
   ]
 }

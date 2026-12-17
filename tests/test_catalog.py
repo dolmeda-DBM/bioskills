@@ -29,6 +29,13 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_rebuttal_skill_by_declared_name(self):
+        rows = list(bioskills.search(self.data, "academic-rebuttal", source="rebuttal-skill"))
+        self.assertEqual([r["id"] for r in rows], ["rebuttal-skill:Rebuttal-Skill"])
+        self.assertEqual(rows[0]["references"], [
+            f"https://github.com/TobiasLee/Rebuttal-Skill/blob/{rows[0]['revision']}/SKILL.md"
+        ])
+
     def test_intersection(self):
         ids = {x["id"] for x in bioskills.search(self.data, area="proteomics", kind="database")}
         self.assertIn("clawbio:pride-fetch", ids)
