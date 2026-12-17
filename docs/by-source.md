@@ -870,6 +870,11 @@
 - **`ukb-topmed-phewas-skill`** — Retrieve UKB–TOPMed phenome-wide associations for a genetic variant. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/ukb-topmed-phewas-skill/SKILL.md)
 - **`uniprot-skill`** — Look up proteins in UniProt and retrieve their sequences, functions and annotations. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/uniprot-skill/SKILL.md)
 
+## OptimusKG - Zitnik Lab at Harvard Medical School (2)
+
+- **`optimuskg`** — Query the OptimusKG biomedical knowledge graph in Python. Download selected tables or the full graph to explore links among genes, diseases, drugs, anatomy and pathways. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/skills/optimuskg/SKILL.md)
+- **`OptimusKG`** — MCP server for Claude Desktop. Download and index the biomedical graph on first use, then search entities, inspect neighbours and find shortest paths in local DuckDB. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/README.md)
+
 ## Paper Search Pro (1)
 
 - **`paper-search-pro`** — Search bibliographic databases, screen papers for relevance and record which queries and sources were used. Paper Search Pro · [Repository](https://github.com/O0000-code/paper-search-pro/blob/2b55e0853b8a42325b69cd20cb6d13e03b23695e/SKILL.md)

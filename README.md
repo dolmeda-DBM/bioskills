@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**821 skills · 13 MCP servers · 31 sources**
+**822 skills · 14 MCP servers · 32 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -129,6 +129,7 @@ the source and the full ID before choosing one.
 | [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
 | [NVIDIA MedTech Medical AI Skills](https://github.com/NVIDIA-Medtech/medical-AI-skills) | 26 | 2026-12-14 |
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 45 | 2026-12-13 |
+| [OptimusKG - Zitnik Lab at Harvard Medical School](https://github.com/mims-harvard/OptimusKG) | 2 | 2026-12-17 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 1 | 2026-12-13 |
 | [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1 | 2026-12-13 |
 | [Rebuttal Skill by TobiasLee](https://github.com/TobiasLee/Rebuttal-Skill) | 1 | 2026-12-17 |
@@ -139,7 +140,7 @@ the source and the full ID before choosing one.
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
-| **Total** | **834** | |
+| **Total** | **836** | |
 
 <!-- END SOURCE COUNTS -->
 

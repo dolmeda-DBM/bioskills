@@ -155,6 +155,11 @@
       "label": "HKUSTDial Supervisor-Skills",
       "url": "https://github.com/HKUSTDial/Supervisor-Skills",
       "checked_at": "2026-12-17T05:25:32+00:00"
+    },
+    "optimuskg": {
+      "label": "OptimusKG - Zitnik Lab at Harvard Medical School",
+      "url": "https://github.com/mims-harvard/OptimusKG",
+      "checked_at": "2026-12-17T05:34:36+00:00"
     }
   },
   "entries": [
@@ -23514,6 +23519,98 @@
         "rebuttal strategy"
       ],
       "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "optimuskg:optimuskg",
+      "source": "optimuskg",
+      "name": "optimuskg",
+      "revision": "e07f0487458f71dfbb91ffcd777d2cd96405f697",
+      "areas": [
+        "research-methods",
+        "pharmacology"
+      ],
+      "kinds": [
+        "database",
+        "analysis"
+      ],
+      "categories": [
+        "databases",
+        "pathways-and-multiomics",
+        "pharmacology"
+      ],
+      "references": [
+        "https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/skills/optimuskg/SKILL.md"
+      ],
+      "description": "Query the OptimusKG biomedical knowledge graph in Python. Download selected tables or the full graph to explore links among genes, diseases, drugs, anatomy and pathways.",
+      "keywords": [
+        "biomedical knowledge graph",
+        "gene disease associations",
+        "drug targets",
+        "Harvard Dataverse",
+        "phenotypes",
+        "Parquet",
+        "graph analysis",
+        "gene networks",
+        "pathways"
+      ],
+      "software": [
+        "optimuskg",
+        "Polars",
+        "NetworkX"
+      ],
+      "requirements": [
+        "Python 3.12+ and the optimuskg client",
+        "Only requested tables need to be downloaded. Loading the full graph into NetworkX requires several GB of RAM."
+      ],
+      "execution": [
+        "Local analysis of cached Parquet files from Harvard Dataverse."
+      ],
+      "license": "MIT for code; individual data sources retain their own terms"
+    },
+    {
+      "id": "optimuskg:OptimusKG",
+      "source": "optimuskg",
+      "name": "OptimusKG",
+      "revision": "e07f0487458f71dfbb91ffcd777d2cd96405f697",
+      "areas": [
+        "research-methods",
+        "pharmacology"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "databases",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/README.md"
+      ],
+      "description": "MCP server for Claude Desktop. Download and index the biomedical graph on first use, then search entities, inspect neighbours and find shortest paths in local DuckDB.",
+      "keywords": [
+        "biomedical knowledge graph",
+        "gene disease associations",
+        "drug targets",
+        "Harvard Dataverse",
+        "phenotypes",
+        "OptimusKG MCP",
+        "natural language",
+        "read-only SQL",
+        "shortest paths"
+      ],
+      "software": [
+        "DuckDB",
+        "Claude Desktop",
+        "uv"
+      ],
+      "requirements": [
+        "Claude Desktop and uv",
+        "First use: approximately 280 MB download and 2.54 GB local database in the authors’ benchmark."
+      ],
+      "execution": [
+        "Local graph queries; the host assistant may process prompts remotely."
+      ],
+      "license": "MIT for code; individual data sources retain their own terms"
     }
   ]
 }

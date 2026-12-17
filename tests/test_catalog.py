@@ -29,6 +29,18 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_optimuskg_interfaces(self):
+        rows = list(bioskills.search(self.data, "optimuskg", source="optimuskg"))
+        self.assertEqual(len(rows), 2)
+        by_kind = {"mcp-server" in row["kinds"]: row for row in rows}
+        for server, path in [(False, "skills/optimuskg/SKILL.md"), (True, "README.md")]:
+            row = by_kind[server]
+            self.assertEqual(row["references"], [
+                f"https://github.com/mims-harvard/OptimusKG/blob/{row['revision']}/{path}"
+            ])
+        self.assertIn("selected tables", by_kind[False]["description"])
+        self.assertIn("first use", by_kind[True]["description"])
+
     def test_supervisor_scope_and_origin(self):
         rows = list(bioskills.search(self.data, source="supervisor-skills"))
         self.assertEqual(len(rows), 10)

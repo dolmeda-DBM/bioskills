@@ -110,7 +110,7 @@ An entry can appear under more than one category.
 - **`ukb-navigator`** — Search UK Biobank data fields and publications to identify variables for a study. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#ukb-navigator)
 - **`wes-clinical-report-en`** — Compile an English-language clinical report in PDF format from whole-exome sequencing results. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#wes-clinical-report-en)
 
-## Computational methods and infrastructure (80)
+## Computational methods and infrastructure (81)
 
 - **`antigravity-exec`** — Connect ARIS to the Antigravity command-line client for review sessions with progress updates. ARIS - Auto-Research-In-Sleep · [Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/mcp-servers/antigravity-exec/README.md)
 - **`arbor`** — Compare competing refinements to a research workflow using repeatable evaluations. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/arbor/SKILL.md)
@@ -163,6 +163,7 @@ An entry can appear under more than one category.
 - **`msa-search-nim`** — MSA-Search is the ColabFold-based multiple sequence alignment entry in the BioNeMo NIM catalogue. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/README.md?plain=1#L51)
 - **`nvmolkit-usage`** — Work with RDKit molecules in nvMolKit to compute fingerprints, compare molecular similarity and cluster large collections on a GPU. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/nvmolkit-usage/SKILL.md)
 - **`optimize-for-gpu`** — Accelerate Python computations on NVIDIA GPUs and compare accuracy and runtime to the original code. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/optimize-for-gpu/SKILL.md)
+- **`OptimusKG`** — MCP server for Claude Desktop. Download and index the biomedical graph on first use, then search entities, inspect neighbours and find shortest paths in local DuckDB. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/README.md)
 - **`parabricks`** — Translate CPU tool options to Parabricks commands and check whether the runtime can support the planned analysis. NVIDIA BioNeMo Agent Toolkit · [Repository](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit/blob/f53daaafc9e6292a15a1c521f46f9bf76dc082ca/library-skills/parabricks/SKILL.md)
 - **`parallel-web`** — Search web sources, extract information from pages and monitor changes. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/parallel-web/SKILL.md)
 - **`polars`** — Process tables with lazy queries, parallel execution and streaming when data exceed memory. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/polars/SKILL.md)
@@ -299,7 +300,7 @@ An entry can appear under more than one category.
 - **`vaex`** — Stream summary statistics and visualise binned observations from large CSV, Parquet, Arrow or HDF5 tables. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/vaex/SKILL.md)
 - **`vaex`** — Analyse tables larger than memory without loading all rows at once. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/vaex/SKILL.md)
 
-## Databases and data retrieval (158)
+## Databases and data retrieval (160)
 
 - **`alphafold-database`** — Retrieve predicted protein structures by UniProt accession from the AlphaFold database. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/alphafold-database/SKILL.md)
 - **`alphafold-db`** — Retrieve predicted structures from the AlphaFold Protein Structure Database and report model confidence alongside the structure files. Bioinformatics Agent Skills by ssinder · [Repository](https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/alphafold-db/SKILL.md)
@@ -405,6 +406,8 @@ An entry can appear under more than one category.
 - **`openfda`** — Post-marketing safety reports in openFDA and FAERS. Reporting signals alone do not establish causality. K-Dense Drug Discovery Agent Skills · [Repository](https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L213)
 - **`opentargets-database`** — Examine target–disease associations, tractability and safety evidence in Open Targets. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/pharma/opentargets-database/SKILL.md)
 - **`opentargets-skill`** — Assess evidence linking a drug target to disease in the Open Targets Platform. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/opentargets-skill/SKILL.md)
+- **`optimuskg`** — Query the OptimusKG biomedical knowledge graph in Python. Download selected tables or the full graph to explore links among genes, diseases, drugs, anatomy and pathways. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/skills/optimuskg/SKILL.md)
+- **`OptimusKG`** — MCP server for Claude Desktop. Download and index the biomedical graph on first use, then search entities, inspect neighbours and find shortest paths in local DuckDB. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/README.md)
 - **`paper-lookup`** — Retrieve scholarly records, citations and open-access full text across research databases. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/paper-lookup/SKILL.md)
 - **`paper-search-pro`** — Search bibliographic databases, screen papers for relevance and record which queries and sources were used. Paper Search Pro · [Repository](https://github.com/O0000-code/paper-search-pro/blob/2b55e0853b8a42325b69cd20cb6d13e03b23695e/SKILL.md)
 - **`paperclip`** — Look up biomedical articles, regulatory documents, clinical trials and protein records. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/paperclip/SKILL.md)
@@ -1036,7 +1039,7 @@ An entry can appear under more than one category.
 - **`fictiv`** — Manage requests for custom part manufacturing through the Fictiv website. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/fictiv/SKILL.md)
 - **`market-research-reports`** — Compile market evidence and compare assumptions underlying size estimates and forecasts. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/market-research-reports/SKILL.md)
 
-## Pathways, networks and multi-omics (32)
+## Pathways, networks and multi-omics (33)
 
 - **`arboreto`** — Rank candidate transcription factor–target relationships from bulk or single-cell expression profiles. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/arboreto/SKILL.md)
 - **`arboreto`** — Infer candidate gene regulatory networks from expression profiles using GRNBoost2 or GENIE3. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/arboreto/SKILL.md)
@@ -1050,6 +1053,7 @@ An entry can appear under more than one category.
 - **`ncats-arax`** — Biomedical relationships in NCATS Translator, with the sources supporting each connection in the graph. K-Dense Drug Discovery Agent Skills · [Repository](https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L152)
 - **`networkx`** — Identify communities, calculate centrality and find shortest paths in networks. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/networkx/SKILL.md)
 - **`networkx`** — Build, analyse and visualise networks in Python. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/general/networkx/SKILL.md)
+- **`optimuskg`** — Query the OptimusKG biomedical knowledge graph in Python. Download selected tables or the full graph to explore links among genes, diseases, drugs, anatomy and pathways. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/skills/optimuskg/SKILL.md)
 - **`pathway-enricher`** — Test gene lists for enrichment in Gene Ontology, KEGG, Reactome and WikiPathways with Enrichr. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#pathway-enricher)
 - **`pathway-enrichment`** — Identify enriched biological pathways and gene sets in gene lists or ranked results. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/pathway-enrichment/SKILL.md)
 - **`primekg`** — Explore relationships among genes, diseases, phenotypes and drugs in PrimeKG. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/primekg/SKILL.md)
@@ -1071,7 +1075,7 @@ An entry can appear under more than one category.
 - **`tooluniverse-systems-biology`** — Compare biological pathways using Reactome, KEGG and WikiPathways. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/tooluniverse-systems-biology/SKILL.md)
 - **`turingdb-graph`** — Build and query versioned biomedical knowledge graphs in TuringDB. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#turingdb-graph)
 
-## Pharmacology and pharmacogenomics (40)
+## Pharmacology and pharmacogenomics (41)
 
 - **`admet-prediction`** — Predictions of absorption, distribution, metabolism, excretion and toxicity (ADMET), distinct from experimental measurements. K-Dense Drug Discovery Agent Skills · [Repository](https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L170)
 - **`bindingdb-skill`** — Find measured binding affinities for protein–ligand pairs in BindingDB. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/bindingdb-skill/SKILL.md)
@@ -1096,6 +1100,7 @@ An entry can appear under more than one category.
 - **`openfda`** — Post-marketing safety reports in openFDA and FAERS. Reporting signals alone do not establish causality. K-Dense Drug Discovery Agent Skills · [Repository](https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L213)
 - **`opentargets-database`** — Examine target–disease associations, tractability and safety evidence in Open Targets. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/pharma/opentargets-database/SKILL.md)
 - **`opentargets-skill`** — Assess evidence linking a drug target to disease in the Open Targets Platform. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/opentargets-skill/SKILL.md)
+- **`optimuskg`** — Query the OptimusKG biomedical knowledge graph in Python. Download selected tables or the full graph to explore links among genes, diseases, drugs, anatomy and pathways. OptimusKG - Zitnik Lab at Harvard Medical School · [Repository](https://github.com/mims-harvard/OptimusKG/blob/e07f0487458f71dfbb91ffcd777d2cd96405f697/skills/optimuskg/SKILL.md)
 - **`pharmgkb-skill`** — Look up evidence for gene–drug associations in PharmGKB. OpenAI Life Science Research · [Repository](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/skills/pharmgkb-skill/SKILL.md)
 - **`pharmgx-reporter`** — Summarise pharmacogenomic associations from consumer genotype files in a gene–drug report. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#pharmgx-reporter)
 - **`pkpd-modeling`** — Simulate drug exposure and response using compartmental or population models. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/pkpd-modeling/SKILL.md)
