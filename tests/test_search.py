@@ -57,6 +57,16 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(list(bioskills.search(self.data, "PRIDE",
                                               categories=["proteomics", "other"])), [])
 
+    def test_full_results_by_default(self):
+        for name in ("README.md", "SKILL.md"):
+            text = (bioskills.ROOT / name).read_text(encoding="utf-8")
+            self.assertNotRegex(text, r"(?m)^python3 bioskills\.py .*search .*--limit\b")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(bioskills.main(["--offline", "search", "nf-core"]), 0)
+        ids = [row["id"] for row in json.loads(out.getvalue())]
+        self.assertGreater(len(ids), 5)
+        self.assertEqual(ids, self.results["nf-core"])
+
     def test_limit_command_line(self):
         with contextlib.redirect_stdout(io.StringIO()) as out:
             self.assertEqual(bioskills.main(["--offline", "search", "nf-core", "--limit", "2"]), 0)

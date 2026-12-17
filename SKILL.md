@@ -35,13 +35,13 @@ For an explicit refresh use `python3 bioskills.py --refresh status`. A failed
 check is not evidence that the bundled catalogue is current.
 
 ```sh
-python3 bioskills.py search 'nf-core/rnaseq' --limit 5
-python3 bioskills.py search 'differential expression' --limit 5
-python3 bioskills.py search 'cell segmentation' --limit 5
+python3 bioskills.py search 'nf-core/rnaseq'
+python3 bioskills.py search 'differential expression'
+python3 bioskills.py search 'cell segmentation'
 python3 bioskills.py search --category proteomics --category databases
-python3 bioskills.py search 'literature screening' --limit 5
-python3 bioskills.py search 'methods section pipeline manifest' --limit 5
-python3 bioskills.py search 'manuscript review' --limit 5
+python3 bioskills.py search 'literature screening'
+python3 bioskills.py search 'methods section pipeline manifest'
+python3 bioskills.py search 'manuscript review'
 python3 bioskills.py search --kind mcp-server
 python3 bioskills.py facets
 python3 bioskills.py show clawbio:pride-fetch
@@ -57,8 +57,19 @@ than relying on the skill name alone.
 
 ## Report what fits
 
-Give a short list with the full skill ID, a link from `references` and the
-reason each skill fits. Explain what data it expects and what it returns
+Search without a result limit. Review all matches, not just the first
+screen of output. For large results, process the JSON in batches locally.
+Across searches, count each full ID once. Keep same-name entries from
+different sources separate.
+
+Report the total number of distinct matches and how many fit the task.
+Present all relevant options grouped by function. Highlight the closest
+fits and explain why, based on the documented inputs and requirements.
+Only limit the list if the user requests it. If space is tight, provide
+the full table as an attachment or in parts and state what remains.
+
+For each option, give the full ID, a link from `references` and the reason
+it fits. Explain what data it expects and what it returns
 when known. Distinguish MCP servers from skills, workflows, databases, visualisation tools and
 writing aids. Retain the source ID for names shared by several projects.
 

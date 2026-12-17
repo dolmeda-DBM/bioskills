@@ -85,15 +85,18 @@ detect incomplete or inconsistent downloads, not the trustworthiness of a tool.
 ```sh
 python3 bioskills.py status
 python3 bioskills.py --refresh status
-python3 bioskills.py --offline search 'cell segmentation' --limit 5
-python3 bioskills.py search 'differential expression' --limit 3
+python3 bioskills.py --offline search 'cell segmentation'
+python3 bioskills.py search 'differential expression'
 python3 bioskills.py search 'nf-core' --source clawbio
 python3 bioskills.py search --category proteomics --category databases
 python3 bioskills.py show clawbio:cell-detection
 python3 bioskills.py facets
 ```
 
-`search` returns JSON ranked by relevance. Repeating `--category` requires
+By default, `search` returns **all matches** ranked by relevance. Use
+`--limit N` only if you want the first N results. The skill asks for the
+total number of distinct matches and all relevant options grouped by task,
+with an explanation of which fit best. Repeating `--category` requires
 **all** the selected categories. Use `facets` for category and source IDs
 and `show` for the full record. The older `--area` and `--kind` filters
 remain available but cover only part of the catalogue.
