@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**811 skills · 13 MCP servers · 30 sources**
+**821 skills · 13 MCP servers · 31 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -138,7 +138,8 @@ the source and the full ID before choosing one.
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
-| **Total** | **824** | |
+| [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
+| **Total** | **834** | |
 
 <!-- END SOURCE COUNTS -->
 

@@ -150,6 +150,11 @@
       "label": "Rebuttal Skill by TobiasLee",
       "url": "https://github.com/TobiasLee/Rebuttal-Skill",
       "checked_at": "2026-12-17T05:11:56+00:00"
+    },
+    "supervisor-skills": {
+      "label": "HKUSTDial Supervisor-Skills",
+      "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+      "checked_at": "2026-12-17T05:25:32+00:00"
     }
   },
   "entries": [
@@ -23282,6 +23287,233 @@
         "Check the venue’s AI use and disclosure rules first. Do not upload confidential material."
       ],
       "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "supervisor-skills:deep-research",
+      "source": "supervisor-skills",
+      "name": "deep-research",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "evidence-synthesis"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/deep-research/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Search from opposing perspectives, check citations and compare findings in a literature survey.",
+      "keywords": [
+        "literature review",
+        "citation verification"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:figure-designer",
+      "source": "supervisor-skills",
+      "name": "figure-designer",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/figure-designer/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Plan layouts and labels for motivating examples, method diagrams and results figures.",
+      "keywords": [
+        "scientific figures",
+        "figure layout"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:idea-evaluator",
+      "source": "supervisor-skills",
+      "name": "idea-evaluator",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "experimental-design",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/idea-evaluator/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Assess an idea for novelty, feasibility and potential flaws against the researcher's resources.",
+      "keywords": [
+        "research ideas",
+        "feasibility assessment"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:intro-drafter",
+      "source": "supervisor-skills",
+      "name": "intro-drafter",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/intro-drafter/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Draft a six-paragraph introduction linking the research gap to challenges, methods and contributions.",
+      "keywords": [
+        "paper introduction",
+        "research gap"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:paper-polish",
+      "source": "supervisor-skills",
+      "name": "paper-polish",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/paper-polish/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Edit academic prose, flag changes in meaning and translate Chinese drafts into English.",
+      "keywords": [
+        "language editing",
+        "academic English"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:paper-writer",
+      "source": "supervisor-skills",
+      "name": "paper-writer",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "literature"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/paper-writer/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Draft manuscript sections from author materials and check claims against supporting references.",
+      "keywords": [
+        "manuscript drafting",
+        "citation checking"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:pre-submission-reviewer",
+      "source": "supervisor-skills",
+      "name": "pre-submission-reviewer",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/pre-submission-reviewer/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Rank issues in a draft by severity across argument, grammar, writing, LaTeX and figures.",
+      "keywords": [
+        "pre-submission review",
+        "manuscript audit"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:vibe-research-workflow",
+      "source": "supervisor-skills",
+      "name": "vibe-research-workflow",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/vibe-research-workflow/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. Plan which coding, figure and writing tasks to delegate and which decisions to retain.",
+      "keywords": [
+        "research workflow",
+        "vibe coding"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:drawio-reconstruction",
+      "source": "supervisor-skills",
+      "name": "drawio-reconstruction",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/drawio-reconstruction/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. External contribution: rebuild diagrams in Draw.io with editable shapes and a PNG preview.",
+      "keywords": [
+        "draw.io",
+        "editable diagrams"
+      ],
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "supervisor-skills:rebuttal-guidance",
+      "source": "supervisor-skills",
+      "name": "rebuttal-guidance",
+      "revision": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [],
+      "categories": [
+        "manuscript-review",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/rebuttal-guidance/SKILL.md"
+      ],
+      "description": "Designed for AI and computer science, not biomedical research. External contribution: plan how to address each reviewer concern without drafting a full reply.",
+      "keywords": [
+        "response to reviewers",
+        "rebuttal strategy"
+      ],
+      "license": "CC BY-NC-SA 4.0"
     }
   ]
 }

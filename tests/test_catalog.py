@@ -29,6 +29,18 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_supervisor_scope_and_origin(self):
+        rows = list(bioskills.search(self.data, source="supervisor-skills"))
+        self.assertEqual(len(rows), 10)
+        for row in rows:
+            name = row["name"]
+            self.assertNotIn(name, {"tech-paper-template", "benchmark-paper-template"})
+            folder = "others" if name in {"drawio-reconstruction", "rebuttal-guidance"} else "skills"
+            self.assertIn("not biomedical research", row["description"])
+            self.assertEqual(row["references"], [
+                f"https://github.com/HKUSTDial/Supervisor-Skills/blob/{row['revision']}/{folder}/{name}/SKILL.md"
+            ])
+
     def test_rebuttal_skill_by_declared_name(self):
         rows = list(bioskills.search(self.data, "academic-rebuttal", source="rebuttal-skill"))
         self.assertEqual([r["id"] for r in rows], ["rebuttal-skill:Rebuttal-Skill"])
