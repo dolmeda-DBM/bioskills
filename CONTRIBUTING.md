@@ -54,8 +54,10 @@ python3 -m unittest discover -s tests
 ```
 
 The first command regenerates the README counts and the Markdown and HTML
-views under `docs/`, as well as `manifest.json`, `bioskills.zip` and
-`bioskills.skill`. Commit them together. The check command verifies the three
+views under `docs/`, as well as `counts.json`, `manifest.json`, `bioskills.zip` and
+`bioskills.skill`. Commit them together. The laboratory website uses
+`counts.json` to show separate totals for skills, MCP servers and sources.
+The check command verifies these counts, the three
 data digests and every file in both archives without contacting GitHub. The
 website reads the same JSON files. To preview it locally, run
 `python3 -m http.server 8000 --bind 127.0.0.1` and open

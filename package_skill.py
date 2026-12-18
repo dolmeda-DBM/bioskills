@@ -7,9 +7,22 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from bioskills import FILES, hashes, requirements, snapshot
 
 
+def sync_counts(root, data, write=False):
+    """Publish a small summary for sites that do not need the full catalogue."""
+    servers = sum("mcp-server" in row["kinds"] for row in data["entries"])
+    counts = {"skills": len(data["entries"]) - servers,
+              "mcp_servers": servers, "sources": len(data["sources"])}
+    path = root / "counts.json"
+    expected = (json.dumps(counts, indent=2) + "\n").encode()
+    if write:
+        path.write_bytes(expected)
+    requirements(path.is_file() and path.read_bytes() == expected,
+                 "outdated counts.json; run sync-readme")
+
+
 def sync_downloads(root, write=False):
     files = {name: (root / name).read_bytes().decode() for name in FILES}
-    snapshot(files)
+    sync_counts(root, snapshot(files), write)
     manifest = json.dumps({"version": 1, "sha256": hashes(files)}, indent=2) + "\n"
     if write:
         (root / "manifest.json").write_bytes(manifest.encode())

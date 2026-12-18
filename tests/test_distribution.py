@@ -31,6 +31,22 @@ class SiteFiles(HTMLParser):
 
 
 class DistributionTests(unittest.TestCase):
+    def test_public_counts_track_catalogue_changes(self):
+        from package_skill import sync_counts
+        data = {"entries": [{"kinds": []}, {"kinds": ["mcp-server"]}],
+                "sources": {"example": {}}}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            sync_counts(root, data, write=True)
+            self.assertEqual(json.loads((root / "counts.json").read_text()),
+                             {"skills": 1, "mcp_servers": 1, "sources": 1})
+            data["entries"].append({"kinds": ["database"]})
+            with self.assertRaisesRegex(ValueError, "outdated counts"):
+                sync_counts(root, data)
+            sync_counts(root, data, write=True)
+            sync_counts(root, data)
+            self.assertEqual(json.loads((root / "counts.json").read_text())["skills"], 2)
+
     def test_disclaimer_on_catalogue_surfaces(self):
         for phrase in ("only collects references", "not evaluated or validated",
                        "does not imply endorsement", "at your own risk"):
