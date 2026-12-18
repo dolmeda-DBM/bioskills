@@ -165,6 +165,11 @@
       "label": "NVIDIA Skills - Biomedical selection",
       "url": "https://github.com/NVIDIA/skills",
       "checked_at": "2026-12-18T05:35:00+00:00"
+    },
+    "google-deepmind": {
+      "label": "Google DeepMind Science Skills",
+      "url": "https://github.com/google-deepmind/science-skills",
+      "checked_at": "2026-12-18T05:58:03+00:00"
     }
   },
   "entries": [
@@ -24361,6 +24366,1160 @@
         "Isaac for Healthcare"
       ],
       "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "google-deepmind:alphafold_database_fetch_and_analyze",
+      "source": "google-deepmind",
+      "name": "alphafold_database_fetch_and_analyze",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphafold_database_fetch_and_analyze/SKILL.md"
+      ],
+      "description": "Inspect an AlphaFold model and its confidence by residue. These coordinates are predictions, not experimental structures.",
+      "keywords": [
+        "alphafold-database-fetch-and-analyze",
+        "protein structure prediction",
+        "domain boundaries"
+      ],
+      "inputs": [
+        "UniProt accession"
+      ],
+      "outputs": [
+        "Predicted structure and pLDDT confidence scores"
+      ],
+      "software": [
+        "AlphaFold DB"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:alphagenome_atlas_website_links",
+      "source": "google-deepmind",
+      "name": "alphagenome_atlas_website_links",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "epigenomics",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphagenome_atlas_website_links/SKILL.md"
+      ],
+      "description": "Open a locus or variant in AlphaGenome Atlas using a direct link. This does not run a new prediction.",
+      "keywords": [
+        "alphagenome-atlas-website-links",
+        "genome browser",
+        "regulatory variants"
+      ],
+      "inputs": [
+        "Variant coordinates or a genomic interval"
+      ],
+      "outputs": [
+        "Links to Atlas views"
+      ],
+      "software": [
+        "AlphaGenome Atlas"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:alphagenome_single_variant_analysis",
+      "source": "google-deepmind",
+      "name": "alphagenome_single_variant_analysis",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "epigenomics",
+        "bulk-rna-seq"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphagenome_single_variant_analysis/SKILL.md"
+      ],
+      "description": "Compare predicted gene expression and chromatin features between the reference and alternative alleles of a variant.",
+      "keywords": [
+        "alphagenome-single-variant-analysis",
+        "chromatin accessibility",
+        "histone marks",
+        "transcription factors"
+      ],
+      "inputs": [
+        "One genetic variant"
+      ],
+      "outputs": [
+        "Predicted regulatory effects"
+      ],
+      "software": [
+        "AlphaGenome API"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply.",
+      "requirements": [
+        "AlphaGenome API key"
+      ]
+    },
+    {
+      "id": "google-deepmind:alphagenome_variant_impact_score",
+      "source": "google-deepmind",
+      "name": "alphagenome_variant_impact_score",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "epigenomics"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphagenome_variant_impact_score/SKILL.md"
+      ],
+      "description": "Retrieve AlphaGenome Variant Impact scores for individual variants or annotate a list of variants. Scores do not establish clinical pathogenicity.",
+      "keywords": [
+        "alphagenome-variant-impact-score",
+        "AVI",
+        "functional impact"
+      ],
+      "inputs": [
+        "Variants in VCF or tabular form"
+      ],
+      "outputs": [
+        "Variant impact annotations"
+      ],
+      "software": [
+        "AlphaGenome Variant Impact"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:chembl_database",
+      "source": "google-deepmind",
+      "name": "chembl_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology",
+        "chemistry",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/chembl_database/SKILL.md"
+      ],
+      "description": "Find reported activities of compounds against a target and retrieve assay measurements and chemical structures from ChEMBL.",
+      "keywords": [
+        "chembl-database",
+        "IC50",
+        "Ki",
+        "bioactive compounds"
+      ],
+      "inputs": [
+        "Compound or target"
+      ],
+      "outputs": [
+        "Bioactivity records"
+      ],
+      "software": [
+        "ChEMBL"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:clinical_trials_database",
+      "source": "google-deepmind",
+      "name": "clinical_trials_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/clinical_trials_database/SKILL.md"
+      ],
+      "description": "Find registered trials by phase, location or recruitment status and inspect the eligibility criteria for a study.",
+      "keywords": [
+        "clinical-trials-database",
+        "clinical trial registry",
+        "recruitment status"
+      ],
+      "inputs": [
+        "Condition, intervention or NCT identifier"
+      ],
+      "outputs": [
+        "Study records and eligibility criteria"
+      ],
+      "software": [
+        "ClinicalTrials.gov"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:clinvar_database",
+      "source": "google-deepmind",
+      "name": "clinvar_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "clinical-research",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/clinvar_database/SKILL.md"
+      ],
+      "description": "Review submitted interpretations of human variants, including classifications of uncertain significance and their supporting evidence.",
+      "keywords": [
+        "clinvar-database",
+        "clinical significance",
+        "variant interpretation",
+        "VUS"
+      ],
+      "inputs": [
+        "Human variant"
+      ],
+      "outputs": [
+        "Reported classifications and evidence"
+      ],
+      "software": [
+        "ClinVar"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply.",
+      "requirements": [
+        "Optional API key for higher rate limits"
+      ]
+    },
+    {
+      "id": "google-deepmind:dbsnp_database",
+      "source": "google-deepmind",
+      "name": "dbsnp_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/dbsnp_database/SKILL.md"
+      ],
+      "description": "Map short variants between dbSNP identifiers, HGVS descriptions and genomic coordinates.",
+      "keywords": [
+        "dbsnp-database",
+        "SNP",
+        "indel",
+        "NCBI"
+      ],
+      "inputs": [
+        "rsID, HGVS notation or variant coordinates"
+      ],
+      "outputs": [
+        "Variant identifiers and mapped coordinates"
+      ],
+      "software": [
+        "dbSNP"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:embl_ebi_ols",
+      "source": "google-deepmind",
+      "name": "embl_ebi_ols",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "databases",
+        "pathways-and-multiomics"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/embl_ebi_ols/SKILL.md"
+      ],
+      "description": "Resolve biomedical terminology and navigate parent and child terms across ontologies such as GO and the Human Phenotype Ontology.",
+      "keywords": [
+        "embl-ebi-ols",
+        "Ontology Lookup Service",
+        "phenotype",
+        "disease ontology"
+      ],
+      "inputs": [
+        "Term or ontology identifier"
+      ],
+      "outputs": [
+        "Definitions and related ontology terms"
+      ],
+      "software": [
+        "EMBL-EBI OLS"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:encode_ccres_database",
+      "source": "google-deepmind",
+      "name": "encode_ccres_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "epigenomics",
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/encode_ccres_database/SKILL.md"
+      ],
+      "description": "Find candidate cis-regulatory elements in ENCODE SCREEN and retrieve relevant experimental files across human cell types.",
+      "keywords": [
+        "encode-ccres-database",
+        "cCRE",
+        "cis-regulatory elements",
+        "ChIP-seq"
+      ],
+      "inputs": [
+        "Regulatory region or cell type"
+      ],
+      "outputs": [
+        "Candidate regulatory elements and experiment links"
+      ],
+      "software": [
+        "ENCODE SCREEN"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:ensembl_database",
+      "source": "google-deepmind",
+      "name": "ensembl_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ensembl_database/SKILL.md"
+      ],
+      "description": "Map gene, transcript and protein identifiers, inspect exon structures and look up predicted variant consequences in Ensembl.",
+      "keywords": [
+        "ensembl-database",
+        "VEP",
+        "gene annotation"
+      ],
+      "inputs": [
+        "Gene, transcript or variant identifier"
+      ],
+      "outputs": [
+        "Mapped identifiers, exon structures or predicted consequences"
+      ],
+      "software": [
+        "Ensembl"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:foldseek_structural_search",
+      "source": "google-deepmind",
+      "name": "foldseek_structural_search",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/foldseek_structural_search/SKILL.md"
+      ],
+      "description": "Search for proteins with similar three-dimensional structures using a coordinate file rather than an amino acid sequence.",
+      "keywords": [
+        "foldseek-structural-search",
+        "3D structure search",
+        "structural similarity"
+      ],
+      "inputs": [
+        "PDB or mmCIF coordinates"
+      ],
+      "outputs": [
+        "Structurally similar proteins"
+      ],
+      "software": [
+        "Foldseek"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:gnomad_database",
+      "source": "google-deepmind",
+      "name": "gnomad_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/gnomad_database/SKILL.md"
+      ],
+      "description": "Look up population frequencies of short and structural variants and inspect gene constraint metrics in gnomAD.",
+      "keywords": [
+        "gnomad-database",
+        "LOEUF",
+        "pLI",
+        "population genetics"
+      ],
+      "inputs": [
+        "Variant, gene or genomic interval"
+      ],
+      "outputs": [
+        "Population allele frequencies and gene constraint metrics"
+      ],
+      "software": [
+        "gnomAD"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:gtex_database",
+      "source": "google-deepmind",
+      "name": "gtex_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "bulk-rna-seq",
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/gtex_database/SKILL.md"
+      ],
+      "description": "Compare RNA expression across tissues and retrieve tissue-specific associations between variants and gene expression.",
+      "keywords": [
+        "gtex-database",
+        "tissue expression",
+        "eQTL"
+      ],
+      "inputs": [
+        "Gene, variant or tissue"
+      ],
+      "outputs": [
+        "Tissue RNA expression or eQTL associations"
+      ],
+      "software": [
+        "GTEx"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:human_protein_atlas_database",
+      "source": "google-deepmind",
+      "name": "human_protein_atlas_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "proteomics",
+        "microscopy",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/human_protein_atlas_database/SKILL.md"
+      ],
+      "description": "Look up semiquantitative protein expression and spatial localisation in the Human Protein Atlas.",
+      "keywords": [
+        "human-protein-atlas-database",
+        "HPA",
+        "protein localisation"
+      ],
+      "inputs": [
+        "Protein or gene name"
+      ],
+      "outputs": [
+        "Expression and localisation annotations"
+      ],
+      "software": [
+        "Human Protein Atlas"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:interpro_database",
+      "source": "google-deepmind",
+      "name": "interpro_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "proteomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/interpro_database/SKILL.md"
+      ],
+      "description": "Identify protein families, domains and conserved sites, or compare the distribution of a domain across species.",
+      "keywords": [
+        "interpro-database",
+        "Pfam",
+        "protein domains",
+        "functional sites"
+      ],
+      "inputs": [
+        "Protein, domain or family"
+      ],
+      "outputs": [
+        "Family assignments and domain annotations"
+      ],
+      "software": [
+        "InterPro"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:jaspar_database",
+      "source": "google-deepmind",
+      "name": "jaspar_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "epigenomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/jaspar_database/SKILL.md"
+      ],
+      "description": "Retrieve transcription factor binding motifs as position frequency or weight matrices. Motifs do not demonstrate binding at a given locus.",
+      "keywords": [
+        "jaspar-database",
+        "PFM",
+        "PWM",
+        "transcription factor motifs"
+      ],
+      "inputs": [
+        "Transcription factor name or matrix ID"
+      ],
+      "outputs": [
+        "Binding profiles and motif matrices"
+      ],
+      "software": [
+        "JASPAR"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:literature_search_arxiv",
+      "source": "google-deepmind",
+      "name": "literature_search_arxiv",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_arxiv/SKILL.md"
+      ],
+      "description": "Find arXiv preprints and retrieve abstracts or full texts in PDF or HTML, including work outside biomedicine.",
+      "keywords": [
+        "literature-search-arxiv",
+        "preprints",
+        "PDF",
+        "HTML"
+      ],
+      "inputs": [
+        "Search terms or arXiv identifier"
+      ],
+      "outputs": [
+        "Preprint metadata and available full texts"
+      ],
+      "software": [
+        "arXiv"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:literature_search_biorxiv",
+      "source": "google-deepmind",
+      "name": "literature_search_biorxiv",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_biorxiv/SKILL.md"
+      ],
+      "description": "Retrieve a preprint by DOI or filter recent bioRxiv and medRxiv records by subject and keyword within a short date range.",
+      "keywords": [
+        "literature-search-biorxiv",
+        "biomedical preprints",
+        "medRxiv"
+      ],
+      "inputs": [
+        "DOI or date range and subject"
+      ],
+      "outputs": [
+        "Preprint records"
+      ],
+      "software": [
+        "bioRxiv and medRxiv"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:literature_search_europepmc",
+      "source": "google-deepmind",
+      "name": "literature_search_europepmc",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_europepmc/SKILL.md"
+      ],
+      "description": "Search Europe PMC for papers, retrieve available full texts in XML or PDF and trace their references and citations.",
+      "keywords": [
+        "literature-search-europepmc",
+        "EuropePMC",
+        "PMC XML",
+        "open access"
+      ],
+      "inputs": [
+        "Literature query or PMCID"
+      ],
+      "outputs": [
+        "Open-access full text, references and citation lists"
+      ],
+      "software": [
+        "Europe PMC"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:literature_search_openalex",
+      "source": "google-deepmind",
+      "name": "literature_search_openalex",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_openalex/SKILL.md"
+      ],
+      "description": "Find publications across disciplines, resolve DOIs and examine authorship, affiliations and citation counts.",
+      "keywords": [
+        "literature-search-openalex",
+        "bibliometrics",
+        "citation counts"
+      ],
+      "inputs": [
+        "DOI, author, institution or topic"
+      ],
+      "outputs": [
+        "Publication records and bibliometric summaries"
+      ],
+      "software": [
+        "OpenAlex"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply.",
+      "requirements": [
+        "Optional API key for higher rate limits"
+      ]
+    },
+    {
+      "id": "google-deepmind:ncbi_sequence_fetch",
+      "source": "google-deepmind",
+      "name": "ncbi_sequence_fetch",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "genomics",
+        "proteomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ncbi_sequence_fetch/SKILL.md"
+      ],
+      "description": "Retrieve nucleotide or protein sequences by accession or gene and organism, including sequence records linked to PubMed articles.",
+      "keywords": [
+        "ncbi-sequence-fetch",
+        "NCBI",
+        "sequence retrieval"
+      ],
+      "inputs": [
+        "Accession, gene and organism, or locus tag"
+      ],
+      "outputs": [
+        "Nucleotide or protein records"
+      ],
+      "software": [
+        "NCBI E-utilities"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:openfda_database",
+      "source": "google-deepmind",
+      "name": "openfda_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "pharmacology",
+        "clinical-research",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/openfda_database/SKILL.md"
+      ],
+      "description": "Search FDA records for adverse event reports, recalls, product labels and approvals. Reports alone do not establish causality.",
+      "keywords": [
+        "openfda-database",
+        "adverse events",
+        "recalls",
+        "FDA"
+      ],
+      "inputs": [
+        "Drug, device or product query"
+      ],
+      "outputs": [
+        "Regulatory and safety records"
+      ],
+      "software": [
+        "openFDA"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:opentargets_database",
+      "source": "google-deepmind",
+      "name": "opentargets_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "drug-discovery",
+        "pharmacology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/opentargets_database/SKILL.md"
+      ],
+      "description": "Examine target–disease associations, genetic evidence, known drugs and reported safety or tractability information.",
+      "keywords": [
+        "opentargets-database",
+        "target tractability",
+        "genetic evidence"
+      ],
+      "inputs": [
+        "Disease or candidate target"
+      ],
+      "outputs": [
+        "Associations and supporting evidence"
+      ],
+      "software": [
+        "Open Targets Platform"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:pdb_database",
+      "source": "google-deepmind",
+      "name": "pdb_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pdb_database/SKILL.md"
+      ],
+      "description": "Find experimentally determined structures of proteins, nucleic acids and bound ligands and inspect how each structure was obtained.",
+      "keywords": [
+        "pdb-database",
+        "PDB",
+        "ligands",
+        "biomolecular structures"
+      ],
+      "inputs": [
+        "Molecule, sequence or structure query"
+      ],
+      "outputs": [
+        "Experimental structures and metadata"
+      ],
+      "software": [
+        "Protein Data Bank"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:protein_sequence_msa",
+      "source": "google-deepmind",
+      "name": "protein_sequence_msa",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "proteomics",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/protein_sequence_msa/SKILL.md"
+      ],
+      "description": "Align a supplied set of proteins to examine conservation across residues and domains. This is not a database search.",
+      "keywords": [
+        "protein-sequence-msa",
+        "MSA",
+        "sequence conservation"
+      ],
+      "inputs": [
+        "Multiple protein sequences"
+      ],
+      "outputs": [
+        "Multiple sequence alignment"
+      ],
+      "software": [
+        "Clustal Omega"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:protein_sequence_similarity_search",
+      "source": "google-deepmind",
+      "name": "protein_sequence_similarity_search",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "proteomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/protein_sequence_similarity_search/SKILL.md"
+      ],
+      "description": "Find related proteins by sequence similarity. A match can suggest a function but does not establish it.",
+      "keywords": [
+        "protein-sequence-similarity-search",
+        "homology",
+        "protein sequence search"
+      ],
+      "inputs": [
+        "Protein sequence or FASTA file"
+      ],
+      "outputs": [
+        "Sequence similarity matches"
+      ],
+      "software": [
+        "MMseqs2 and BLAST"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:pubchem_database",
+      "source": "google-deepmind",
+      "name": "pubchem_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "chemistry",
+        "pharmacology",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubchem_database/SKILL.md"
+      ],
+      "description": "Retrieve compound properties and bioactivity records from PubChem or search for structurally related molecules.",
+      "keywords": [
+        "pubchem-database",
+        "chemical similarity",
+        "substructure search"
+      ],
+      "inputs": [
+        "Name, CID or SMILES"
+      ],
+      "outputs": [
+        "Chemical properties and bioactivity records"
+      ],
+      "software": [
+        "PubChem"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:pubmed_database",
+      "source": "google-deepmind",
+      "name": "pubmed_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubmed_database/SKILL.md"
+      ],
+      "description": "Search PubMed, match incomplete citations and follow links between papers and records for genes, proteins and compounds.",
+      "keywords": [
+        "pubmed-database",
+        "MEDLINE",
+        "citation matching"
+      ],
+      "inputs": [
+        "Search terms or citation details"
+      ],
+      "outputs": [
+        "Article records, abstracts and database links"
+      ],
+      "software": [
+        "PubMed"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:pymol",
+      "source": "google-deepmind",
+      "name": "pymol",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pymol/SKILL.md"
+      ],
+      "description": "Superpose molecular structures, inspect contacts and distances and render annotated views of binding sites in PyMOL.",
+      "keywords": [
+        "3D visualisation",
+        "superposition",
+        "protein contacts"
+      ],
+      "inputs": [
+        "Molecular coordinates"
+      ],
+      "outputs": [
+        "Structural views, alignments and measurements"
+      ],
+      "software": [
+        "PyMOL"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:quickgo_database",
+      "source": "google-deepmind",
+      "name": "quickgo_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "pathways-and-multiomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/quickgo_database/SKILL.md"
+      ],
+      "description": "Map genes to Gene Ontology terms, check annotation evidence codes and explore the hierarchy of biological processes and functions.",
+      "keywords": [
+        "quickgo-database",
+        "Gene Ontology",
+        "ECO"
+      ],
+      "inputs": [
+        "Gene or GO term"
+      ],
+      "outputs": [
+        "Functional annotations and evidence codes"
+      ],
+      "software": [
+        "QuickGO"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:reactome_database",
+      "source": "google-deepmind",
+      "name": "reactome_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "pathways-and-multiomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/reactome_database/SKILL.md"
+      ],
+      "description": "Test a gene list for pathway enrichment, check unmapped identifiers and inspect the reactions in a Reactome pathway.",
+      "keywords": [
+        "reactome-database",
+        "pathway enrichment",
+        "reaction participants"
+      ],
+      "inputs": [
+        "Gene list or pathway identifier"
+      ],
+      "outputs": [
+        "Enrichment results and pathway diagrams"
+      ],
+      "software": [
+        "Reactome"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:string_database",
+      "source": "google-deepmind",
+      "name": "string_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "pathways-and-multiomics",
+        "proteomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/string_database/SKILL.md"
+      ],
+      "description": "Explore functional associations between proteins and inspect evidence channels and scores. Not all associations imply direct physical binding.",
+      "keywords": [
+        "string-database",
+        "protein interactions",
+        "functional enrichment"
+      ],
+      "inputs": [
+        "Protein identifiers"
+      ],
+      "outputs": [
+        "Association networks and confidence scores"
+      ],
+      "software": [
+        "STRING"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:ucsc_conservation_and_tfbs",
+      "source": "google-deepmind",
+      "name": "ucsc_conservation_and_tfbs",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "epigenomics",
+        "genomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ucsc_conservation_and_tfbs/SKILL.md"
+      ],
+      "description": "Inspect sequence conservation and transcription factor binding annotations around a genomic interval using UCSC tracks.",
+      "keywords": [
+        "ucsc-conservation-and-tfbs",
+        "phyloP",
+        "phastCons",
+        "TFBS"
+      ],
+      "inputs": [
+        "Genomic region or variant"
+      ],
+      "outputs": [
+        "Conservation scores and binding site tracks"
+      ],
+      "software": [
+        "UCSC Genome Browser"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:unibind_database",
+      "source": "google-deepmind",
+      "name": "unibind_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "epigenomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/unibind_database/SKILL.md"
+      ],
+      "description": "Find datasets of experimentally supported transcription factor binding sites by cell line, species or factor for subsequent local analysis.",
+      "keywords": [
+        "unibind-database",
+        "TF binding sites",
+        "TF-DNA interactions"
+      ],
+      "inputs": [
+        "Species, cell line or transcription factor"
+      ],
+      "outputs": [
+        "Binding site datasets in BED or FASTA"
+      ],
+      "software": [
+        "UniBind"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "google-deepmind:uniprot_database",
+      "source": "google-deepmind",
+      "name": "uniprot_database",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "proteomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uniprot_database/SKILL.md"
+      ],
+      "description": "Retrieve protein function, taxonomy, sequences and publications and map identifiers across UniProt resources.",
+      "keywords": [
+        "uniprot-database",
+        "UniProtKB",
+        "UniRef",
+        "UniParc"
+      ],
+      "inputs": [
+        "Protein identifier or search terms"
+      ],
+      "outputs": [
+        "Protein records, sequences and annotations"
+      ],
+      "software": [
+        "UniProt"
+      ],
+      "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
     }
   ]
 }

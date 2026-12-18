@@ -29,6 +29,22 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_google_deepmind_selection(self):
+        source = "google-deepmind"
+        rows = [r for r in self.data["entries"] if r["source"] == source]
+        self.assertEqual(len(rows), 36)
+        self.assertTrue({"credentials", "uv", "workflow_skill_creator", "predictingthepast"}
+                        .isdisjoint(r["name"] for r in rows))
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/google-deepmind/science-skills/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+        for term, expected in (("AlphaGenome", 3), ("JASPAR", 1), ("UniBind", 1),
+                               ("OpenAlex", 1), ("arXiv", 1)):
+            self.assertEqual(len(list(bioskills.search(self.data, term, source=source))), expected)
+        self.assertGreater(len({r["source"] for r in self.data["entries"]
+                                if r["name"].replace("_", "-") == "clinvar-database"}), 1)
+
     def test_nvidia_biomedical_selection(self):
         rows = [r for r in self.data["entries"] if r["source"] == "nvidia-skills"]
         self.assertEqual(len(rows), 23)
