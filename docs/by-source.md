@@ -347,6 +347,11 @@
 - **`unibind_database`** — Find datasets of experimentally supported transcription factor binding sites by cell line, species or factor for subsequent local analysis. Google DeepMind Science Skills · [Repository](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/unibind_database/SKILL.md)
 - **`uniprot_database`** — Retrieve protein function, taxonomy, sequences and publications and map identifiers across UniProt resources. Google DeepMind Science Skills · [Repository](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uniprot_database/SKILL.md)
 
+## GYQ66 Transcriptome Kit (2)
+
+- **`bulk-rnaseq-analysis`** — Test differential expression in bulk RNA-seq using DESeq2 with sample groups and clinical covariates. Requires raw integer gene counts, not TPM or FPKM. GYQ66 Transcriptome Kit · [Repository](https://github.com/GYQ66/transcriptome-kit/blob/787408a9df14380ab2bde154244885313065bd4e/skills/bulk-rnaseq-analysis/SKILL.md)
+- **`msigdb-pathway-gene-lookup`** — Find genes in a pathway or pathways containing a gene using local MSigDB collections. Retrieves gene set membership, not enrichment significance. GYQ66 Transcriptome Kit · [Repository](https://github.com/GYQ66/transcriptome-kit/blob/787408a9df14380ab2bde154244885313065bd4e/skills/msigdb-pathway-gene-lookup/SKILL.md)
+
 ## HKUSTDial Supervisor-Skills (10)
 
 - **`deep-research`** — Designed for AI and computer science, not biomedical research. Search from opposing perspectives, check citations and compare findings in a literature survey. HKUSTDial Supervisor-Skills · [Repository](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/deep-research/SKILL.md)
@@ -359,6 +364,10 @@
 - **`pre-submission-reviewer`** — Designed for AI and computer science, not biomedical research. Rank issues in a draft by severity across argument, grammar, writing, LaTeX and figures. HKUSTDial Supervisor-Skills · [Repository](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/pre-submission-reviewer/SKILL.md)
 - **`rebuttal-guidance`** — Designed for AI and computer science, not biomedical research. External contribution: plan how to address each reviewer concern without drafting a full reply. HKUSTDial Supervisor-Skills · [Repository](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/rebuttal-guidance/SKILL.md)
 - **`vibe-research-workflow`** — Designed for AI and computer science, not biomedical research. Plan which coding, figure and writing tasks to delegate and which decisions to retain. HKUSTDial Supervisor-Skills · [Repository](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/skills/vibe-research-workflow/SKILL.md)
+
+## Jadense AI (1)
+
+- **`jds-figure`** — Plan and revise editable scientific figures from supplied evidence, including data plots, mechanism diagrams, multi-panel layouts and graphical abstracts. Jadense AI · [Repository](https://github.com/jadense-ai/jds-figure/blob/70b92e7e7d0dd35e236333266eaa5083d0ceeb95/SKILL.md)
 
 ## K-Dense Drug Discovery Agent Skills (37)
 
@@ -554,6 +563,11 @@
 - **`venue-templates`** — Match scientific manuscripts and conference submissions to current venue rules for page limits, anonymity and layout. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/venue-templates/SKILL.md)
 - **`what-if-oracle`** — Compare alternative scenarios and contingencies when planning research. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/SKILL.md)
 - **`zarr-python`** — Configure array chunks, compression and cloud storage for scientific data used by NumPy or Dask. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/zarr-python/SKILL.md)
+
+## KalarisLabs Research Agent Skills (2)
+
+- **`citation-verification`** — Check whether cited works exist, compare reference metadata and flag retractions. This does not establish whether a paper supports a specific claim. KalarisLabs Research Agent Skills · [Repository](https://github.com/KalarisLabs/research-agent-skills/blob/bfae64b1ed7c07e217021f8127026aac1e0691fe/skills/citation-verification/SKILL.md)
+- **`ml-paper-writing`** — Draft and revise machine learning conference papers, not biomedical manuscripts. Kalaris Labs adapts this skill from Orchestra Research. KalarisLabs Research Agent Skills · [Repository](https://github.com/KalarisLabs/research-agent-skills/blob/bfae64b1ed7c07e217021f8127026aac1e0691fe/skills/ml-paper-writing/SKILL.md)
 
 ## LabClaw (194)
 
@@ -772,6 +786,10 @@
 - **`search-strategy-builder`** — Translate a PICO, PEO or SPIDER question into database-specific search strings and document the search for PRISMA-S reporting. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/search-strategy-builder/SKILL.md)
 - **`submission-package`** — Prepare a journal-specific cover letter, title page, declarations, reviewer suggestions and an upload checklist. Submission stays with the authors. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/submission-package/SKILL.md)
 - **`zotero-library-sync`** — Locate open-access PDFs for included papers, document retrieval routes and flag missing texts. Zotero import and collection management are optional. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/zotero-library-sync/SKILL.md)
+
+## Mobility Manuscripts (1)
+
+- **`mobility-manuscripts`** — Plan or critique engineering manuscripts on vehicles, transport and wireless communications, not biomedical research. Check the argument against the supplied results. Mobility Manuscripts · [Repository](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts/blob/1fde732501df472a56fa0d6d8285e2ddedaa56e9/skills/mobility-manuscripts/SKILL.md)
 
 ## NCI Imaging Data Commons (1)
 
@@ -1002,3 +1020,8 @@
 - **`nextflow-schema`** — Define parameters and sample sheet fields for a Nextflow pipeline and check them against JSON schemas. Seqera Nextflow Plugin · [Repository](https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/nextflow-schema/SKILL.md)
 - **`nf-test`** — Write and run nf-test checks for Nextflow modules, subworkflows and pipelines. Seqera Nextflow Plugin · [Repository](https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/nf-test/SKILL.md)
 - **`search-existing-modules`** — Find published Nextflow modules before implementing a new pipeline step. Seqera Nextflow Plugin · [Repository](https://github.com/seqeralabs/nextflow-plugin/blob/d5700676b234f52cbc693466eb8d355783fc83fb/plugins/nextflow/skills/search-existing-modules/SKILL.md)
+
+## St Jude CAB (2)
+
+- **`bioinformatics-reporting`** — Combine existing bioinformatics results, quality checks and enrichment tables into a reproducible Quarto report. Does not run the upstream analysis. St Jude CAB · [Repository](https://github.com/stjudecab/CAB-aiSkills/blob/b27b1b1e18ae5df0178a1f07bac880ffb795261a/bioinformatics-reporting/SKILL.md)
+- **`custom-ES-plot-GSEApy`** — Replot running enrichment scores for selected gene sets from saved GSEApy or Broad GSEA results, including sets omitted from the original figures. St Jude CAB · [Repository](https://github.com/stjudecab/CAB-aiSkills/blob/b27b1b1e18ae5df0178a1f07bac880ffb795261a/custom-ES-plot-GSEApy/SKILL.md)

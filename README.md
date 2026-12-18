@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**881 skills · 14 MCP servers · 34 sources**
+**889 skills · 14 MCP servers · 39 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -123,12 +123,15 @@ the source and the full ID before choosing one.
 | [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
 | [Google DeepMind Science Skills](https://github.com/google-deepmind/science-skills) | 36 | 2026-12-18 |
 | [NCI Imaging Data Commons](https://github.com/ImagingDataCommons/imaging-data-commons-skill) | 1 | 2026-12-15 |
+| [Jadense AI](https://github.com/jadense-ai/jds-figure) | 1 | 2026-12-18 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 152 | 2026-12-13 |
 | [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 37 | 2026-12-15 |
+| [KalarisLabs Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) | 2 | 2026-12-18 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
 | [DBM-OlmedaLab](https://github.com/DBM-OlmedaLab/lisaR) | 1 | 2026-12-14 |
 | [Literature Review Skills by Xuzhen Li](https://github.com/Xuzhen-Li/literature-review-skills) | 18 | 2026-12-14 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
+| [Mobility Manuscripts](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts) | 1 | 2026-12-18 |
 | [Brightfield Neurite Quant by Tingxi Tang](https://github.com/TingxiTang/brightfield-neurite-quant) | 1 | 2026-12-15 |
 | [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
 | [NVIDIA MedTech Medical AI Skills](https://github.com/NVIDIA-Medtech/medical-AI-skills) | 26 | 2026-12-14 |
@@ -144,8 +147,10 @@ the source and the full ID before choosing one.
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 17 | 2026-12-14 |
+| [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 2 | 2026-12-18 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
-| **Total** | **895** | |
+| [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 2 | 2026-12-18 |
+| **Total** | **903** | |
 
 <!-- END SOURCE COUNTS -->
 

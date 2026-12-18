@@ -29,6 +29,21 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_research_writing_figures_and_transcriptomics(self):
+        for source, names in {
+            "kalaris-labs": {"citation-verification", "ml-paper-writing"},
+            "jadense": {"jds-figure"},
+            "stjude-cab": {"bioinformatics-reporting", "custom-ES-plot-GSEApy"},
+            "mobility-manuscripts": {"mobility-manuscripts"},
+            "transcriptome-kit": {"bulk-rnaseq-analysis", "msigdb-pathway-gene-lookup"},
+        }.items():
+            rows = [r for r in self.data["entries"] if r["source"] == source]
+            self.assertEqual({r["name"] for r in rows}, names)
+            for row in rows:
+                self.assertIn(row["id"], {m["id"] for m in
+                              bioskills.search(self.data, row["name"], source=source)})
+                self.assertTrue(row["license"])
+
     def test_google_deepmind_selection(self):
         source = "google-deepmind"
         rows = [r for r in self.data["entries"] if r["source"] == source]

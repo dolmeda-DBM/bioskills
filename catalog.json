@@ -170,6 +170,31 @@
       "label": "Google DeepMind Science Skills",
       "url": "https://github.com/google-deepmind/science-skills",
       "checked_at": "2026-12-18T05:58:03+00:00"
+    },
+    "kalaris-labs": {
+      "label": "KalarisLabs Research Agent Skills",
+      "url": "https://github.com/KalarisLabs/research-agent-skills",
+      "checked_at": "2026-12-18T08:30:30+00:00"
+    },
+    "jadense": {
+      "label": "Jadense AI",
+      "url": "https://github.com/jadense-ai/jds-figure",
+      "checked_at": "2026-12-18T08:30:30+00:00"
+    },
+    "stjude-cab": {
+      "label": "St Jude CAB",
+      "url": "https://github.com/stjudecab/CAB-aiSkills",
+      "checked_at": "2026-12-18T08:30:30+00:00"
+    },
+    "mobility-manuscripts": {
+      "label": "Mobility Manuscripts",
+      "url": "https://github.com/alnyuan2512137-afk/Mobility-Manuscripts",
+      "checked_at": "2026-12-18T08:30:30+00:00"
+    },
+    "transcriptome-kit": {
+      "label": "GYQ66 Transcriptome Kit",
+      "url": "https://github.com/GYQ66/transcriptome-kit",
+      "checked_at": "2026-12-18T08:30:30+00:00"
     }
   },
   "entries": [
@@ -25520,6 +25545,286 @@
         "UniProt"
       ],
       "license": "Apache 2.0 for software; CC BY 4.0 for other materials. Data source terms apply."
+    },
+    {
+      "id": "kalaris-labs:citation-verification",
+      "source": "kalaris-labs",
+      "name": "citation-verification",
+      "revision": "bfae64b1ed7c07e217021f8127026aac1e0691fe",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature",
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/KalarisLabs/research-agent-skills/blob/bfae64b1ed7c07e217021f8127026aac1e0691fe/skills/citation-verification/SKILL.md"
+      ],
+      "description": "Check whether cited works exist, compare reference metadata and flag retractions. This does not establish whether a paper supports a specific claim.",
+      "keywords": [
+        "DOI verification",
+        "BibTeX",
+        "retracted references",
+        "Crossref",
+        "DataCite",
+        "OpenAlex",
+        "arXiv"
+      ],
+      "inputs": [
+        "Bibliography or DOI"
+      ],
+      "outputs": [
+        "Metadata discrepancies and retraction flags"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Python 3.9+ and network access to bibliographic services"
+      ]
+    },
+    {
+      "id": "kalaris-labs:ml-paper-writing",
+      "source": "kalaris-labs",
+      "name": "ml-paper-writing",
+      "revision": "bfae64b1ed7c07e217021f8127026aac1e0691fe",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/KalarisLabs/research-agent-skills/blob/bfae64b1ed7c07e217021f8127026aac1e0691fe/skills/ml-paper-writing/SKILL.md"
+      ],
+      "description": "Draft and revise machine learning conference papers, not biomedical manuscripts. Kalaris Labs adapts this skill from Orchestra Research.",
+      "keywords": [
+        "NeurIPS",
+        "ICML",
+        "ICLR",
+        "LaTeX",
+        "conference submission"
+      ],
+      "inputs": [
+        "Research repository or paper draft"
+      ],
+      "outputs": [
+        "Manuscript sections and submission checks"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "jadense:jds-figure",
+      "source": "jadense",
+      "name": "jds-figure",
+      "revision": "70b92e7e7d0dd35e236333266eaa5083d0ceeb95",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/jadense-ai/jds-figure/blob/70b92e7e7d0dd35e236333266eaa5083d0ceeb95/SKILL.md"
+      ],
+      "description": "Plan and revise editable scientific figures from supplied evidence, including data plots, mechanism diagrams, multi-panel layouts and graphical abstracts.",
+      "keywords": [
+        "scientific illustration",
+        "editable figures",
+        "graphical abstract",
+        "figure layout"
+      ],
+      "inputs": [
+        "Research data, evidence or an existing figure"
+      ],
+      "outputs": [
+        "Editable figure project"
+      ],
+      "license": "AGPL-3.0 (repository)",
+      "requirements": [
+        "Skill instructions in Chinese"
+      ]
+    },
+    {
+      "id": "stjude-cab:bioinformatics-reporting",
+      "source": "stjude-cab",
+      "name": "bioinformatics-reporting",
+      "revision": "b27b1b1e18ae5df0178a1f07bac880ffb795261a",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "reproducibility",
+        "research-writing",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/stjudecab/CAB-aiSkills/blob/b27b1b1e18ae5df0178a1f07bac880ffb795261a/bioinformatics-reporting/SKILL.md"
+      ],
+      "description": "Combine existing bioinformatics results, quality checks and enrichment tables into a reproducible Quarto report. Does not run the upstream analysis.",
+      "keywords": [
+        "bioinformatics report",
+        "Quarto",
+        "RNA-seq",
+        "ATAC-seq",
+        "ChIP-seq",
+        "multi-omics"
+      ],
+      "inputs": [
+        "Pipeline results and quality control tables"
+      ],
+      "outputs": [
+        "Quarto source, report manifest, verification files and optional HTML or PDF"
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "software": [
+        "Quarto",
+        "Python"
+      ],
+      "requirements": [
+        "Python 3.10+",
+        "Quarto for rendering; a LaTeX engine for PDF"
+      ],
+      "execution": [
+        "Local files"
+      ]
+    },
+    {
+      "id": "stjude-cab:custom-ES-plot-GSEApy",
+      "source": "stjude-cab",
+      "name": "custom-ES-plot-GSEApy",
+      "revision": "b27b1b1e18ae5df0178a1f07bac880ffb795261a",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "pathways-and-multiomics",
+        "bulk-rna-seq"
+      ],
+      "references": [
+        "https://github.com/stjudecab/CAB-aiSkills/blob/b27b1b1e18ae5df0178a1f07bac880ffb795261a/custom-ES-plot-GSEApy/SKILL.md"
+      ],
+      "description": "Replot running enrichment scores for selected gene sets from saved GSEApy or Broad GSEA results, including sets omitted from the original figures.",
+      "keywords": [
+        "GSEApy",
+        "gene set enrichment analysis",
+        "enrichment score plot",
+        "prerank"
+      ],
+      "inputs": [
+        "GSEApy prerank output or Broad GSEA results directory"
+      ],
+      "outputs": [
+        "Enrichment score plots and accompanying statistics"
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "software": [
+        "GSEApy",
+        "Matplotlib"
+      ],
+      "requirements": [
+        "Python 3.10+",
+        "Use only trusted pickle files"
+      ],
+      "execution": [
+        "Local after setup"
+      ]
+    },
+    {
+      "id": "mobility-manuscripts:mobility-manuscripts",
+      "source": "mobility-manuscripts",
+      "name": "mobility-manuscripts",
+      "revision": "1fde732501df472a56fa0d6d8285e2ddedaa56e9",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "research-writing",
+        "manuscript-review",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/alnyuan2512137-afk/Mobility-Manuscripts/blob/1fde732501df472a56fa0d6d8285e2ddedaa56e9/skills/mobility-manuscripts/SKILL.md"
+      ],
+      "description": "Plan or critique engineering manuscripts on vehicles, transport and wireless communications, not biomedical research. Check the argument against the supplied results.",
+      "keywords": [
+        "engineering papers",
+        "transportation systems",
+        "LaTeX revision",
+        "technical diagrams"
+      ],
+      "inputs": [
+        "Draft, figures and supporting results"
+      ],
+      "outputs": [
+        "Section outlines, revisions and figure critiques"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "transcriptome-kit:bulk-rnaseq-analysis",
+      "source": "transcriptome-kit",
+      "name": "bulk-rnaseq-analysis",
+      "revision": "787408a9df14380ab2bde154244885313065bd4e",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "bulk-rna-seq",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/GYQ66/transcriptome-kit/blob/787408a9df14380ab2bde154244885313065bd4e/skills/bulk-rnaseq-analysis/SKILL.md"
+      ],
+      "description": "Test differential expression in bulk RNA-seq using DESeq2 with sample groups and clinical covariates. Requires raw integer gene counts, not TPM or FPKM.",
+      "keywords": [
+        "DESeq2",
+        "bulk RNA-seq",
+        "differential expression",
+        "clinical covariates"
+      ],
+      "inputs": [
+        "Integer gene-by-sample count matrix and sample metadata"
+      ],
+      "outputs": [
+        "Differential expression results"
+      ],
+      "license": "MIT (repository)",
+      "software": [
+        "DESeq2"
+      ]
+    },
+    {
+      "id": "transcriptome-kit:msigdb-pathway-gene-lookup",
+      "source": "transcriptome-kit",
+      "name": "msigdb-pathway-gene-lookup",
+      "revision": "787408a9df14380ab2bde154244885313065bd4e",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "pathways-and-multiomics",
+        "databases"
+      ],
+      "references": [
+        "https://github.com/GYQ66/transcriptome-kit/blob/787408a9df14380ab2bde154244885313065bd4e/skills/msigdb-pathway-gene-lookup/SKILL.md"
+      ],
+      "description": "Find genes in a pathway or pathways containing a gene using local MSigDB collections. Retrieves gene set membership, not enrichment significance.",
+      "keywords": [
+        "MSigDB",
+        "Hallmark",
+        "GMT",
+        "gene set membership",
+        "KEGG",
+        "Reactome"
+      ],
+      "inputs": [
+        "Local GMT files and a gene or pathway name"
+      ],
+      "outputs": [
+        "Matching gene sets or genes, with optional GMT or CSV export"
+      ],
+      "license": "MIT for repository; MSigDB terms apply separately",
+      "requirements": [
+        "Local MSigDB gene sets"
+      ],
+      "execution": [
+        "Local lookup"
+      ]
     }
   ]
 }
