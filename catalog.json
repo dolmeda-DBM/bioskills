@@ -160,6 +160,11 @@
       "label": "OptimusKG - Zitnik Lab at Harvard Medical School",
       "url": "https://github.com/mims-harvard/OptimusKG",
       "checked_at": "2026-12-17T05:34:36+00:00"
+    },
+    "nvidia-skills": {
+      "label": "NVIDIA Skills - Biomedical selection",
+      "url": "https://github.com/NVIDIA/skills",
+      "checked_at": "2026-12-18T05:35:00+00:00"
     }
   },
   "entries": [
@@ -23611,6 +23616,751 @@
         "Local graph queries; the host assistant may process prompts remotely."
       ],
       "license": "MIT for code; individual data sources retain their own terms"
+    },
+    {
+      "id": "nvidia-skills:bioir-bench-perf-oss",
+      "source": "nvidia-skills",
+      "name": "bioir-bench-perf-oss",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/bioir-bench-perf-oss/SKILL.md"
+      ],
+      "description": "Compare BioIR and open-source protein folding models on matched inputs, measuring prediction quality, latency and GPU use.",
+      "keywords": [
+        "protein structure prediction",
+        "lDDT",
+        "DockQ",
+        "BioIR",
+        "bench-perf-oss"
+      ],
+      "inputs": [
+        "Matched folding inputs"
+      ],
+      "outputs": [
+        "Performance and structure quality comparison"
+      ],
+      "software": [
+        "BioIR"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:bioir-make-data-pipeline",
+      "source": "nvidia-skills",
+      "name": "bioir-make-data-pipeline",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/bioir-make-data-pipeline/SKILL.md"
+      ],
+      "description": "Adapt the data processing steps of an existing bioinformatics pipeline to the BioIR framework.",
+      "keywords": [
+        "bioinformatics pipeline",
+        "data processing",
+        "BioIR",
+        "make-data-pipeline"
+      ],
+      "inputs": [
+        "Existing pipeline code"
+      ],
+      "outputs": [
+        "BioIR data pipeline"
+      ],
+      "software": [
+        "BioIR"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:bioir-model-onboard",
+      "source": "nvidia-skills",
+      "name": "bioir-model-onboard",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/bioir-model-onboard/SKILL.md"
+      ],
+      "description": "Transfer an existing pretrained model into BioIR and check numerical agreement after checkpoint conversion.",
+      "keywords": [
+        "pretrained models",
+        "checkpoint conversion",
+        "numerical validation",
+        "BioIR",
+        "model-onboard"
+      ],
+      "inputs": [
+        "Pretrained model and checkpoint"
+      ],
+      "outputs": [
+        "BioIR implementation and numerical checks"
+      ],
+      "software": [
+        "BioIR"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:ambient-healthcare-agent-with-nemotron-voice-agent",
+      "source": "nvidia-skills",
+      "name": "ambient-healthcare-agent-with-nemotron-voice-agent",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/ambient-healthcare-agent-with-nemotron-voice-agent/SKILL.md"
+      ],
+      "description": "Adapt a voice assistant example for healthcare appointment scheduling or patient intake. This is a software prototype, not a diagnostic tool.",
+      "keywords": [
+        "ambient healthcare",
+        "clinical voice assistant",
+        "patient intake"
+      ],
+      "inputs": [
+        "Pipecat example"
+      ],
+      "outputs": [
+        "Customised appointment or intake prototype"
+      ],
+      "software": [
+        "Pipecat",
+        "Nemotron Voice Agent"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:digital-health-clinical-asr-setup",
+      "source": "nvidia-skills",
+      "name": "digital-health-clinical-asr-setup",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/digital-health-clinical-asr-setup/SKILL.md"
+      ],
+      "description": "Check dependencies and service access for a clinical speech benchmark and test speech synthesis and transcription. Requires access to NVIDIA services.",
+      "keywords": [
+        "speech synthesis",
+        "transcription",
+        "clinical speech recognition",
+        "ASR"
+      ],
+      "inputs": [
+        "Service credentials and dependencies"
+      ],
+      "outputs": [
+        "Speech service checks"
+      ],
+      "software": [
+        "NVIDIA NVCF"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:digital-health-clinical-asr-build",
+      "source": "nvidia-skills",
+      "name": "digital-health-clinical-asr-build",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/digital-health-clinical-asr-build/SKILL.md"
+      ],
+      "description": "Curate clinical terms and pronunciation labels to generate a synthetic speech benchmark for medical transcription.",
+      "keywords": [
+        "clinical vocabulary",
+        "phonetic transcription",
+        "IPA",
+        "clinical speech recognition",
+        "ASR"
+      ],
+      "inputs": [
+        "Clinical terms"
+      ],
+      "outputs": [
+        "NeMo benchmark manifest"
+      ],
+      "software": [
+        "NeMo"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:digital-health-clinical-asr-eval",
+      "source": "nvidia-skills",
+      "name": "digital-health-clinical-asr-eval",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "data-preparation-qc",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/digital-health-clinical-asr-eval/SKILL.md"
+      ],
+      "description": "Measure keyword error rates for clinical terms in a speech benchmark and compare results by pronunciation source.",
+      "keywords": [
+        "keyword error rate",
+        "KER",
+        "clinical speech recognition",
+        "ASR"
+      ],
+      "inputs": [
+        "NeMo benchmark manifest"
+      ],
+      "outputs": [
+        "Keyword error rate comparison"
+      ],
+      "software": [
+        "NeMo"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:digital-health-clinical-asr-finetune",
+      "source": "nvidia-skills",
+      "name": "digital-health-clinical-asr-finetune",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "clinical-research",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/digital-health-clinical-asr-finetune/SKILL.md"
+      ],
+      "description": "Fine-tune a speech recognition model for clinical terms with high error rates and reassess performance offline.",
+      "keywords": [
+        "medical transcription",
+        "Parakeet TDT",
+        "clinical speech recognition",
+        "ASR"
+      ],
+      "inputs": [
+        "Clinical speech benchmark data"
+      ],
+      "outputs": [
+        "Fine-tuned model and repeat evaluation"
+      ],
+      "software": [
+        "NeMo",
+        "Parakeet TDT v2"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: identify the appropriate stage of a simulated medical robotics study, from task definition to evaluation.",
+      "keywords": [
+        "workflow selection",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Research task"
+      ],
+      "outputs": [
+        "Workflow stage guidance"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-setup",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-setup",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-setup/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: prepare the simulation environments and check software dependencies for medical robotics experiments.",
+      "keywords": [
+        "simulation setup",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Component requirements"
+      ],
+      "outputs": [
+        "Simulation environments"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-create",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-create",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-create/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: create a minimal simulation scene for a new medical robotics task in IsaacLab-Arena.",
+      "keywords": [
+        "task definition",
+        "IsaacLab-Arena",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Task specification"
+      ],
+      "outputs": [
+        "New simulation environment"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-scene-edit",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-scene-edit",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "software-development"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-scene-edit/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: modify an existing simulated task, including camera placement, scene layout and success criteria.",
+      "keywords": [
+        "scene editing",
+        "simulation cameras",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Existing task scene"
+      ],
+      "outputs": [
+        "Modified simulation task"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-dataset-teleop",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-dataset-teleop",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-dataset-teleop/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: record demonstrations of a simulated procedure controlled by an operator using a keyboard, robot arm or XR device.",
+      "keywords": [
+        "teleoperation",
+        "demonstration recording",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Operator actions in a simulation"
+      ],
+      "outputs": [
+        "Recorded demonstrations"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-dataset-replay",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-dataset-replay",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-dataset-replay/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: replay recorded trajectories in the simulator to inspect demonstrations, not to evaluate a new controller.",
+      "keywords": [
+        "HDF5",
+        "trajectory replay",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "HDF5 episodes"
+      ],
+      "outputs": [
+        "Visual recording check"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-dataset-annotate",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-dataset-annotate",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "video-analysis",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-dataset-annotate/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: use a vision model to label or filter recordings of simulated tasks by apparent success. Labels are not clinical outcomes.",
+      "keywords": [
+        "vision model",
+        "success labels",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "HDF5 episodes with image frames"
+      ],
+      "outputs": [
+        "Labelled or filtered episodes"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-dataset-convert",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-dataset-convert",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-management"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-dataset-convert/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: convert recorded simulation episodes from Isaac Lab HDF5 to LeRobot for training or visual inspection.",
+      "keywords": [
+        "HDF5",
+        "LeRobot",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Isaac Lab recordings"
+      ],
+      "outputs": [
+        "LeRobot dataset"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-dataset-mimic",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-dataset-mimic",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-dataset-mimic/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: generate synthetic variants of recorded demonstrations by perturbing actions, without generating new images.",
+      "keywords": [
+        "data augmentation",
+        "action jitter",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "HDF5 demonstrations"
+      ],
+      "outputs": [
+        "Synthetic action variants"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-lerobot-viz",
+      "source": "nvidia-skills",
+      "name": "i4h-lerobot-viz",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "video-analysis"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-lerobot-viz/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: inspect videos and time-aligned robot states and actions in a converted LeRobot dataset using a browser.",
+      "keywords": [
+        "LeRobot",
+        "action timelines",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Converted LeRobot dataset"
+      ],
+      "outputs": [
+        "Interactive video and timeline view"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-e2e",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-e2e",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "workflow-management",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-e2e/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: coordinate demonstration recording, training and checkpoint evaluation for a simulated medical robotics task.",
+      "keywords": [
+        "end-to-end simulation",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Simulated task and demonstrations"
+      ],
+      "outputs": [
+        "Evaluated policy checkpoint"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-finetune",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-finetune",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-finetune/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: adapt a GR00T or openpi control policy to a simulated medical robotics task using recorded demonstrations.",
+      "keywords": [
+        "LeRobot",
+        "GR00T",
+        "openpi",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Compatible LeRobot data"
+      ],
+      "outputs": [
+        "Fine-tuned policy"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-train-rl",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-train-rl",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-train-rl/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: train and evaluate a control policy by reinforcement learning in a simulated environment and export the result.",
+      "keywords": [
+        "reinforcement learning",
+        "RSL-RL",
+        "RLinf",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Simulation task"
+      ],
+      "outputs": [
+        "Exported control policy"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-validate",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-validate",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-validate/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: test a controller against task success criteria in simulation. This does not establish safety in patients.",
+      "keywords": [
+        "controller evaluation",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Controller or policy checkpoint"
+      ],
+      "outputs": [
+        "Simulated task success assessment"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
+    },
+    {
+      "id": "nvidia-skills:i4h-workflow-profile",
+      "source": "nvidia-skills",
+      "name": "i4h-workflow-profile",
+      "revision": "1c25de31e8c7b7beadace9a26f6d733c0cb90b43",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/NVIDIA/skills/blob/1c25de31e8c7b7beadace9a26f6d733c0cb90b43/skills/i4h-workflow-profile/SKILL.md"
+      ],
+      "description": "Isaac for Healthcare: measure the time taken by simulation steps and identify performance bottlenecks, not clinical or task outcomes.",
+      "keywords": [
+        "Nsight Systems",
+        "simulation profiling",
+        "Isaac for Healthcare",
+        "medical robotics",
+        "simulation"
+      ],
+      "inputs": [
+        "Simulation workflow"
+      ],
+      "outputs": [
+        "Step timing measurements"
+      ],
+      "software": [
+        "Isaac for Healthcare"
+      ],
+      "license": "Repository: CC BY 4.0 for skills and documentation; Apache 2.0 for code."
     }
   ]
 }

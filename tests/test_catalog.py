@@ -29,6 +29,22 @@ class CatalogueTest(unittest.TestCase):
     def setUp(self):
         self.data = bioskills.load_catalog(bioskills.ROOT / "catalog.json")
 
+    def test_nvidia_biomedical_selection(self):
+        rows = [r for r in self.data["entries"] if r["source"] == "nvidia-skills"]
+        self.assertEqual(len(rows), 23)
+        for prefix, total in (("bioir-", 3), ("digital-health-", 4),
+                              ("ambient-healthcare-", 1), ("i4h-", 15)):
+            self.assertEqual(sum(r["name"].startswith(prefix) for r in rows), total)
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/NVIDIA/skills/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+        for term, name in (("clinical speech recognition", "digital-health-clinical-asr-eval"),
+                           ("medical robotics", "i4h-workflow"),
+                           ("BioIR", "bioir-bench-perf-oss")):
+            results = bioskills.search(self.data, term, source="nvidia-skills")
+            self.assertIn(name, [r["name"] for r in results])
+
     def test_optimuskg_interfaces(self):
         rows = list(bioskills.search(self.data, "optimuskg", source="optimuskg"))
         self.assertEqual(len(rows), 2)
