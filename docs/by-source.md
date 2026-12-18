@@ -787,6 +787,11 @@
 - **`submission-package`** — Prepare a journal-specific cover letter, title page, declarations, reviewer suggestions and an upload checklist. Submission stays with the authors. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/submission-package/SKILL.md)
 - **`zotero-library-sync`** — Locate open-access PDFs for included papers, document retrieval routes and flag missing texts. Zotero import and collection management are optional. Literature Review Skills by Xuzhen Li · [Repository](https://github.com/Xuzhen-Li/literature-review-skills/blob/0d1b1d4f137d33a26520e8b6b831143465d48244/skills/zotero-library-sync/SKILL.md)
 
+## Microsoft Research (2)
+
+- **`msresearch-bioemu`** — Microsoft Research Vibe Kit reference for BioEmu, a model of protein conformational ensembles at equilibrium, not time-resolved molecular trajectories. Microsoft Research · [Repository](https://github.com/microsoft/vibe-kit/blob/6590f598c1a7294d7b3c8874721af4cca1908679/skills/msresearch-bioemu/SKILL.md)
+- **`msresearch-dayhoff`** — Microsoft Research Vibe Kit reference for Dayhoff, a family of protein language models. Model scores are not experimental or clinical evidence of variant effects. Microsoft Research · [Repository](https://github.com/microsoft/vibe-kit/blob/6590f598c1a7294d7b3c8874721af4cca1908679/skills/msresearch-dayhoff/SKILL.md)
+
 ## Mobility Manuscripts (1)
 
 - **`mobility-manuscripts`** — Plan or critique engineering manuscripts on vehicles, transport and wireless communications, not biomedical research. Check the argument against the supplied results. Mobility Manuscripts · [Repository](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts/blob/1fde732501df472a56fa0d6d8285e2ddedaa56e9/skills/mobility-manuscripts/SKILL.md)

@@ -44,6 +44,17 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_microsoft_research_biology_selection(self):
+        source = "microsoft-research"
+        rows = [r for r in self.data["entries"] if r["source"] == source]
+        self.assertEqual({r["name"] for r in rows}, {"msresearch-bioemu", "msresearch-dayhoff"})
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/microsoft/vibe-kit/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+            matches = bioskills.search(self.data, row["name"].split("-")[-1], source=source)
+            self.assertEqual([m["id"] for m in matches], [row["id"]])
+
     def test_google_deepmind_selection(self):
         source = "google-deepmind"
         rows = [r for r in self.data["entries"] if r["source"] == source]

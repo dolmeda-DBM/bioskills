@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**889 skills · 14 MCP servers · 39 sources**
+**891 skills · 14 MCP servers · 40 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -131,6 +131,7 @@ the source and the full ID before choosing one.
 | [DBM-OlmedaLab](https://github.com/DBM-OlmedaLab/lisaR) | 1 | 2026-12-14 |
 | [Literature Review Skills by Xuzhen Li](https://github.com/Xuzhen-Li/literature-review-skills) | 18 | 2026-12-14 |
 | [Research Papers by marciob](https://github.com/marciob/skill-research-papers) | 1 | 2026-12-13 |
+| [Microsoft Research](https://github.com/microsoft/vibe-kit) | 2 | 2026-12-18 |
 | [Mobility Manuscripts](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts) | 1 | 2026-12-18 |
 | [Brightfield Neurite Quant by Tingxi Tang](https://github.com/TingxiTang/brightfield-neurite-quant) | 1 | 2026-12-15 |
 | [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 52 | 2026-12-13 |
@@ -150,7 +151,7 @@ the source and the full ID before choosing one.
 | [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 2 | 2026-12-18 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
 | [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 2 | 2026-12-18 |
-| **Total** | **903** | |
+| **Total** | **905** | |
 
 <!-- END SOURCE COUNTS -->
 

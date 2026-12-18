@@ -195,6 +195,11 @@
       "label": "GYQ66 Transcriptome Kit",
       "url": "https://github.com/GYQ66/transcriptome-kit",
       "checked_at": "2026-12-18T08:30:30+00:00"
+    },
+    "microsoft-research": {
+      "label": "Microsoft Research",
+      "url": "https://github.com/microsoft/vibe-kit",
+      "checked_at": "2026-12-18T09:49:39+00:00"
     }
   },
   "entries": [
@@ -25825,6 +25830,52 @@
       "execution": [
         "Local lookup"
       ]
+    },
+    {
+      "id": "microsoft-research:msresearch-bioemu",
+      "source": "microsoft-research",
+      "name": "msresearch-bioemu",
+      "revision": "6590f598c1a7294d7b3c8874721af4cca1908679",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "structural-biology",
+        "machine-learning"
+      ],
+      "references": [
+        "https://github.com/microsoft/vibe-kit/blob/6590f598c1a7294d7b3c8874721af4cca1908679/skills/msresearch-bioemu/SKILL.md"
+      ],
+      "description": "Microsoft Research Vibe Kit reference for BioEmu, a model of protein conformational ensembles at equilibrium, not time-resolved molecular trajectories.",
+      "keywords": [
+        "BioEmu",
+        "Microsoft Research Vibe Kit",
+        "protein conformations",
+        "equilibrium ensemble"
+      ],
+      "license": "MIT for Vibe Kit; model and data terms may differ."
+    },
+    {
+      "id": "microsoft-research:msresearch-dayhoff",
+      "source": "microsoft-research",
+      "name": "msresearch-dayhoff",
+      "revision": "6590f598c1a7294d7b3c8874721af4cca1908679",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "machine-learning",
+        "proteomics"
+      ],
+      "references": [
+        "https://github.com/microsoft/vibe-kit/blob/6590f598c1a7294d7b3c8874721af4cca1908679/skills/msresearch-dayhoff/SKILL.md"
+      ],
+      "description": "Microsoft Research Vibe Kit reference for Dayhoff, a family of protein language models. Model scores are not experimental or clinical evidence of variant effects.",
+      "keywords": [
+        "Dayhoff",
+        "Microsoft Research Vibe Kit",
+        "protein language models",
+        "computational biology"
+      ],
+      "license": "MIT for Vibe Kit; model and data terms may differ."
     }
   ]
 }
