@@ -200,6 +200,11 @@
       "label": "Microsoft Research",
       "url": "https://github.com/microsoft/vibe-kit",
       "checked_at": "2026-12-18T09:49:39+00:00"
+    },
+    "scientific-figure-design": {
+      "label": "Scientific Figure Design",
+      "url": "https://github.com/qhy991/Scientific-Figure-Design",
+      "checked_at": "2026-12-19T07:39:02+00:00"
     }
   },
   "entries": [
@@ -25876,6 +25881,48 @@
         "computational biology"
       ],
       "license": "MIT for Vibe Kit; model and data terms may differ."
+    },
+    {
+      "id": "scientific-figure-design:Scientific-Figure-Design",
+      "source": "scientific-figure-design",
+      "name": "Scientific-Figure-Design",
+      "revision": "f1f0fd5eadbc121108eb923755d653f8dbcaf177",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "visualization",
+        "research-writing"
+      ],
+      "references": [
+        "https://github.com/qhy991/Scientific-Figure-Design/blob/f1f0fd5eadbc121108eb923755d653f8dbcaf177/SKILL.md"
+      ],
+      "description": "Plan a manuscript's figures with a claim contract and shared palette; build editable Draw.io diagrams and plots, export SVG/PDF/PNG and validate at print size.",
+      "keywords": [
+        "Draw.io",
+        "figure contract",
+        "paper palette",
+        "publication-size validation",
+        "vector icons",
+        "system overview diagram",
+        "figure audit"
+      ],
+      "inputs": [
+        "Research claim, result data or an existing figure"
+      ],
+      "outputs": [
+        "Editable .drawio source with SVG, PDF and PNG exports",
+        "Figure contract and validation record"
+      ],
+      "software": [
+        "Python",
+        "draw.io desktop CLI for export",
+        "Matplotlib for numeric plots"
+      ],
+      "requirements": [
+        "Examples oriented to computer science and AI-agent papers",
+        "Optional arXiv figure collection uses the network"
+      ],
+      "license": "MIT (repository); bundled icons ISC or MIT"
     }
   ]
 }

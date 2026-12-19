@@ -1014,6 +1014,10 @@
 
 - **`napari-mcp`** — MCP server and napari plugin for controlling a new or running viewer. Inspect microscopy layers, annotate points, navigate 3D images and time series, and capture screenshots. Royer Lab napari-mcp · [Repository](https://github.com/royerlab/napari-mcp/blob/44b90a7210132eef5becc0a03a93dc89bc9214cb/README.md)
 
+## Scientific Figure Design (1)
+
+- **`Scientific-Figure-Design`** — Plan a manuscript's figures with a claim contract and shared palette; build editable Draw.io diagrams and plots, export SVG/PDF/PNG and validate at print size. Scientific Figure Design · [Repository](https://github.com/qhy991/Scientific-Figure-Design/blob/f1f0fd5eadbc121108eb923755d653f8dbcaf177/SKILL.md)
+
 ## SciVisAgentSkills (1)
 
 - **`napari-viz`** — Inspect multichannel microscopy images and render image stacks, labelled regions and surfaces in napari. SciVisAgentSkills · [Repository](https://github.com/KuangshiAi/SciVisAgentSkills/blob/f1a89ca95db4e9b8926b0577b5fc801b24c16faf/napari-viz/SKILL.md)

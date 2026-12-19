@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**891 skills · 14 MCP servers · 40 sources**
+**892 skills · 14 MCP servers · 41 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -144,6 +144,7 @@ the source and the full ID before choosing one.
 | [Rebuttal Skill by TobiasLee](https://github.com/TobiasLee/Rebuttal-Skill) | 1 | 2026-12-17 |
 | [Researcher Skills by Vadym Khodak](https://github.com/vadym-khodak/researcher-skills) | 28 | 2026-12-16 |
 | [Royer Lab napari-mcp](https://github.com/royerlab/napari-mcp) | 1 | 2026-12-14 |
+| [Scientific Figure Design](https://github.com/qhy991/Scientific-Figure-Design) | 1 | 2026-12-19 |
 | [SciVisAgentSkills](https://github.com/KuangshiAi/SciVisAgentSkills) | 1 | 2026-12-13 |
 | [Seqera Nextflow Plugin](https://github.com/seqeralabs/nextflow-plugin) | 5 | 2026-12-13 |
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 6 | 2026-12-14 |
@@ -151,7 +152,7 @@ the source and the full ID before choosing one.
 | [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 2 | 2026-12-18 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
 | [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 2 | 2026-12-18 |
-| **Total** | **905** | |
+| **Total** | **906** | |
 
 <!-- END SOURCE COUNTS -->
 
