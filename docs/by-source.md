@@ -203,6 +203,10 @@
 
 - **`neurite-quant`** — Trace neurites in brightfield or phase-contrast images with Fiji. Measure total length, outgrowth normalised to soma area and skeleton junctions per field. Brightfield Neurite Quant by Tingxi Tang · [Repository](https://github.com/TingxiTang/brightfield-neurite-quant/blob/a0190393892a179dfb47ea01aeb2c4e03b57db37/skills/neurite-quant/SKILL.md)
 
+## Citation Snowball (1)
+
+- **`citation-snowball`** — Build a ranked reading map from one or more seed papers: compared baselines, co-cited foundations, influential citing papers and recent models, with code links and BibTeX. Citation Snowball · [Repository](https://github.com/Andy-LZH/citation-snowball/blob/5b3cc970e578e6b64d81d13a3685a80a2efa1a48/SKILL.md)
+
 ## ClawBio (86)
 
 - **`affinity-proteomics`** — Analyse affinity proteomics measurements from Olink or SomaScan assays. ClawBio · [ClawBio link](https://clawbio.ai/skills.html#affinity-proteomics)

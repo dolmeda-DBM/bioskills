@@ -210,6 +210,11 @@
       "label": "Bile Acid MS-MS Annotation",
       "url": "https://github.com/wilhan-nunes/bile-acid-msms-annotation",
       "checked_at": "2026-12-19T19:23:55+00:00"
+    },
+    "citation-snowball": {
+      "label": "Citation Snowball",
+      "url": "https://github.com/Andy-LZH/citation-snowball",
+      "checked_at": "2026-12-19T19:31:03+00:00"
     }
   },
   "entries": [
@@ -25973,6 +25978,46 @@
         "Optional PubChem name lookup uses the network"
       ],
       "license": "Apache-2.0"
+    },
+    {
+      "id": "citation-snowball:citation-snowball",
+      "source": "citation-snowball",
+      "name": "citation-snowball",
+      "revision": "5b3cc970e578e6b64d81d13a3685a80a2efa1a48",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "literature"
+      ],
+      "references": [
+        "https://github.com/Andy-LZH/citation-snowball/blob/5b3cc970e578e6b64d81d13a3685a80a2efa1a48/SKILL.md"
+      ],
+      "description": "Build a ranked reading map from one or more seed papers: compared baselines, co-cited foundations, influential citing papers and recent models, with code links and BibTeX.",
+      "keywords": [
+        "citation snowballing",
+        "forward citation search",
+        "backward citation search",
+        "co-citation",
+        "related work",
+        "reading list",
+        "Semantic Scholar",
+        "OpenAlex",
+        "BibTeX"
+      ],
+      "inputs": [
+        "One or more seed papers (arXiv ID, DOI, title or Semantic Scholar URL)"
+      ],
+      "outputs": [
+        "Ranked markdown reading map with BibTeX"
+      ],
+      "software": [
+        "Python standard library"
+      ],
+      "requirements": [
+        "Network access to Semantic Scholar, arXiv, Hugging Face, GitHub and OpenAlex",
+        "Ranking and code signals tuned to machine-learning papers"
+      ],
+      "license": "MIT"
     }
   ]
 }

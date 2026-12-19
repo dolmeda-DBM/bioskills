@@ -44,6 +44,16 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_citation_snowball_root_skill(self):
+        source = "citation-snowball"
+        rows = [r for r in self.data["entries"] if r["source"] == source]
+        self.assertEqual([r["name"] for r in rows], ["citation-snowball"])
+        self.assertEqual(rows[0]["references"], [
+            f"https://github.com/Andy-LZH/citation-snowball/blob/{rows[0]['revision']}/SKILL.md"
+        ])
+        matches = bioskills.search(self.data, "snowball", source=source)
+        self.assertEqual([m["id"] for m in matches], [rows[0]["id"]])
+
     def test_bile_acid_msms_annotation_root_skill(self):
         source = "bile-acid-msms-annotation"
         rows = [r for r in self.data["entries"] if r["source"] == source]
