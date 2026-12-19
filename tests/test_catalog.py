@@ -44,6 +44,16 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_bile_acid_msms_annotation_root_skill(self):
+        source = "bile-acid-msms-annotation"
+        rows = [r for r in self.data["entries"] if r["source"] == source]
+        self.assertEqual([r["name"] for r in rows], ["bile-acid-msms-annotation"])
+        self.assertEqual(rows[0]["references"], [
+            f"https://github.com/wilhan-nunes/bile-acid-msms-annotation/blob/{rows[0]['revision']}/SKILL.md"
+        ])
+        matches = bioskills.search(self.data, "bile acid", source=source)
+        self.assertEqual([m["id"] for m in matches], [rows[0]["id"]])
+
     def test_scientific_figure_design_root_skill(self):
         source = "scientific-figure-design"
         rows = [r for r in self.data["entries"] if r["source"] == source]

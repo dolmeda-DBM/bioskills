@@ -166,6 +166,10 @@
 - **`servalcat`** — Refine a cryo-EM model against half-maps and calculate difference maps with Servalcat. BenchAid · [Repository](https://github.com/farnunglab/benchaid/blob/b5e9e7659f415ef09d151be3ce47a34d7e9f0c60/skills/servalcat/SKILL.md)
 - **`zebra-label`** — Prepare and print sample labels and barcodes on a Zebra ZD411 printer. BenchAid · [Repository](https://github.com/farnunglab/benchaid/blob/b5e9e7659f415ef09d151be3ce47a34d7e9f0c60/skills/zebra-label/SKILL.md)
 
+## Bile Acid MS-MS Annotation (1)
+
+- **`bile-acid-msms-annotation`** — Annotate bile acid and bile alcohol MS/MS spectra with cited diagnostic-ion rules: hydroxylation count, conjugate, core carbons and, where supported, positions and isomers. Bile Acid MS-MS Annotation · [Repository](https://github.com/wilhan-nunes/bile-acid-msms-annotation/blob/8d52419183efab52ce98a2a90c4af7ee8e9c6958/SKILL.md)
+
 ## Bioinformatics Agent Skills by ssinder (17)
 
 - **`alphafold-db`** — Retrieve predicted structures from the AlphaFold Protein Structure Database and report model confidence alongside the structure files. Bioinformatics Agent Skills by ssinder · [Repository](https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/alphafold-db/SKILL.md)

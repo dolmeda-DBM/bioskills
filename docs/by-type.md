@@ -1098,9 +1098,10 @@ An entry can appear under more than one category.
 - **`pydicom`** — Inspect medical imaging files and their DICOM metadata in Python. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/med/pydicom/SKILL.md)
 - **`pyhealth`** — Assess predictive models on electronic health records, medical images and physiological signals. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/pyhealth/SKILL.md)
 
-## Metabolomics (13)
+## Metabolomics (14)
 
 - **`13c-metabolic-flux`** — Estimate intracellular fluxes from steady-state carbon-13 isotope tracing. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/13c-metabolic-flux/SKILL.md)
+- **`bile-acid-msms-annotation`** — Annotate bile acid and bile alcohol MS/MS spectra with cited diagnostic-ion rules: hydroxylation count, conjugate, core carbons and, where supported, positions and isomers. Bile Acid MS-MS Annotation · [Repository](https://github.com/wilhan-nunes/bile-acid-msms-annotation/blob/8d52419183efab52ce98a2a90c4af7ee8e9c6958/SKILL.md)
 - **`cobrapy`** — Check SBML models and compare predicted metabolic fluxes using flux balance and variability analyses. K-Dense Scientific Agent Skills · [Repository](https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/cobrapy/SKILL.md)
 - **`cobrapy`** — Estimate feasible metabolic fluxes and their ranges under constraints. LabClaw · [Repository](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/cobrapy/SKILL.md)
 - **`hmdb-database`** — Search the Human Metabolome Database by compound name, identifier or chemical structure. LabClaw · [Link 1](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/bio/hmdb-database/SKILL.md), [Link 2](https://github.com/wu-yc/LabClaw/blob/df378022e8b0764e5ee07df3e3a03e2fa7c7dd65/skills/literature/hmdb-database/SKILL.md)

@@ -205,6 +205,11 @@
       "label": "Scientific Figure Design",
       "url": "https://github.com/qhy991/Scientific-Figure-Design",
       "checked_at": "2026-12-19T07:39:02+00:00"
+    },
+    "bile-acid-msms-annotation": {
+      "label": "Bile Acid MS-MS Annotation",
+      "url": "https://github.com/wilhan-nunes/bile-acid-msms-annotation",
+      "checked_at": "2026-12-19T19:23:55+00:00"
     }
   },
   "entries": [
@@ -25923,6 +25928,51 @@
         "Optional arXiv figure collection uses the network"
       ],
       "license": "MIT (repository); bundled icons ISC or MIT"
+    },
+    {
+      "id": "bile-acid-msms-annotation:bile-acid-msms-annotation",
+      "source": "bile-acid-msms-annotation",
+      "name": "bile-acid-msms-annotation",
+      "revision": "8d52419183efab52ce98a2a90c4af7ee8e9c6958",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "metabolomics"
+      ],
+      "references": [
+        "https://github.com/wilhan-nunes/bile-acid-msms-annotation/blob/8d52419183efab52ce98a2a90c4af7ee8e9c6958/SKILL.md"
+      ],
+      "description": "Annotate bile acid and bile alcohol MS/MS spectra with cited diagnostic-ion rules: hydroxylation count, conjugate, core carbons and, where supported, positions and isomers.",
+      "keywords": [
+        "bile acids",
+        "bile alcohols",
+        "MS/MS",
+        "tandem mass spectrometry",
+        "MassQL",
+        "GNPS2",
+        "molecular networking",
+        "isomer annotation",
+        "conjugated bile acids"
+      ],
+      "inputs": [
+        "MS/MS spectrum (mzML or MGF with scan number, or m/z and intensity list)",
+        "Optional GNPS2 molecular network, library matches and feature table"
+      ],
+      "outputs": [
+        "HTML annotation report with cited evidence and confidence grades",
+        "Proposed structures with standardized names"
+      ],
+      "software": [
+        "Python",
+        "MassQL",
+        "pyteomics",
+        "RDKit"
+      ],
+      "requirements": [
+        "Most diagnostic rules are for positive-ion mode",
+        "Optional PubChem name lookup uses the network"
+      ],
+      "license": "Apache-2.0"
     }
   ]
 }
