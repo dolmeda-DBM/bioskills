@@ -377,6 +377,14 @@
 
 - **`jds-figure`** — Plan and revise editable scientific figures from supplied evidence, including data plots, mechanism diagrams, multi-panel layouts and graphical abstracts. Jadense AI · [Repository](https://github.com/jadense-ai/jds-figure/blob/70b92e7e7d0dd35e236333266eaa5083d0ceeb95/SKILL.md)
 
+## jameshyojaelee Lab Skills (5)
+
+- **`cell-count`** — Analyse Countess 3 / 3 FL exports: concentration, viability, fluorescent fraction with confidence intervals, replicate summary, aggregation checks and seeding volumes. jameshyojaelee Lab Skills · [Repository](https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/cell-count/SKILL.md)
+- **`gel-quant`** — Quantify bands on PAGE or agarose gel images: ligation or product efficiencies, relative amounts and pmol from standards, with saturation bounds. Not for western blots. jameshyojaelee Lab Skills · [Repository](https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/gel-quant/SKILL.md)
+- **`library-quant`** — qPCR quantification of sequencing libraries against DNA standards (KAPA-style): standard curve, size correction, dilution agreement and comparison with Qubit. jameshyojaelee Lab Skills · [Repository](https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/library-quant/SKILL.md)
+- **`qpcr-quant`** — Absolute qPCR quantification from QuantStudio exports: standard curve, Ct to copies, melt-curve QC and Poisson checks for single-bead wells. No relative ddCt analysis. jameshyojaelee Lab Skills · [Repository](https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/qpcr-quant/SKILL.md)
+- **`tapestation-qc`** — Agilent TapeStation QC from per-well CSV exports: peak and region size, molarity, adapter-dimer fraction, warnings, electropherograms and a labelled gel. jameshyojaelee Lab Skills · [Repository](https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/tapestation-qc/SKILL.md)
+
 ## K-Dense Drug Discovery Agent Skills (37)
 
 - **`adaptyv`** — K-Dense’s reference to Adaptyv as an external laboratory service for protein research. K-Dense Drug Discovery Agent Skills · [Repository](https://github.com/K-Dense-AI/drug-discovery-agent-skills/blob/6094df9608a2b91ac5e5592767750eb1dbbcffcb/README.md?plain=1#L199)

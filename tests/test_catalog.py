@@ -44,6 +44,19 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_jameshyojaelee_lab_skills_scope(self):
+        source = "jameshyojaelee-lab-skills"
+        rows = [r for r in self.data["entries"] if r["source"] == source]
+        self.assertEqual(sorted(r["name"] for r in rows), [
+            "cell-count", "gel-quant", "library-quant", "qpcr-quant", "tapestation-qc",
+        ])
+        for row in rows:
+            self.assertEqual(row["references"], [
+                f"https://github.com/jameshyojaelee/lab-skills/blob/{row['revision']}/skills/{row['name']}/SKILL.md"
+            ])
+        matches = bioskills.search(self.data, "TapeStation", source=source)
+        self.assertIn(f"{source}:tapestation-qc", [m["id"] for m in matches])
+
     def test_citation_snowball_root_skill(self):
         source = "citation-snowball"
         rows = [r for r in self.data["entries"] if r["source"] == source]

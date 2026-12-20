@@ -215,6 +215,11 @@
       "label": "Citation Snowball",
       "url": "https://github.com/Andy-LZH/citation-snowball",
       "checked_at": "2026-12-19T19:31:03+00:00"
+    },
+    "jameshyojaelee-lab-skills": {
+      "label": "jameshyojaelee Lab Skills",
+      "url": "https://github.com/jameshyojaelee/lab-skills",
+      "checked_at": "2026-12-20T10:34:41+00:00"
     }
   },
   "entries": [
@@ -26018,6 +26023,227 @@
         "Ranking and code signals tuned to machine-learning papers"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "jameshyojaelee-lab-skills:qpcr-quant",
+      "source": "jameshyojaelee-lab-skills",
+      "name": "qpcr-quant",
+      "revision": "b7f1191dc7b210219a7806d262cc931076ad6055",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "lab-operations",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/qpcr-quant/SKILL.md"
+      ],
+      "description": "Absolute qPCR quantification from QuantStudio exports: standard curve, Ct to copies, melt-curve QC and Poisson checks for single-bead wells. No relative ddCt analysis.",
+      "keywords": [
+        "qPCR",
+        "absolute quantification",
+        "standard curve",
+        "amplification efficiency",
+        "melt curve",
+        "QuantStudio",
+        "Poisson",
+        "copy number"
+      ],
+      "inputs": [
+        "QuantStudio .xls/.xlsx export and YAML plate layout"
+      ],
+      "outputs": [
+        "Copies per well and per bead, QC tables and figures"
+      ],
+      "software": [
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "requirements": [
+        "QuantStudio export format",
+        "Single-lab repository; configs and examples reflect its own experiments"
+      ],
+      "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "jameshyojaelee-lab-skills:library-quant",
+      "source": "jameshyojaelee-lab-skills",
+      "name": "library-quant",
+      "revision": "b7f1191dc7b210219a7806d262cc931076ad6055",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "lab-operations",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/library-quant/SKILL.md"
+      ],
+      "description": "qPCR quantification of sequencing libraries against DNA standards (KAPA-style): standard curve, size correction, dilution agreement and comparison with Qubit.",
+      "keywords": [
+        "library quantification",
+        "KAPA",
+        "qPCR",
+        "sequencing library",
+        "size correction",
+        "Qubit",
+        "molarity",
+        "CFX",
+        "QuantStudio"
+      ],
+      "inputs": [
+        "Bio-Rad CFX or QuantStudio export, plate layout and library sizes"
+      ],
+      "outputs": [
+        "Size-corrected library nM, QC table and figures"
+      ],
+      "software": [
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "requirements": [
+        "Bio-Rad CFX Maestro or QuantStudio export format",
+        "Single-lab repository; configs and examples reflect its own experiments"
+      ],
+      "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "jameshyojaelee-lab-skills:tapestation-qc",
+      "source": "jameshyojaelee-lab-skills",
+      "name": "tapestation-qc",
+      "revision": "b7f1191dc7b210219a7806d262cc931076ad6055",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "lab-operations",
+        "data-preparation-qc"
+      ],
+      "references": [
+        "https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/tapestation-qc/SKILL.md"
+      ],
+      "description": "Agilent TapeStation QC from per-well CSV exports: peak and region size, molarity, adapter-dimer fraction, warnings, electropherograms and a labelled gel.",
+      "keywords": [
+        "TapeStation",
+        "Agilent",
+        "fragment size",
+        "library QC",
+        "electropherogram",
+        "adapter dimer",
+        "D1000",
+        "Bioanalyzer"
+      ],
+      "inputs": [
+        "TapeStation Analysis CSV export and sample sheet"
+      ],
+      "outputs": [
+        "Per-sample QC table, electropherograms and labelled gel"
+      ],
+      "software": [
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "requirements": [
+        "TapeStation per-well CSV export",
+        "Single-lab repository; configs and examples reflect its own experiments"
+      ],
+      "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "jameshyojaelee-lab-skills:cell-count",
+      "source": "jameshyojaelee-lab-skills",
+      "name": "cell-count",
+      "revision": "b7f1191dc7b210219a7806d262cc931076ad6055",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "lab-operations",
+        "statistics"
+      ],
+      "references": [
+        "https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/cell-count/SKILL.md"
+      ],
+      "description": "Analyse Countess 3 / 3 FL exports: concentration, viability, fluorescent fraction with confidence intervals, replicate summary, aggregation checks and seeding volumes.",
+      "keywords": [
+        "cell counting",
+        "Countess",
+        "viability",
+        "fluorescent fraction",
+        "confidence interval",
+        "seeding volume",
+        "aggregation"
+      ],
+      "inputs": [
+        "Countess 3 / 3 FL export folders (CSV and Cloud.json)"
+      ],
+      "outputs": [
+        "Per-read and per-group tables, figures and seeding volumes"
+      ],
+      "software": [
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "requirements": [
+        "Countess 3 / 3 FL export format",
+        "Single-lab repository; configs and examples reflect its own experiments"
+      ],
+      "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "jameshyojaelee-lab-skills:gel-quant",
+      "source": "jameshyojaelee-lab-skills",
+      "name": "gel-quant",
+      "revision": "b7f1191dc7b210219a7806d262cc931076ad6055",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "lab-operations",
+        "microscopy"
+      ],
+      "references": [
+        "https://github.com/jameshyojaelee/lab-skills/blob/b7f1191dc7b210219a7806d262cc931076ad6055/skills/gel-quant/SKILL.md"
+      ],
+      "description": "Quantify bands on PAGE or agarose gel images: ligation or product efficiencies, relative amounts and pmol from standards, with saturation bounds. Not for western blots.",
+      "keywords": [
+        "gel quantification",
+        "band intensity",
+        "densitometry",
+        "ligation efficiency",
+        "PAGE",
+        "agarose",
+        "saturation",
+        "Image Lab"
+      ],
+      "inputs": [
+        "Gel image (Image Lab .scn or TIFF) and YAML lane description"
+      ],
+      "outputs": [
+        "Band fits, efficiency metrics, pmol estimates and figures"
+      ],
+      "software": [
+        "Python",
+        "NumPy",
+        "SciPy",
+        "matplotlib"
+      ],
+      "requirements": [
+        "Lane map and band species supplied by the user",
+        "Single-lab repository; configs and examples reflect its own experiments"
+      ],
+      "license": "No licence specified in the reviewed revision"
     }
   ]
 }
