@@ -26244,6 +26244,334 @@
         "Single-lab repository; configs and examples reflect its own experiments"
       ],
       "license": "No licence specified in the reviewed revision"
+    },
+    {
+      "id": "k-dense:primer-design",
+      "source": "k-dense",
+      "name": "primer-design",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/primer-design/SKILL.md"
+      ],
+      "description": "Design and audit PCR and RT-qPCR primers with Primer3: exon-junction and isoform-specific assays, variant masking, multiplex checks and local BLAST off-target screens.",
+      "keywords": [
+        "primer design",
+        "Primer3",
+        "RT-qPCR",
+        "PCR",
+        "exon junction",
+        "off-target",
+        "in silico PCR",
+        "Primer-BLAST"
+      ],
+      "inputs": [
+        "Target sequence or gene coordinates and assay constraints"
+      ],
+      "outputs": [
+        "Ranked primer pairs with thermodynamics and off-target report"
+      ],
+      "software": [
+        "primer3-py",
+        "BLAST+ (optional)"
+      ],
+      "requirements": [
+        "Runs locally; network only for installation or reference retrieval"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:alphagenome",
+      "source": "k-dense",
+      "name": "alphagenome",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "epigenomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/alphagenome/SKILL.md"
+      ],
+      "description": "Score variant effects with AlphaGenome: precomputed Atlas scores for GRCh38 SNVs and on-demand expression, chromatin, splicing and contact predictions for human and mouse.",
+      "keywords": [
+        "AlphaGenome",
+        "variant effect prediction",
+        "regulatory variants",
+        "splicing",
+        "in silico mutagenesis",
+        "GRCh38",
+        "mm10"
+      ],
+      "inputs": [
+        "Genomic variants or sequence windows (GRCh38 or mm10)"
+      ],
+      "outputs": [
+        "Variant effect scores and predicted tracks"
+      ],
+      "software": [
+        "alphagenome"
+      ],
+      "requirements": [
+        "Free non-commercial AlphaGenome API key",
+        "Sends sequences or variants to an external service (Google)"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:genomic-intelligence",
+      "source": "k-dense",
+      "name": "genomic-intelligence",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "epigenomics"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/genomic-intelligence/SKILL.md"
+      ],
+      "description": "Predict promoters, splice sites, enhancer activity, chromatin state, expression and gene structure from DNA sequence with hosted DNA language models via REST API or MCP.",
+      "keywords": [
+        "DNA language model",
+        "promoter prediction",
+        "splice site",
+        "enhancer",
+        "chromatin state",
+        "gene annotation",
+        "expression prediction"
+      ],
+      "inputs": [
+        "DNA sequence, gene symbol or genomic region"
+      ],
+      "outputs": [
+        "Predicted regulatory features and expression"
+      ],
+      "software": [
+        "requests"
+      ],
+      "requirements": [
+        "Hosted service; API key for the full tier",
+        "Sends sequences or variants to an external service"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:pacsomatic",
+      "source": "k-dense",
+      "name": "pacsomatic",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "workflow-management"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/pacsomatic/SKILL.md"
+      ],
+      "description": "Prepare and launch nf-core/pacsomatic tumour-normal PacBio HiFi somatic variant workflows from unaligned BAMs, with samplesheets, pinned launches and Slurm or LSF submission.",
+      "keywords": [
+        "nf-core",
+        "pacsomatic",
+        "PacBio HiFi",
+        "long reads",
+        "somatic variants",
+        "tumour-normal",
+        "Nextflow",
+        "Slurm"
+      ],
+      "inputs": [
+        "Matched tumour-normal PacBio HiFi unaligned BAMs"
+      ],
+      "outputs": [
+        "Nextflow launch artifacts and somatic variant results"
+      ],
+      "software": [
+        "Nextflow",
+        "nf-core/pacsomatic"
+      ],
+      "requirements": [
+        "Nextflow and a container runtime; HPC scheduler optional"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:phylogenetics",
+      "source": "k-dense",
+      "name": "phylogenetics",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "computational-tools"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/phylogenetics/SKILL.md"
+      ],
+      "description": "Build and analyse phylogenetic trees: MAFFT alignment, IQ-TREE maximum likelihood with ModelFinder and branch support, FastTree, and ETE3 summaries for gene and protein families.",
+      "keywords": [
+        "phylogenetics",
+        "MAFFT",
+        "IQ-TREE",
+        "FastTree",
+        "ModelFinder",
+        "multiple sequence alignment",
+        "ETE3"
+      ],
+      "inputs": [
+        "Homologous nucleotide or protein sequences"
+      ],
+      "outputs": [
+        "Alignments, maximum-likelihood trees and tree summaries"
+      ],
+      "software": [
+        "MAFFT",
+        "IQ-TREE",
+        "FastTree",
+        "ETE3"
+      ],
+      "requirements": [
+        "Command-line aligners and tree builders installed locally"
+      ],
+      "license": "Skill metadata states Unknown; repository licence MIT"
+    },
+    {
+      "id": "k-dense:opentrons-integration",
+      "source": "k-dense",
+      "name": "opentrons-integration",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/opentrons-integration/SKILL.md"
+      ],
+      "description": "Write, review, migrate, simulate and troubleshoot Opentrons Python Protocol API v2 protocols for Flex and OT-2 liquid-handling robots.",
+      "keywords": [
+        "Opentrons",
+        "OT-2",
+        "Flex",
+        "liquid handling",
+        "lab automation",
+        "protocol API",
+        "pipetting robot"
+      ],
+      "inputs": [
+        "Liquid-handling procedure, deck layout and labware"
+      ],
+      "outputs": [
+        "Simulated Opentrons protocol"
+      ],
+      "software": [
+        "opentrons"
+      ],
+      "requirements": [
+        "Opentrons Flex or OT-2 hardware for physical runs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:pylabrobot",
+      "source": "k-dense",
+      "name": "pylabrobot",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/pylabrobot/SKILL.md"
+      ],
+      "description": "Develop and review vendor-agnostic PyLabRobot liquid-handling plans, resources and offline simulations, keeping physical execution behind an explicit operator safety gate.",
+      "keywords": [
+        "PyLabRobot",
+        "lab automation",
+        "liquid handling",
+        "Hamilton",
+        "Tecan",
+        "Opentrons",
+        "simulation"
+      ],
+      "inputs": [
+        "Liquid-handling plan and device configuration"
+      ],
+      "outputs": [
+        "Simulated PyLabRobot protocol"
+      ],
+      "software": [
+        "PyLabRobot"
+      ],
+      "requirements": [
+        "Device-specific extras and operator approval for physical runs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "k-dense:lab-hardware-cad",
+      "source": "k-dense",
+      "name": "lab-hardware-cad",
+      "revision": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "areas": [],
+      "kinds": [],
+      "categories": [
+        "lab-operations"
+      ],
+      "references": [
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/lab-hardware-cad/SKILL.md"
+      ],
+      "description": "Design custom lab hardware as parametric build123d models with checked SLAS and optics interfaces, exporting STEP, STL and DXF for 3D printing, CNC or laser cutting.",
+      "keywords": [
+        "3D printing",
+        "CAD",
+        "build123d",
+        "STL",
+        "STEP",
+        "microplate holder",
+        "tube rack",
+        "microfluidics",
+        "optomechanics",
+        "lab hardware"
+      ],
+      "inputs": [
+        "Part requirements and mating labware or vendor dimensions"
+      ],
+      "outputs": [
+        "Parametric Python model with STEP, STL and DXF files"
+      ],
+      "software": [
+        "build123d",
+        "matplotlib"
+      ],
+      "requirements": [
+        "Runs locally after installation"
+      ],
+      "license": "MIT"
     }
   ]
 }

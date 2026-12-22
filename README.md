@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**899 skills · 14 MCP servers · 44 sources**
+**907 skills · 14 MCP servers · 44 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -127,7 +127,7 @@ the source and the full ID before choosing one.
 | [NCI Imaging Data Commons](https://github.com/ImagingDataCommons/imaging-data-commons-skill) | 1 | 2026-12-15 |
 | [Jadense AI](https://github.com/jadense-ai/jds-figure) | 1 | 2026-12-18 |
 | [jameshyojaelee Lab Skills](https://github.com/jameshyojaelee/lab-skills) | 5 | 2026-12-20 |
-| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 152 | 2026-12-13 |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 160 | 2026-12-13 |
 | [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 37 | 2026-12-15 |
 | [KalarisLabs Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) | 2 | 2026-12-18 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 194 | 2026-12-13 |
@@ -155,7 +155,7 @@ the source and the full ID before choosing one.
 | [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 2 | 2026-12-18 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
 | [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 2 | 2026-12-18 |
-| **Total** | **913** | |
+| **Total** | **921** | |
 
 <!-- END SOURCE COUNTS -->
 

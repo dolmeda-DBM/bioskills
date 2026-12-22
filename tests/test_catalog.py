@@ -44,6 +44,17 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_k_dense_december_additions(self):
+        rows = {r["name"]: r for r in self.data["entries"] if r["source"] == "k-dense"}
+        for name in ['alphagenome', 'genomic-intelligence', 'lab-hardware-cad', 'opentrons-integration', 'pacsomatic', 'phylogenetics', 'primer-design', 'pylabrobot']:
+            row = rows[name]
+            self.assertEqual(row["references"], [
+                f"https://github.com/K-Dense-AI/scientific-agent-skills/blob/{row['revision']}/skills/{name}/SKILL.md"
+            ])
+        self.assertNotIn("dhdna-profiler", rows)
+        matches = list(bioskills.search(self.data, "primer design", source="k-dense"))
+        self.assertIn("k-dense:primer-design", [m["id"] for m in matches[:3]])
+
     def test_jameshyojaelee_lab_skills_scope(self):
         source = "jameshyojaelee-lab-skills"
         rows = [r for r in self.data["entries"] if r["source"] == source]
