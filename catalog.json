@@ -26572,6 +26572,468 @@
         "Runs locally after installation"
       ],
       "license": "MIT"
+    },
+    {
+      "id": "clawbio:seq-wrangler",
+      "source": "clawbio",
+      "name": "seq-wrangler",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#seq-wrangler"
+      ],
+      "description": "NGS read QC, alignment and BAM processing: FastQC, BWA, Bowtie2 or Minimap2, SAMtools and MultiQC from FASTQ to BAM.",
+      "categories": [
+        "genomics",
+        "data-preparation-qc"
+      ],
+      "keywords": [
+        "FASTQ",
+        "read alignment",
+        "BAM",
+        "BWA",
+        "Bowtie2",
+        "Minimap2",
+        "SAMtools",
+        "MultiQC"
+      ],
+      "inputs": [
+        "FASTQ files"
+      ],
+      "outputs": [
+        "Sorted, indexed BAM files and QC reports"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:ena-fetch",
+      "source": "clawbio",
+      "name": "ena-fetch",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#ena-fetch"
+      ],
+      "description": "Query metadata and download sequencing data from the European Nucleotide Archive by study, run, experiment or sample accession, with nf-core-ready sample sheets.",
+      "categories": [
+        "databases"
+      ],
+      "keywords": [
+        "ENA",
+        "SRA",
+        "FASTQ download",
+        "accessions",
+        "public sequencing data",
+        "nf-core samplesheet"
+      ],
+      "inputs": [
+        "ENA or SRA accessions"
+      ],
+      "outputs": [
+        "Run lists, FASTQ links and metadata.tsv"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:ncbi-datasets",
+      "source": "clawbio",
+      "name": "ncbi-datasets",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#ncbi-datasets"
+      ],
+      "description": "Download genomes, genes, virus sequences and taxonomy data from NCBI with the datasets and dataformat command-line tools.",
+      "categories": [
+        "databases",
+        "genomics"
+      ],
+      "keywords": [
+        "NCBI Datasets",
+        "RefSeq",
+        "GenBank",
+        "genome download",
+        "gene data",
+        "taxonomy"
+      ],
+      "inputs": [
+        "Taxon, accession or gene identifiers"
+      ],
+      "outputs": [
+        "Genome, gene and sequence packages"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:genome-build-check",
+      "source": "clawbio",
+      "name": "genome-build-check",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#genome-build-check"
+      ],
+      "description": "Tell whether a human VCF is on GRCh37 or GRCh38 from contig lengths, positions and header text, showing the evidence and refusing to guess.",
+      "categories": [
+        "genomics",
+        "data-preparation-qc"
+      ],
+      "keywords": [
+        "genome build",
+        "GRCh37",
+        "GRCh38",
+        "hg19",
+        "hg38",
+        "VCF",
+        "liftover check"
+      ],
+      "inputs": [
+        "Human VCF file"
+      ],
+      "outputs": [
+        "Genome build call with supporting evidence"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:crispr-screen-triage",
+      "source": "clawbio",
+      "name": "crispr-screen-triage",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#crispr-screen-triage"
+      ],
+      "description": "Rank CRISPR screen hits deterministically from local guide-level count tables.",
+      "categories": [
+        "genomics",
+        "statistics"
+      ],
+      "keywords": [
+        "CRISPR screen",
+        "pooled screen",
+        "guide counts",
+        "hit ranking",
+        "depletion",
+        "enrichment"
+      ],
+      "inputs": [
+        "Guide-level count tables"
+      ],
+      "outputs": [
+        "Ranked gene hits"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:omics-target-evidence-mapper",
+      "source": "clawbio",
+      "name": "omics-target-evidence-mapper",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics",
+        "clinical-research"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#omics-target-evidence-mapper"
+      ],
+      "description": "Aggregate public target-level evidence across omics and translational sources, including literature and trials, for research triage.",
+      "categories": [
+        "drug-discovery",
+        "pathways-and-multiomics"
+      ],
+      "keywords": [
+        "target evidence",
+        "gene-disease association",
+        "translational research",
+        "clinical trials",
+        "target triage"
+      ],
+      "inputs": [
+        "Gene or target list"
+      ],
+      "outputs": [
+        "Evidence map per target"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:target-validation-scorer",
+      "source": "clawbio",
+      "name": "target-validation-scorer",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "clinical-research"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#target-validation-scorer"
+      ],
+      "description": "Score drug targets on graded evidence and return GO or NO-GO decisions for discovery campaigns.",
+      "categories": [
+        "drug-discovery"
+      ],
+      "keywords": [
+        "target validation",
+        "evidence grading",
+        "drug discovery",
+        "decision support",
+        "GO/NO-GO"
+      ],
+      "inputs": [
+        "Candidate targets"
+      ],
+      "outputs": [
+        "Evidence-graded validation scores"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:illumina-bridge",
+      "source": "clawbio",
+      "name": "illumina-bridge",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#illumina-bridge"
+      ],
+      "description": "Import Illumina DRAGEN result bundles exported from ICA for local tertiary analysis and downstream routing.",
+      "categories": [
+        "genomics",
+        "data-preparation-qc"
+      ],
+      "keywords": [
+        "Illumina",
+        "DRAGEN",
+        "ICA",
+        "tertiary analysis",
+        "VCF"
+      ],
+      "inputs": [
+        "DRAGEN-exported result bundles"
+      ],
+      "outputs": [
+        "Normalised local inputs for downstream analysis"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:struct-predictor",
+      "source": "clawbio",
+      "name": "struct-predictor",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "proteomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#struct-predictor"
+      ],
+      "description": "Predict protein and complex structures offline with Boltz-2 or OpenFold3, reporting per-residue pLDDT and PAE confidence with figures.",
+      "categories": [
+        "structural-biology"
+      ],
+      "keywords": [
+        "protein structure prediction",
+        "Boltz-2",
+        "OpenFold3",
+        "pLDDT",
+        "PAE",
+        "protein complex"
+      ],
+      "inputs": [
+        "YAML with one or more protein chains"
+      ],
+      "outputs": [
+        "Predicted structures and confidence report"
+      ],
+      "license": "MIT",
+      "requirements": [
+        "Runs locally; GPU recommended"
+      ]
+    },
+    {
+      "id": "clawbio:analyze-fasta",
+      "source": "clawbio",
+      "name": "analyze-fasta",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#analyze-fasta"
+      ],
+      "description": "Compute sequence metrics for a nucleotide or protein FASTA with Biopython: GC content, ORFs, molecular weight, pI and GRAVY.",
+      "categories": [
+        "genomics",
+        "proteomics"
+      ],
+      "keywords": [
+        "FASTA",
+        "Biopython",
+        "GC content",
+        "ORF",
+        "isoelectric point",
+        "GRAVY",
+        "protein properties"
+      ],
+      "inputs": [
+        "FASTA file"
+      ],
+      "outputs": [
+        "Markdown report and JSON metrics"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:nfcore-rnastructurome-wrapper",
+      "source": "clawbio",
+      "name": "nfcore-rnastructurome-wrapper",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#nfcore-rnastructurome-wrapper"
+      ],
+      "description": "Run nf-core/rnastructurome for chemical-probing RNA structure analysis (SHAPE or DMS) from FASTQ to reactivities and secondary structures.",
+      "categories": [
+        "epigenomics",
+        "workflow-management"
+      ],
+      "keywords": [
+        "RNA structure",
+        "SHAPE",
+        "DMS",
+        "chemical probing",
+        "nf-core",
+        "Nextflow",
+        "secondary structure"
+      ],
+      "inputs": [
+        "Chemical-probing FASTQ files"
+      ],
+      "outputs": [
+        "Per-base reactivity and structure predictions"
+      ],
+      "license": "MIT",
+      "software": [
+        "Nextflow",
+        "nf-core/rnastructurome"
+      ]
+    },
+    {
+      "id": "clawbio:bio-orchestrator",
+      "source": "clawbio",
+      "name": "bio-orchestrator",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "planning"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#bio-orchestrator"
+      ],
+      "description": "Route bioinformatics requests to specialised ClawBio skills, with file-type detection, analysis planning, reports and reproducibility export.",
+      "categories": [
+        "workflow-management",
+        "reproducibility"
+      ],
+      "keywords": [
+        "orchestration",
+        "analysis planning",
+        "workflow routing",
+        "reproducibility"
+      ],
+      "inputs": [
+        "Analysis request and data files"
+      ],
+      "outputs": [
+        "Analysis plan and routed results"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "clawbio:busco-assessor",
+      "source": "clawbio",
+      "name": "busco-assessor",
+      "revision": "sha256:f5c48d03bd63f8e5aec8722a33b975b2dead0da3636a4e54f2a6f8288da2bd67",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "references": [
+        "https://clawbio.ai/skills.html#busco-assessor"
+      ],
+      "description": "Assess genome, transcriptome or proteome completeness with BUSCO v6, choosing the lineage from the organism description.",
+      "categories": [
+        "genomics",
+        "data-preparation-qc"
+      ],
+      "keywords": [
+        "BUSCO",
+        "assembly completeness",
+        "transcriptome QC",
+        "OrthoDB",
+        "lineage"
+      ],
+      "inputs": [
+        "Genome, transcriptome or protein FASTA"
+      ],
+      "outputs": [
+        "BUSCO completeness report"
+      ],
+      "license": "MIT",
+      "software": [
+        "BUSCO"
+      ]
     }
   ]
 }

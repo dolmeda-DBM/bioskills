@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**907 skills · 14 MCP servers · 44 sources**
+**920 skills · 14 MCP servers · 44 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -120,7 +120,7 @@ the source and the full ID before choosing one.
 | [BenchAid](https://github.com/farnunglab/benchaid) | 8 | 2026-12-13 |
 | [Bile Acid MS-MS Annotation](https://github.com/wilhan-nunes/bile-acid-msms-annotation) | 1 | 2026-12-19 |
 | [Citation Snowball](https://github.com/Andy-LZH/citation-snowball) | 1 | 2026-12-19 |
-| [ClawBio](https://clawbio.ai/skills.html) | 86 | 2026-12-13 |
+| [ClawBio](https://clawbio.ai/skills.html) | 99 | 2026-12-13 |
 | [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 9 | 2026-12-13 |
 | [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 1 | 2026-12-13 |
 | [Google DeepMind Science Skills](https://github.com/google-deepmind/science-skills) | 36 | 2026-12-18 |
@@ -155,7 +155,7 @@ the source and the full ID before choosing one.
 | [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 2 | 2026-12-18 |
 | [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 10 | 2026-12-17 |
 | [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 2 | 2026-12-18 |
-| **Total** | **921** | |
+| **Total** | **934** | |
 
 <!-- END SOURCE COUNTS -->
 

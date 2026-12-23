@@ -44,6 +44,15 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_clawbio_december_additions(self):
+        rows = {r["name"]: r for r in self.data["entries"] if r["source"] == "clawbio"}
+        for name in ['analyze-fasta', 'bio-orchestrator', 'busco-assessor', 'crispr-screen-triage', 'ena-fetch', 'genome-build-check', 'illumina-bridge', 'ncbi-datasets', 'nfcore-rnastructurome-wrapper', 'omics-target-evidence-mapper', 'seq-wrangler', 'struct-predictor', 'target-validation-scorer']:
+            self.assertEqual(rows[name]["references"], ["https://clawbio.ai/skills.html#" + name])
+        for name in ("genome-match", "recombinator", "claw-metagenomics"):
+            self.assertNotIn(name, rows)
+        matches = list(bioskills.search(self.data, "GRCh37 GRCh38", source="clawbio"))
+        self.assertIn("clawbio:genome-build-check", [m["id"] for m in matches[:3]])
+
     def test_k_dense_december_additions(self):
         rows = {r["name"]: r for r in self.data["entries"] if r["source"] == "k-dense"}
         for name in ['alphagenome', 'genomic-intelligence', 'lab-hardware-cad', 'opentrons-integration', 'pacsomatic', 'phylogenetics', 'primer-design', 'pylabrobot']:
