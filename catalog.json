@@ -220,6 +220,11 @@
       "label": "jameshyojaelee Lab Skills",
       "url": "https://github.com/jameshyojaelee/lab-skills",
       "checked_at": "2026-12-20T10:34:41+00:00"
+    },
+    "mywb": {
+      "label": "MyWB",
+      "url": "https://github.com/MasaakiU/MyWB-releases",
+      "checked_at": "2026-12-25T05:11:10+00:00"
     }
   },
   "entries": [
@@ -27034,6 +27039,58 @@
       "software": [
         "BUSCO"
       ]
+    },
+    {
+      "id": "mywb:MyWB-releases",
+      "source": "mywb",
+      "name": "MyWB-releases",
+      "revision": "cb381fb730da1f423173fda4d0ed935fe78cbdb4",
+      "areas": [
+        "imaging",
+        "proteomics"
+      ],
+      "kinds": [
+        "mcp-server"
+      ],
+      "categories": [
+        "proteomics",
+        "visualization"
+      ],
+      "references": [
+        "https://github.com/MasaakiU/MyWB-releases/blob/cb381fb730da1f423173fda4d0ed935fe78cbdb4/README.md"
+      ],
+      "description": "MCP connection to the MyWB desktop app for western blots and gels: crop, label, quantify bands, assemble panels and export editable SVG or PowerPoint figures.",
+      "keywords": [
+        "MyWB",
+        "western blot",
+        "gel images",
+        "band quantification",
+        "densitometry",
+        "band detection",
+        "figure assembly",
+        "PowerPoint",
+        "Model Context Protocol"
+      ],
+      "inputs": [
+        "Western blot or gel images open in MyWB"
+      ],
+      "outputs": [
+        "Labelled figures",
+        "Band quantification",
+        "Editable .gel.svg files"
+      ],
+      "software": [
+        "MyWB 0.7.0+"
+      ],
+      "requirements": [
+        "macOS 15+ or 64-bit Windows 10/11; no Linux build",
+        "Closed-source app; online licence check at least every 30 days for quantification and MCP access",
+        "The connected assistant may send blot images to its provider"
+      ],
+      "execution": [
+        "Local connection to the running desktop app"
+      ],
+      "license": "Proprietary (MyWB License 2.4); free for academic and internal research use"
     }
   ]
 }

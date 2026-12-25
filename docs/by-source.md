@@ -833,6 +833,10 @@
 
 - **`mobility-manuscripts`** — Plan or critique engineering manuscripts on vehicles, transport and wireless communications, not biomedical research. Check the argument against the supplied results. Mobility Manuscripts · [Repository](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts/blob/1fde732501df472a56fa0d6d8285e2ddedaa56e9/skills/mobility-manuscripts/SKILL.md)
 
+## MyWB (1)
+
+- **`MyWB-releases`** — MCP connection to the MyWB desktop app for western blots and gels: crop, label, quantify bands, assemble panels and export editable SVG or PowerPoint figures. MyWB · [Repository](https://github.com/MasaakiU/MyWB-releases/blob/cb381fb730da1f423173fda4d0ed935fe78cbdb4/README.md)
+
 ## NCI Imaging Data Commons (1)
 
 - **`imaging-data-commons`** — Find public cancer images by site or modality. Preview DICOM series, check provenance and reuse licences, and download images. Official IDC skill 1.9.0 for IDC v25. NCI Imaging Data Commons · [Repository](https://github.com/ImagingDataCommons/imaging-data-commons-skill/blob/e68606778115947ebb65dfcd963e5a4ea66725d7/SKILL.md)

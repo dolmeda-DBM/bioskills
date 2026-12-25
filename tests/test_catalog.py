@@ -44,6 +44,14 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_mywb_mcp_reference(self):
+        rows = [r for r in self.data["entries"] if r["source"] == "mywb"]
+        self.assertEqual([r["name"] for r in rows], ["MyWB-releases"])
+        self.assertEqual(rows[0]["kinds"], ["mcp-server"])
+        self.assertIn("Proprietary", rows[0]["license"])
+        matches = list(bioskills.search(self.data, "western blot"))
+        self.assertIn(rows[0]["id"], [m["id"] for m in matches[:3]])
+
     def test_clawbio_december_additions(self):
         rows = {r["name"]: r for r in self.data["entries"] if r["source"] == "clawbio"}
         for name in ['analyze-fasta', 'bio-orchestrator', 'busco-assessor', 'crispr-screen-triage', 'ena-fetch', 'genome-build-check', 'illumina-bridge', 'ncbi-datasets', 'nfcore-rnastructurome-wrapper', 'omics-target-evidence-mapper', 'seq-wrangler', 'struct-predictor', 'target-validation-scorer']:
