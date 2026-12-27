@@ -114,10 +114,10 @@ the source and the full ID before choosing one.
 
 | Original source | GitHub stars | Entries | Source checked (UTC date) |
 |---|---:|---:|---|
-| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | 61,943 | 1 | 2026-12-25 |
+| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | 61,945 | 1 | 2026-12-25 |
 | [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 863 | 2 | 2026-12-13 |
 | [Adaptyv Bio Protein Design Skills](https://github.com/adaptyvbio/protein-design-skills) | 178 | 24 | 2026-12-15 |
-| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,682 | 1 | 2026-12-15 |
+| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,683 | 1 | 2026-12-15 |
 | [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 704 | 4 | 2026-12-13 |
 | [ARIS - Auto-Research-In-Sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,383 | 99 | 2026-12-15 |
 | [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 0 | 2 | 2026-12-13 |
@@ -132,7 +132,7 @@ the source and the full ID before choosing one.
 | [NCI Imaging Data Commons](https://github.com/ImagingDataCommons/imaging-data-commons-skill) | 64 | 1 | 2026-12-15 |
 | [Jadense AI](https://github.com/jadense-ai/jds-figure) | 45 | 1 | 2026-12-18 |
 | [jameshyojaelee Lab Skills](https://github.com/jameshyojaelee/lab-skills) | 1 | 5 | 2026-12-20 |
-| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,883 | 160 | 2026-12-13 |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,884 | 160 | 2026-12-13 |
 | [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 107 | 37 | 2026-12-15 |
 | [KalarisLabs Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) | 340 | 2 | 2026-12-18 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 1,096 | 194 | 2026-12-13 |
@@ -149,7 +149,7 @@ the source and the full ID before choosing one.
 | [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 13,316 | 45 | 2026-12-13 |
 | [OptimusKG - Zitnik Lab at Harvard Medical School](https://github.com/mims-harvard/OptimusKG) | 171 | 2 | 2026-12-17 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 306 | 1 | 2026-12-13 |
-| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1,252 | 1 | 2026-12-13 |
+| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1,253 | 1 | 2026-12-13 |
 | [Patsnap Life Sciences](https://github.com/patsnap/lifescience-plugin) | 2 | 2 | 2026-12-25 |
 | [Rebuttal Skill by TobiasLee](https://github.com/TobiasLee/Rebuttal-Skill) | 536 | 1 | 2026-12-17 |
 | [Researcher Skills by Vadym Khodak](https://github.com/vadym-khodak/researcher-skills) | 18 | 28 | 2026-12-16 |
