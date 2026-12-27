@@ -26,7 +26,7 @@
   {"query":"Look up proteins in UniProt", "expect":["openai-life-science:uniprot-skill"]},
   {"query":"Gene Ontology annotations", "expect":["openai-life-science:quickgo-skill"]},
   {"query":"Pathway enrichment analysis", "expect":["k-dense:pathway-enrichment"]},
-  {"query":"How do I annotate variants in a VCF?", "expect":["clawbio:vcf-annotator"]},
+  {"query":"How do I annotate variants in a VCF?", "expect":["clawbio:vcf-annotator"], "top":5},
   {"query":"Genome-wide association studies in GWAS Catalog", "expect":["openai-life-science:gwas-catalog-skill"]},
   {"query":"Clinical trial search", "expect":["labclaw:clinical-trials-search"]},
   {"query":"Clinical trial design", "expect":["labclaw:tooluniverse-clinical-trial-design"]},

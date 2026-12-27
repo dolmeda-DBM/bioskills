@@ -216,6 +216,9 @@ def _source_page(data):
         source_link = ""
         if source.get("url"):
             source_link = f' · <a class="source-link" href="{_text(source["url"])}">Source</a>'
+        stars = getattr(data, "stars", {"stars": {}})["stars"].get(source_id)
+        if stars is not None:
+            source_link += f" · {stars:,} GitHub stars"
         checked = source.get("checked_at", "")
         checked_text = f" · checked { _text(str(checked)[:10]) }" if checked else ""
         cards = "\n".join(

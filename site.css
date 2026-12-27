@@ -144,6 +144,11 @@ fieldset p { font-size: .85rem; color: var(--muted); margin: .15rem 0 .4rem }
 h2 { font-size: 1.55rem; letter-spacing: -.035em; scroll-margin-top: 1rem }
 #share { gap: .45rem; min-height: 40px; font-size: .91rem }
 #selection, .tags, .links { flex-wrap: wrap; gap: .5rem }
+.order { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin-top: .6rem; font-size: .91rem }
+.order label { font-weight: 650 }
+.order select { width: auto; margin: 0; padding: .4rem .5rem }
+.order p { flex: 1 1 18rem; color: var(--muted); font-size: .85rem }
+.stars { margin-left: .75rem; color: var(--ink); font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums }
 #selection:not(:empty) { margin-top: .75rem }
 #selection button { font-size: .86rem; padding: .38rem .55rem; overflow-wrap: anywhere; text-align: left }
 #selection .chip { background: #e0f6f1; color: #04534d; border-radius: .3rem }

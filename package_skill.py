@@ -1,10 +1,10 @@
-"""Generate the data manifest and identical five-file downloads for each catalogue release."""
+"""Generate the data manifest and identical six-file downloads for each catalogue release."""
 
 from io import BytesIO
 import json
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
-from bioskills import FILES, hashes, requirements, snapshot
+from bioskills import FILES, manifest_text, requirements, snapshot
 
 
 def sync_counts(root, data, write=False):
@@ -23,7 +23,7 @@ def sync_counts(root, data, write=False):
 def sync_downloads(root, write=False):
     files = {name: (root / name).read_bytes().decode() for name in FILES}
     sync_counts(root, snapshot(files), write)
-    manifest = json.dumps({"version": 1, "sha256": hashes(files)}, indent=2) + "\n"
+    manifest = manifest_text(files)
     if write:
         (root / "manifest.json").write_bytes(manifest.encode())
     requirements((root / "manifest.json").read_bytes() == manifest.encode(),

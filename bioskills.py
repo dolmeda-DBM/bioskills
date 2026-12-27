@@ -53,6 +53,10 @@ KINDS = {
 }
 
 
+SORTS = ("stars", "relevance")
+NO_STARS = {"checked_at": None, "stars": {}}
+
+
 def load_categories(path=None):
     """Load editorial category labels from the adjacent JSON file.
 
@@ -90,7 +94,22 @@ def requirements(ok, message):
 def load_catalog(path):
     path = Path(path)
     data = json.loads(path.read_text(encoding="utf-8"))
-    return validate_catalog(data, load_categories(path.parent / "categories.json"))
+    data = validate_catalog(data, load_categories(path.parent / "categories.json"))
+    data.stars = validate_stars(json.loads(read_file(path.parent, "stars.json")), data["sources"])
+    return data
+
+
+def validate_stars(value, sources):
+    """GitHub stars of each source repository, kept outside the catalogue schema."""
+    requirements(isinstance(value, dict) and set(value) == {"checked_at", "stars"}
+                 and isinstance(value["stars"], dict), "invalid stars file")
+    requirements(value["checked_at"] is None
+                 or datetime.fromisoformat(value["checked_at"]).tzinfo is not None,
+                 "missing stars date timezone")
+    for sid, count in value["stars"].items():
+        requirements(sid in sources and type(count) is int and count >= 0,
+                     f"invalid stars: {sid}")
+    return value
 
 
 def validate_catalog(data, categories):
@@ -208,7 +227,13 @@ def validate_catalog(data, categories):
 
 def with_source(data, row):
     source = data["sources"][row["source"]]
-    return {**row, "source_label": source["label"], "source_url": source["url"]}
+    return {**row, "source_label": source["label"], "source_url": source["url"],
+            "repository_stars": repository_stars(data, row["source"])}
+
+
+def repository_stars(data, sid):
+    """Return the last recorded count, or None when it is unknown."""
+    return getattr(data, "stars", NO_STARS)["stars"].get(sid)
 
 
 def _words(text):
@@ -328,8 +353,14 @@ def _ranker(query, labels, sources, terms=None):
     return score
 
 
-def search(data, query="", area=None, kind=None, source=None, categories=None, limit=None):
-    """Return matching entries by relevance, then by stable source-qualified ID."""
+def search(data, query="", area=None, kind=None, source=None, categories=None, limit=None,
+           sort="stars"):
+    """Return matches by repository stars, then relevance, then source-qualified ID.
+
+    Entries from one repository share its stars, so relevance orders them.
+    Unknown counts come last. Use sort="relevance" to ignore stars.
+    """
+    requirements(sort in SORTS, f"unknown sort: {sort}")
     if isinstance(categories, str):
         categories = [categories]
     labels = getattr(data, "category_labels", data.get("categories", {}))
@@ -343,19 +374,23 @@ def search(data, query="", area=None, kind=None, source=None, categories=None, l
             continue
         points = score(row) if score else 1
         if points:
-            ranked.append((-points, row["id"], row))
-    for _, _, row in sorted(ranked)[:limit]:
+            stars = repository_stars(data, row["source"]) if sort == "stars" else None
+            ranked.append((-1 if stars is None else stars, points, row))
+    ranked.sort(key=lambda hit: (-hit[0], -hit[1], hit[2]["id"]))
+    for _, _, row in ranked[:limit]:
         yield with_source(data, row)
 
 
 def render_counts(data):
     counts = Counter(row["source"] for row in data["entries"])
-    lines = [BEGIN, "", "| Original source | Entries | Source checked (UTC date) |",
-             "|---|---:|---|"]
+    lines = [BEGIN, "", "| Original source | GitHub stars | Entries | Source checked (UTC date) |",
+             "|---|---:|---:|---|"]
     for sid, source in sorted(data["sources"].items()):
-        lines.append(f"| [{source['label']}]({source['url']}) | {counts[sid]} "
+        stars = repository_stars(data, sid)
+        lines.append(f"| [{source['label']}]({source['url']}) "
+                     f"| {'unknown' if stars is None else format(stars, ',')} | {counts[sid]} "
                      f"| {source['checked_at'][:10]} |")
-    lines.extend([f"| **Total** | **{sum(counts.values())}** | |", "", END])
+    lines.extend([f"| **Total** | | **{sum(counts.values())}** | |", "", END])
     return "\n".join(lines)
 
 
@@ -437,7 +472,8 @@ def sync_markdown_views(data, root, write=False):
 
 # The only online operation is a fixed, query-independent set of HTTPS GETs.
 BASE = "https://raw.githubusercontent.com/dolmeda-DBM/bioskills/main/"
-FILES = {"catalog.json": 12_000_000, "categories.json": 200_000, "search_terms.json": 500_000}
+FILES = {"catalog.json": 12_000_000, "categories.json": 200_000, "search_terms.json": 500_000,
+         "stars.json": 100_000}
 INTERVAL = 86400
 INVALID = (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError,
            OverflowError, HTTPException, RuntimeError)
@@ -461,10 +497,35 @@ def hashes(files):
     return {name: sha256(files[name].encode()).hexdigest() for name in FILES}
 
 
+def manifest_text(files):
+    """Keep "sha256" to the three original files: earlier versions reject any other."""
+    digests = hashes(files)
+    stars = digests.pop("stars.json")
+    return json.dumps({"version": 1, "sha256": digests, "stars_sha256": stars}, indent=2) + "\n"
+
+
+def read_manifest(text):
+    manifest = json.loads(text)
+    expected = {**manifest["sha256"], "stars.json": manifest["stars_sha256"]}
+    requirements(manifest["version"] == 1 and len(manifest["sha256"]) == len(FILES) - 1
+                 and set(expected) == FILES.keys()
+                 and all(re.fullmatch("[0-9a-f]{64}", digest) for digest in expected.values()),
+                 "invalid manifest")
+    return expected
+
+
+def read_file(root, name):
+    path = Path(root) / name
+    if name == "stars.json" and not path.exists():
+        return json.dumps(NO_STARS)  # Installed from the earlier list of five files.
+    return path.read_bytes().decode()
+
+
 def snapshot(files):
     requirements(set(files) == FILES.keys(), "unexpected files")
     labels = validate_categories(json.loads(files["categories.json"]))
     data = validate_catalog(json.loads(files["catalog.json"]), labels)
+    data.stars = validate_stars(json.loads(files["stars.json"]), data["sources"])
     data.terms = json.loads(files["search_terms.json"])
     _tokenizer(data.terms)
     return data
@@ -496,7 +557,7 @@ def utc(stamp):
 
 def current_catalog(offline=False, refresh=False):
     now = int(time.time())
-    files = {name: (ROOT / name).read_bytes().decode() for name in FILES}
+    files = {name: read_file(ROOT, name) for name in FILES}
     data = snapshot(files)
     checked = attempted = 0
     failure = None
@@ -523,11 +584,7 @@ def current_catalog(offline=False, refresh=False):
     if not offline and (refresh or now - attempted >= INTERVAL):
         attempted = now
         try:
-            manifest = json.loads(fetch("manifest.json"))
-            requirements(manifest["version"] == 1 and set(manifest["sha256"]) == FILES.keys()
-                         and all(re.fullmatch("[0-9a-f]{64}", digest)
-                                 for digest in manifest["sha256"].values()), "invalid manifest")
-            expected = manifest["sha256"]
+            expected = read_manifest(fetch("manifest.json"))
             old = hashes(files)
             candidate = {name: files[name] if old[name] == expected[name] else fetch(name)
                          for name in FILES}
@@ -571,6 +628,7 @@ def current_catalog(offline=False, refresh=False):
         note += " Cache unavailable; this session only."
     return data, dict(status=status, origin=origin, checked_at=utc(checked),
                       attempted_at=utc(attempted), cache_written=saved,
+                      stars_checked_at=data.stars["checked_at"],
                       skills=count - servers, mcp_servers=servers, sources=sources,
                       message=summary + " " + note)
 
@@ -587,6 +645,8 @@ def main(argv=None):
     find.add_argument("--kind", choices=sorted(KINDS))
     find.add_argument("--source")
     find.add_argument("--category", dest="categories", action="append")
+    find.add_argument("--sort", choices=SORTS, default="stars",
+                      help="Order by repository stars (default) or by relevance alone")
     find.add_argument("--limit", type=int, help="Return at most this many ranked results")
     show = sub.add_parser("show")
     show.add_argument("id")
@@ -609,7 +669,7 @@ def main(argv=None):
             for category in args.categories or []:
                 requirements(category in category_labels, f"unknown category: {category}")
             output = list(search(data, args.query, args.area, args.kind, args.source,
-                                 args.categories, args.limit))
+                                 args.categories, args.limit, args.sort))
         elif args.command == "show":
             output = next((with_source(data, row) for row in data["entries"]
                            if args.id == row["id"]), None)

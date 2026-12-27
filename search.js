@@ -125,5 +125,11 @@
       .map(hit => hit.row);
   }
 
-  globalThis.BioSkillsSearch = Object.freeze({rank});
+  // Array sorting is stable, so ties keep the relevance order. Unknown counts go last.
+  function byStars(rows, stars) {
+    const count = row => stars[row.source] ?? -1;
+    return [...rows].sort((a, b) => count(b) - count(a));
+  }
+
+  globalThis.BioSkillsSearch = Object.freeze({rank, byStars});
 })();

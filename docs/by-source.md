@@ -6,6 +6,10 @@
 
 > **Disclaimer.** BioSkills only collects references to third-party skills and MCP servers. We have not evaluated or validated these tools. Inclusion does not imply endorsement. You use these tools at your own risk and are responsible for any consequences.
 
+## Academic Research Skills (1)
+
+- **`academic-paper-reviewer`** — Simulate peer review with five reviewer roles covering journal fit, methods, domain, other disciplines and counterarguments, then draft an editorial decision and revision plan. Academic Research Skills · [Repository](https://github.com/Imbad0202/academic-research-skills/blob/ad71031f8f5095a07526de73c65ce26b6b468c2b/academic-paper-reviewer/SKILL.md)
+
 ## Academic Writing Skills (2)
 
 - **`academic-writing-skills`** — Outline or revise a manuscript, check claims against the supplied evidence and align the abstract, supplements and responses to reviewers. Academic Writing Skills · [Repository](https://github.com/WenyuChiou/academic-writing-skills/blob/dda89236d43e40dbc47fb255a94cccee0b033e72/skills/academic-writing-skills/SKILL.md)
@@ -42,8 +46,9 @@
 
 - **`nextflow-development`** — Run nf-core/rnaseq, nf-core/sarek or nf-core/atacseq on local FASTQ files or public GEO/SRA data. Prepare sample sheets, test the pipeline and check outputs. Anthropic Knowledge Work Plugins · [Repository](https://github.com/anthropics/knowledge-work-plugins/blob/f25a35d97b8f776bae5361a19172c4d23b7694d6/bio-research/skills/nextflow-development/SKILL.md)
 
-## Anthropic Life Sciences (3)
+## Anthropic Life Sciences (4)
 
+- **`asset-comps`** — Map the competitors of a therapeutic asset in an indication: approved drugs, pipeline and adjacent mechanisms, researched by threat level in a cited report. Anthropic Life Sciences · [Repository](https://github.com/anthropics/life-sciences/blob/1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de/asset-comps/SKILL.md)
 - **`clinical-trial-forecast`** — Prepare forecasts for a proposed clinical trial. Anthropic Life Sciences · [Repository](https://github.com/anthropics/life-sciences/blob/b39023a486b5b8ae97a5aa4cc2913dd6d5a3951c/clinical-trial-forecast/SKILL.md)
 - **`clinical-trial-protocol-skill`** — Develop a clinical trial protocol from the study question and proposed design. Anthropic Life Sciences · [Repository](https://github.com/anthropics/life-sciences/blob/b39023a486b5b8ae97a5aa4cc2913dd6d5a3951c/clinical-trial-protocol-skill/SKILL.md)
 - **`scientific-problem-selection`** — Compare potential research problems before choosing a scientific question to pursue. Anthropic Life Sciences · [Repository](https://github.com/anthropics/life-sciences/blob/b39023a486b5b8ae97a5aa4cc2913dd6d5a3951c/scientific-problem-selection/SKILL.md)
@@ -189,6 +194,25 @@
 - **`pymol-structure-visualization`** — Visualise contacts between protein chains in PyMOL and summarise the interface as a network of interacting residues. Bioinformatics Agent Skills by ssinder · [Repository](https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/pymol-structure-visualization/SKILL.md)
 - **`scientific-figures`** — Prepare figures for a manuscript, from heatmaps and volcano plots to ROC curves, confusion matrices and SHAP summaries. Bioinformatics Agent Skills by ssinder · [Repository](https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/scientific-figures/SKILL.md)
 - **`single-cell-rnaseq`** — Filter and normalise single-cell RNA-seq data, identify variable genes, cluster cells and visualise annotated populations on a UMAP. Bioinformatics Agent Skills by ssinder · [Repository](https://github.com/ssinder/bioinformatics-agent-skills/blob/a1aa5073a1197ceffab2fc7cec6cd96920f98626/skills/single-cell-rnaseq/SKILL.md)
+
+## Biomedical AI Skills (16)
+
+- **`biomedical-mcp`** — Build MCP servers that query biomedical databases: tool design, GDC and TCGA access, GEO retrieval and variant evidence from CIViC, OncoKB and ClinVar. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/biomedical-mcp/SKILL.md)
+- **`cancer-multiomics`** — Analyse TCGA or GEO cancer cohorts: differential expression with DESeq2, somatic mutations, copy number, methylation and gene set enrichment. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/cancer-multiomics/SKILL.md)
+- **`checkpoint-biomarkers`** — Assess predictive biomarkers for immune checkpoint blockade: PD-L1 scoring, mutational burden, MSI and expression signatures, separating assays from RNA proxies. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/checkpoint-biomarkers/SKILL.md)
+- **`clinical-nlp`** — Extract information from clinical notes: entities, negation, temporal relations and adverse events, with UMLS or ICD-10 mapping and de-identification. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/clinical-nlp/SKILL.md)
+- **`computational-pathology`** — Process whole-slide histology images: tissue detection, tiling, stain normalisation, cell segmentation, tile embeddings and slide-level prediction. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/computational-pathology/SKILL.md)
+- **`drug-response`** — Fit dose-response curves, estimate IC50 and AUC, harmonise GDSC, CTRP and PRISM cell line data and predict drug sensitivity or find response biomarkers. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/drug-response/SKILL.md)
+- **`epigenomics`** — Analyse ATAC-seq and ChIP-seq: read filtering, peak calling, differential binding, motif enrichment, transcription factor activity and peak annotation. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/epigenomics/SKILL.md)
+- **`foundation-models`** — Decide when to use single-cell foundation models such as scGPT or Geneformer for embeddings, annotation or perturbation, and when a linear baseline is better. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/foundation-models/SKILL.md)
+- **`immune-deconvolution`** — Estimate immune and stromal cell composition of tumours from bulk RNA-seq with several deconvolution methods, and compare their scores and tumour purity. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/immune-deconvolution/SKILL.md)
+- **`meta-analysis`** — Run a systematic review and meta-analysis: protocol, search strategy, screening, risk of bias, pooled effects, heterogeneity, network models and GRADE. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/meta-analysis/SKILL.md)
+- **`multiomics-integration`** — Integrate several omics layers from the same samples: method selection, scaling, factor analysis, similarity networks, joint clustering and supervised models. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/multiomics-integration/SKILL.md)
+- **`radiotherapy-response`** — Score genomic predictors of radiotherapy response: radiosensitivity index, dose-adjusted GARD, DNA repair pathways and immune signatures after irradiation. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/radiotherapy-response/SKILL.md)
+- **`single-cell-atlas`** — Build a single-cell RNA-seq atlas: quality control, doublet detection, batch integration, clustering, annotation, pseudobulk testing and trajectories. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/single-cell-atlas/SKILL.md)
+- **`spatial-transcriptomics`** — Analyse Visium, Visium HD, Xenium, MERSCOPE or CosMx data: loading, spatial quality control, spatially variable genes and cell-type deconvolution. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/spatial-transcriptomics/SKILL.md)
+- **`survival-analysis`** — Analyse time-to-event data in cancer cohorts: Kaplan-Meier curves, Cox models, competing risks, restricted mean survival time and biomarker cutpoints. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/survival-analysis/SKILL.md)
+- **`variant-annotation`** — Normalise and annotate VCF variants, classify germline and somatic findings against published guidelines, and estimate tumour mutational burden and MSI. Biomedical AI Skills · [Repository](https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/variant-annotation/SKILL.md)
 
 ## Braingeneers SpikeLab (6)
 
@@ -1011,6 +1035,11 @@
 ## PaperJury (1)
 
 - **`paperjury`** — Edit a computer science conference manuscript or simulate peer review before submission. PaperJury · [Repository](https://github.com/Spark-To-Paper-Skills/paperjury/blob/53c75e86285dc5b38e8d60c6eb0b0adaf4838250/SKILL.md)
+
+## Patsnap Life Sciences (2)
+
+- **`ls-biomarker-analysis`** — Evaluate a biomarker for patient selection or treatment response: prevalence, clinical significance, testing methods, companion diagnostics and supporting evidence. Patsnap Life Sciences · [Repository](https://github.com/patsnap/lifescience-plugin/blob/b745fddd9c7804bcbef873d5f3c1fddbe42eec33/plugins/patsnap-lifescience/skills/ls-biomarker-analysis/SKILL.md)
+- **`ls-drug-development-pathway`** — Reconstruct how a drug reached its current stage: dated trials, filings, approvals, partnerships and indication expansions, with delays and next milestones. Patsnap Life Sciences · [Repository](https://github.com/patsnap/lifescience-plugin/blob/b745fddd9c7804bcbef873d5f3c1fddbe42eec33/plugins/patsnap-lifescience/skills/ls-drug-development-pathway/SKILL.md)
 
 ## Rebuttal Skill by TobiasLee (1)
 

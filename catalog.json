@@ -225,6 +225,21 @@
       "label": "MyWB",
       "url": "https://github.com/MasaakiU/MyWB-releases",
       "checked_at": "2026-12-25T05:11:10+00:00"
+    },
+    "patsnap-lifescience": {
+      "label": "Patsnap Life Sciences",
+      "url": "https://github.com/patsnap/lifescience-plugin",
+      "checked_at": "2026-12-25T13:06:13+00:00"
+    },
+    "academic-research-skills": {
+      "label": "Academic Research Skills",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "checked_at": "2026-12-25T16:54:25+00:00"
+    },
+    "biomedical-ai-skills": {
+      "label": "Biomedical AI Skills",
+      "url": "https://github.com/zamushwani/biomedical-ai-skills",
+      "checked_at": "2026-12-27T12:42:45+00:00"
     }
   },
   "entries": [
@@ -27091,6 +27106,907 @@
         "Local connection to the running desktop app"
       ],
       "license": "Proprietary (MyWB License 2.4); free for academic and internal research use"
+    },
+    {
+      "id": "patsnap-lifescience:ls-biomarker-analysis",
+      "source": "patsnap-lifescience",
+      "name": "ls-biomarker-analysis",
+      "revision": "b745fddd9c7804bcbef873d5f3c1fddbe42eec33",
+      "areas": [
+        "clinical-research"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "clinical-research",
+        "drug-discovery"
+      ],
+      "references": [
+        "https://github.com/patsnap/lifescience-plugin/blob/b745fddd9c7804bcbef873d5f3c1fddbe42eec33/plugins/patsnap-lifescience/skills/ls-biomarker-analysis/SKILL.md"
+      ],
+      "description": "Evaluate a biomarker for patient selection or treatment response: prevalence, clinical significance, testing methods, companion diagnostics and supporting evidence.",
+      "keywords": [
+        "biomarkers",
+        "companion diagnostics",
+        "patient stratification",
+        "predictive biomarker",
+        "prognostic biomarker",
+        "resistance biomarkers",
+        "liquid biopsy",
+        "Patsnap"
+      ],
+      "inputs": [
+        "Biomarker or genetic alteration, with disease or drug context"
+      ],
+      "outputs": [
+        "Evidence-graded biomarker report with sources"
+      ],
+      "software": [
+        "Patsnap Life Sciences MCP"
+      ],
+      "requirements": [
+        "Patsnap Open account and MCP connection; use consumes credits",
+        "Queries are sent to Patsnap; do not include confidential data"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "patsnap-lifescience:ls-drug-development-pathway",
+      "source": "patsnap-lifescience",
+      "name": "ls-drug-development-pathway",
+      "revision": "b745fddd9c7804bcbef873d5f3c1fddbe42eec33",
+      "areas": [
+        "clinical-research",
+        "pharmacology"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "drug-discovery",
+        "clinical-research"
+      ],
+      "references": [
+        "https://github.com/patsnap/lifescience-plugin/blob/b745fddd9c7804bcbef873d5f3c1fddbe42eec33/plugins/patsnap-lifescience/skills/ls-drug-development-pathway/SKILL.md"
+      ],
+      "description": "Reconstruct how a drug reached its current stage: dated trials, filings, approvals, partnerships and indication expansions, with delays and next milestones.",
+      "keywords": [
+        "drug development",
+        "clinical trials",
+        "regulatory milestones",
+        "approvals",
+        "indication expansion",
+        "development timeline",
+        "Patsnap"
+      ],
+      "inputs": [
+        "Drug name or code"
+      ],
+      "outputs": [
+        "Dated development timeline with sources"
+      ],
+      "software": [
+        "Patsnap Life Sciences MCP"
+      ],
+      "requirements": [
+        "Patsnap Open account and MCP connection; use consumes credits",
+        "Queries are sent to Patsnap; do not include confidential data"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "anthropic-life-sciences:asset-comps",
+      "source": "anthropic-life-sciences",
+      "name": "asset-comps",
+      "revision": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+      "areas": [
+        "clinical-research"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "drug-discovery",
+        "clinical-research"
+      ],
+      "references": [
+        "https://github.com/anthropics/life-sciences/blob/1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de/asset-comps/SKILL.md"
+      ],
+      "description": "Map the competitors of a therapeutic asset in an indication: approved drugs, pipeline and adjacent mechanisms, researched by threat level in a cited report.",
+      "keywords": [
+        "competitive landscape",
+        "drug pipeline",
+        "standard of care",
+        "therapeutic asset",
+        "mechanism of action",
+        "clinical trials"
+      ],
+      "inputs": [
+        "Asset name and indication"
+      ],
+      "outputs": [
+        "Cited competitive map in Markdown"
+      ],
+      "requirements": [
+        "Web search or connectors for ClinicalTrials.gov, ChEMBL and PubMed"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "academic-research-skills:academic-paper-reviewer",
+      "source": "academic-research-skills",
+      "name": "academic-paper-reviewer",
+      "revision": "ad71031f8f5095a07526de73c65ce26b6b468c2b",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "manuscript-review"
+      ],
+      "references": [
+        "https://github.com/Imbad0202/academic-research-skills/blob/ad71031f8f5095a07526de73c65ce26b6b468c2b/academic-paper-reviewer/SKILL.md"
+      ],
+      "description": "Simulate peer review with five reviewer roles covering journal fit, methods, domain, other disciplines and counterarguments, then draft an editorial decision and revision plan.",
+      "keywords": [
+        "peer review",
+        "manuscript review",
+        "referee report",
+        "simulated review",
+        "editorial decision",
+        "revision plan",
+        "statistical reporting",
+        "re-review"
+      ],
+      "inputs": [
+        "Manuscript",
+        "Previous reviews and revised manuscript for re-review"
+      ],
+      "outputs": [
+        "Reviewer reports",
+        "Editorial decision",
+        "Revision plan"
+      ],
+      "requirements": [
+        "Reviews are not calibrated; check each comment before acting on it",
+        "The manuscript is sent to the model provider; do not use with papers reviewed in confidence"
+      ],
+      "license": "CC BY-NC 4.0"
+    },
+    {
+      "id": "biomedical-ai-skills:cancer-multiomics",
+      "source": "biomedical-ai-skills",
+      "name": "cancer-multiomics",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/cancer-multiomics/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "bulk-rna-seq",
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "pathways-and-multiomics",
+        "bulk-rna-seq"
+      ],
+      "description": "Analyse TCGA or GEO cancer cohorts: differential expression with DESeq2, somatic mutations, copy number, methylation and gene set enrichment.",
+      "keywords": [
+        "TCGA",
+        "GEO",
+        "cancer genomics",
+        "differential expression",
+        "GSEA",
+        "DNA methylation",
+        "copy number",
+        "mutational signatures"
+      ],
+      "inputs": [
+        "Raw expression counts",
+        "Somatic MAF",
+        "Methylation arrays"
+      ],
+      "outputs": [
+        "Differential expression, mutation and methylation results"
+      ],
+      "software": [
+        "DESeq2",
+        "maftools",
+        "GISTIC2",
+        "minfi",
+        "DMRcate"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:immune-deconvolution",
+      "source": "biomedical-ai-skills",
+      "name": "immune-deconvolution",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/immune-deconvolution/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "statistics"
+      ],
+      "description": "Estimate immune and stromal cell composition of tumours from bulk RNA-seq with several deconvolution methods, and compare their scores and tumour purity.",
+      "keywords": [
+        "immune deconvolution",
+        "tumour microenvironment",
+        "tumor microenvironment",
+        "immune infiltration",
+        "tumour purity",
+        "cell-type deconvolution"
+      ],
+      "inputs": [
+        "TPM matrix with HGNC symbols, not log-transformed"
+      ],
+      "outputs": [
+        "Cell fractions or enrichment scores per sample"
+      ],
+      "software": [
+        "immunedeconv",
+        "quanTIseq",
+        "EPIC",
+        "CIBERSORT",
+        "xCell",
+        "MCP-counter",
+        "ESTIMATE"
+      ],
+      "requirements": [
+        "CIBERSORT requires registration",
+        "Documented for human samples"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:survival-analysis",
+      "source": "biomedical-ai-skills",
+      "name": "survival-analysis",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/survival-analysis/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "clinical-research",
+        "statistics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "statistics",
+        "clinical-research"
+      ],
+      "description": "Analyse time-to-event data in cancer cohorts: Kaplan-Meier curves, Cox models, competing risks, restricted mean survival time and biomarker cutpoints.",
+      "keywords": [
+        "survival analysis",
+        "Kaplan-Meier",
+        "Cox regression",
+        "proportional hazards",
+        "competing risks",
+        "RMST",
+        "forest plot",
+        "cutpoint"
+      ],
+      "inputs": [
+        "Clinical table with follow-up time and event status"
+      ],
+      "outputs": [
+        "Survival curves",
+        "Hazard ratios",
+        "Forest plots"
+      ],
+      "software": [
+        "survival",
+        "ggsurvfit",
+        "tidycmprsk",
+        "survRM2"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:single-cell-atlas",
+      "source": "biomedical-ai-skills",
+      "name": "single-cell-atlas",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/single-cell-atlas/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "single-cell-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "single-cell"
+      ],
+      "description": "Build a single-cell RNA-seq atlas: quality control, doublet detection, batch integration, clustering, annotation, pseudobulk testing and trajectories.",
+      "keywords": [
+        "scRNA-seq",
+        "cell atlas",
+        "batch integration",
+        "doublet detection",
+        "cell annotation",
+        "pseudobulk",
+        "trajectory",
+        "cell communication"
+      ],
+      "inputs": [
+        "Single-cell count matrices"
+      ],
+      "outputs": [
+        "Annotated atlas",
+        "Pseudobulk differential expression"
+      ],
+      "software": [
+        "Scanpy",
+        "Harmony",
+        "scVI",
+        "CellTypist",
+        "scVelo",
+        "Monocle3",
+        "CellChat",
+        "LIANA"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:spatial-transcriptomics",
+      "source": "biomedical-ai-skills",
+      "name": "spatial-transcriptomics",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/spatial-transcriptomics/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "spatial-transcriptomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "spatial-transcriptomics"
+      ],
+      "description": "Analyse Visium, Visium HD, Xenium, MERSCOPE or CosMx data: loading, spatial quality control, spatially variable genes and cell-type deconvolution.",
+      "keywords": [
+        "Visium",
+        "Visium HD",
+        "Xenium",
+        "MERSCOPE",
+        "CosMx",
+        "spatially variable genes",
+        "spatial deconvolution"
+      ],
+      "inputs": [
+        "Space Ranger, Xenium, Vizgen or CosMx output"
+      ],
+      "outputs": [
+        "Spatial objects",
+        "Spatially variable genes",
+        "Cell-type maps"
+      ],
+      "software": [
+        "squidpy",
+        "SpatialData",
+        "SpotSweeper",
+        "nnSVG",
+        "RCTD",
+        "cell2location"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:foundation-models",
+      "source": "biomedical-ai-skills",
+      "name": "foundation-models",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/foundation-models/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "single-cell-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "single-cell",
+        "machine-learning"
+      ],
+      "description": "Decide when to use single-cell foundation models such as scGPT or Geneformer for embeddings, annotation or perturbation, and when a linear baseline is better.",
+      "keywords": [
+        "scGPT",
+        "Geneformer",
+        "UCE",
+        "single-cell foundation models",
+        "zero-shot embeddings",
+        "in silico perturbation",
+        "benchmarking"
+      ],
+      "inputs": [
+        "Single-cell count matrices"
+      ],
+      "outputs": [
+        "Cell embeddings",
+        "Annotations",
+        "Baseline comparison"
+      ],
+      "software": [
+        "scGPT",
+        "Geneformer",
+        "UCE",
+        "TranscriptFormer",
+        "Nicheformer"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:variant-annotation",
+      "source": "biomedical-ai-skills",
+      "name": "variant-annotation",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/variant-annotation/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "clinical-research"
+      ],
+      "description": "Normalise and annotate VCF variants, classify germline and somatic findings against published guidelines, and estimate tumour mutational burden and MSI.",
+      "keywords": [
+        "VCF",
+        "variant classification",
+        "ACMG",
+        "somatic variants",
+        "oncogenicity",
+        "tumor mutational burden",
+        "microsatellite instability",
+        "OncoKB",
+        "CIViC"
+      ],
+      "inputs": [
+        "VCF",
+        "Reference genome",
+        "Panel BED for mutational burden"
+      ],
+      "outputs": [
+        "Annotated and classified variants",
+        "TMB and MSI estimates"
+      ],
+      "software": [
+        "bcftools",
+        "VEP",
+        "SnpEff",
+        "ANNOVAR",
+        "msisensor-pro"
+      ],
+      "requirements": [
+        "OncoKB requires an academic token"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:drug-response",
+      "source": "biomedical-ai-skills",
+      "name": "drug-response",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/drug-response/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "pharmacology"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "pharmacology",
+        "drug-discovery"
+      ],
+      "description": "Fit dose-response curves, estimate IC50 and AUC, harmonise GDSC, CTRP and PRISM cell line data and predict drug sensitivity or find response biomarkers.",
+      "keywords": [
+        "dose-response",
+        "IC50",
+        "AUC",
+        "drug sensitivity",
+        "GDSC",
+        "CTRP",
+        "PRISM",
+        "DepMap",
+        "pharmacogenomics",
+        "cell lines"
+      ],
+      "inputs": [
+        "Drug concentrations and viability",
+        "Cell line molecular data"
+      ],
+      "outputs": [
+        "IC50 and AUC estimates",
+        "Sensitivity predictions"
+      ],
+      "software": [
+        "drc",
+        "nplr",
+        "PharmacoGx"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:clinical-nlp",
+      "source": "biomedical-ai-skills",
+      "name": "clinical-nlp",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/clinical-nlp/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "clinical-research"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "clinical-research",
+        "machine-learning"
+      ],
+      "description": "Extract information from clinical notes: entities, negation, temporal relations and adverse events, with UMLS or ICD-10 mapping and de-identification.",
+      "keywords": [
+        "clinical NLP",
+        "clinical notes",
+        "named entity recognition",
+        "negation detection",
+        "UMLS",
+        "ICD-10",
+        "de-identification"
+      ],
+      "inputs": [
+        "Clinical notes in plain text"
+      ],
+      "outputs": [
+        "Structured entities and relations"
+      ],
+      "software": [
+        "scispaCy",
+        "cTAKES",
+        "medspaCy",
+        "MedCAT",
+        "Presidio"
+      ],
+      "requirements": [
+        "For research corpora, not live patient records",
+        "UMLS requires a licence"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:computational-pathology",
+      "source": "biomedical-ai-skills",
+      "name": "computational-pathology",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/computational-pathology/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "imaging"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "microscopy",
+        "machine-learning"
+      ],
+      "description": "Process whole-slide histology images: tissue detection, tiling, stain normalisation, cell segmentation, tile embeddings and slide-level prediction.",
+      "keywords": [
+        "computational pathology",
+        "whole-slide imaging",
+        "histopathology",
+        "H&E",
+        "stain normalization",
+        "tiling",
+        "multiple instance learning"
+      ],
+      "inputs": [
+        "Whole-slide images",
+        "QuPath or ASAP annotations"
+      ],
+      "outputs": [
+        "Tiles",
+        "Segmented cells",
+        "Slide-level predictions"
+      ],
+      "software": [
+        "OpenSlide",
+        "torchstain",
+        "HistomicsTK",
+        "UNI",
+        "CONCH"
+      ],
+      "requirements": [
+        "Some pathology models have non-commercial, no-derivatives licences"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:biomedical-mcp",
+      "source": "biomedical-ai-skills",
+      "name": "biomedical-mcp",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/biomedical-mcp/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "data-management"
+      ],
+      "kinds": [],
+      "categories": [
+        "databases",
+        "software-development"
+      ],
+      "description": "Build MCP servers that query biomedical databases: tool design, GDC and TCGA access, GEO retrieval and variant evidence from CIViC, OncoKB and ClinVar.",
+      "keywords": [
+        "Model Context Protocol",
+        "MCP server development",
+        "GDC API",
+        "TCGA",
+        "GEO",
+        "CIViC",
+        "OncoKB",
+        "ClinVar"
+      ],
+      "inputs": [
+        "Database queries to expose as tools"
+      ],
+      "outputs": [
+        "MCP server code"
+      ],
+      "software": [
+        "mcp",
+        "httpx"
+      ],
+      "requirements": [
+        "Network access to the databases queried"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:multiomics-integration",
+      "source": "biomedical-ai-skills",
+      "name": "multiomics-integration",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/multiomics-integration/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "research-methods"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "pathways-and-multiomics",
+        "statistics"
+      ],
+      "description": "Integrate several omics layers from the same samples: method selection, scaling, factor analysis, similarity networks, joint clustering and supervised models.",
+      "keywords": [
+        "multi-omics integration",
+        "MOFA2",
+        "similarity network fusion",
+        "iClusterPlus",
+        "DIABLO",
+        "factor analysis",
+        "molecular subtypes"
+      ],
+      "inputs": [
+        "Matched omics matrices"
+      ],
+      "outputs": [
+        "Shared factors",
+        "Integrated clusters",
+        "Multi-omics signatures"
+      ],
+      "software": [
+        "MOFA2",
+        "SNFtool",
+        "iClusterPlus",
+        "mixOmics"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:checkpoint-biomarkers",
+      "source": "biomedical-ai-skills",
+      "name": "checkpoint-biomarkers",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/checkpoint-biomarkers/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "clinical-research",
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "clinical-research",
+        "bulk-rna-seq"
+      ],
+      "description": "Assess predictive biomarkers for immune checkpoint blockade: PD-L1 scoring, mutational burden, MSI and expression signatures, separating assays from RNA proxies.",
+      "keywords": [
+        "immunotherapy",
+        "immune checkpoint",
+        "PD-L1",
+        "TMB",
+        "MSI",
+        "interferon gamma signature",
+        "TIDE",
+        "response biomarkers"
+      ],
+      "inputs": [
+        "Tumour expression matrix",
+        "PD-L1, TMB or MSI results"
+      ],
+      "outputs": [
+        "Signature scores and biomarker assessment"
+      ],
+      "software": [
+        "GSVA"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:radiotherapy-response",
+      "source": "biomedical-ai-skills",
+      "name": "radiotherapy-response",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/radiotherapy-response/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "clinical-research",
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "clinical-research",
+        "bulk-rna-seq"
+      ],
+      "description": "Score genomic predictors of radiotherapy response: radiosensitivity index, dose-adjusted GARD, DNA repair pathways and immune signatures after irradiation.",
+      "keywords": [
+        "radiotherapy",
+        "radiosensitivity index",
+        "GARD",
+        "DNA damage repair",
+        "radiation response",
+        "abscopal effect"
+      ],
+      "inputs": [
+        "Tumour expression matrix",
+        "Radiation dose"
+      ],
+      "outputs": [
+        "Radiosensitivity and pathway scores"
+      ],
+      "software": [
+        "msigdbr"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:epigenomics",
+      "source": "biomedical-ai-skills",
+      "name": "epigenomics",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/epigenomics/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "epigenomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "epigenomics"
+      ],
+      "description": "Analyse ATAC-seq and ChIP-seq: read filtering, peak calling, differential binding, motif enrichment, transcription factor activity and peak annotation.",
+      "keywords": [
+        "ATAC-seq",
+        "ChIP-seq",
+        "peak calling",
+        "differential binding",
+        "motif enrichment",
+        "chromatin accessibility",
+        "transcription factors"
+      ],
+      "inputs": [
+        "Aligned BAM files",
+        "Peak files",
+        "Sample sheet"
+      ],
+      "outputs": [
+        "Peaks",
+        "Differential regions",
+        "Motif activity"
+      ],
+      "software": [
+        "MACS3",
+        "DiffBind",
+        "chromVAR"
+      ]
+    },
+    {
+      "id": "biomedical-ai-skills:meta-analysis",
+      "source": "biomedical-ai-skills",
+      "name": "meta-analysis",
+      "revision": "ccdcf7afad9db03496071616480ff9cd7fd3af4b",
+      "references": [
+        "https://github.com/zamushwani/biomedical-ai-skills/blob/ccdcf7afad9db03496071616480ff9cd7fd3af4b/skills/meta-analysis/SKILL.md"
+      ],
+      "license": "MIT",
+      "areas": [
+        "research-methods",
+        "statistics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "evidence-synthesis",
+        "statistics"
+      ],
+      "description": "Run a systematic review and meta-analysis: protocol, search strategy, screening, risk of bias, pooled effects, heterogeneity, network models and GRADE.",
+      "keywords": [
+        "systematic review",
+        "meta-analysis",
+        "PRISMA 2020",
+        "PROSPERO",
+        "PICO",
+        "risk of bias",
+        "network meta-analysis",
+        "GRADE",
+        "forest plot"
+      ],
+      "inputs": [
+        "Search exports",
+        "Extracted study outcomes"
+      ],
+      "outputs": [
+        "PRISMA flow diagram",
+        "Pooled estimates",
+        "Certainty ratings"
+      ],
+      "software": [
+        "metafor",
+        "netmeta",
+        "PRISMA2020",
+        "synthesisr",
+        "robvis"
+      ]
     }
   ]
 }

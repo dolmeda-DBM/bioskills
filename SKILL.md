@@ -20,7 +20,7 @@ depends on a missing detail, ask for that detail or show the alternatives.
 ## Search locally
 
 Use Python 3.10 or later from the skill folder. Keep `catalog.json`,
-`categories.json` and `search_terms.json` alongside `bioskills.py`.
+`categories.json`, `search_terms.json` and `stars.json` alongside `bioskills.py`.
 Use the Python commands rather than reading the bundled files directly.
 On first use and then every 24 hours of use with a persistent cache, the
 script checks a public manifest on raw.githubusercontent.com and downloads
@@ -47,6 +47,11 @@ python3 bioskills.py facets
 python3 bioskills.py show clawbio:pride-fetch
 ```
 
+Results are ordered by the GitHub stars of each repository, then by relevance.
+`repository_stars` counts the whole repository, not the skill, and is null when
+unknown. A close match can appear far down the list, so check the order by fit
+with `--sort relevance` before choosing.
+
 Search in English. If a query is too narrow, try a shorter term,
 an alternative spelling or a category. Repeated `--category` filters require
 all selected categories. For alternatives, run separate searches.
@@ -63,7 +68,9 @@ Across searches, count each full ID once. Keep same-name entries from
 different sources separate.
 
 Report the total number of distinct matches and how many fit the task.
-Present all relevant options grouped by function. Highlight the closest
+Present all relevant options grouped by function, with the most starred
+repositories first in each group, and give the star count. Explain that stars
+show popularity, not scientific validity. Highlight the closest
 fits and explain why, based on the documented inputs and requirements.
 Only limit the list if the user requests it. If space is tight, provide
 the full table as an attachment or in parts and state what remains.

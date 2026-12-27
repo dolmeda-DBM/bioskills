@@ -24,10 +24,11 @@ class SearchTests(unittest.TestCase):
             "cellxgene", "clawbio:geo-fetch", "Fiji/ImageJ", "image segmentation",
             "differential expression", "?", "not-a-real-assay-9037",
         ]
-        cls.results = {
-            query: [x["id"] for x in bioskills.search(cls.data, query)]
+        # Relevance is tested on its own; stars only reorder the same matches.
+        cls.results, cls.by_stars = ({
+            query: [x["id"] for x in bioskills.search(cls.data, query, sort=order)]
             for query in cls.queries
-        }
+        } for order in ("relevance", "stars"))
 
     def test_scientific_questions(self):
         self.assertGreaterEqual(len({case["query"] for case in CASES}), 50)
@@ -37,6 +38,29 @@ class SearchTests(unittest.TestCase):
                 self.assertTrue(case["expect"])
                 self.assertLessEqual(set(case["expect"]), set(hits[:case.get("top", 3)]))
                 self.assertFalse(set(case.get("exclude", [])) & set(hits))
+
+    def test_stars_come_first_and_relevance_breaks_ties(self):
+        source = {row["id"]: row["source"] for row in self.data["entries"]}
+        stars = self.data.stars["stars"]
+        for query in self.queries:
+            with self.subTest(query=query):
+                relevant, hits = self.results[query], self.by_stars[query]
+                self.assertEqual(set(hits), set(relevant))
+                self.assertEqual(hits, sorted(relevant, key=lambda x: -stars.get(source[x], -1)))
+
+    def test_unknown_stars_come_last(self):
+        known = {"checked_at": None, "stars": {"lisar": 0}}
+        with patch.object(self.data, "stars", known):
+            hits = [x for x in bioskills.search(self.data, "gene set enrichment")]
+        self.assertEqual(hits[0]["source"], "lisar")
+        self.assertEqual(hits[0]["repository_stars"], 0)
+        self.assertIsNone(hits[1]["repository_stars"])
+
+    def test_sort_command_line(self):
+        for extra, expected in (([], self.by_stars), (["--sort", "relevance"], self.results)):
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(bioskills.main(["--offline", "search", "nf-core", *extra]), 0)
+            self.assertEqual([x["id"] for x in json.loads(out.getvalue())], expected["nf-core"])
 
     def test_term_boundaries_and_empty_queries(self):
         self.assertEqual(self.results[" " * 2], sorted(x["id"] for x in self.data["entries"]))
@@ -65,12 +89,12 @@ class SearchTests(unittest.TestCase):
             self.assertEqual(bioskills.main(["--offline", "search", "nf-core"]), 0)
         ids = [row["id"] for row in json.loads(out.getvalue())]
         self.assertGreater(len(ids), 5)
-        self.assertEqual(ids, self.results["nf-core"])
+        self.assertEqual(ids, self.by_stars["nf-core"])
 
     def test_limit_command_line(self):
         with contextlib.redirect_stdout(io.StringIO()) as out:
             self.assertEqual(bioskills.main(["--offline", "search", "nf-core", "--limit", "2"]), 0)
-        self.assertEqual([x["id"] for x in json.loads(out.getvalue())], self.results["nf-core"][:2])
+        self.assertEqual([x["id"] for x in json.loads(out.getvalue())], self.by_stars["nf-core"][:2])
         with contextlib.redirect_stderr(io.StringIO()) as err:
             self.assertEqual(bioskills.main(["--offline", "search", "--limit", "0"]), 1)
         self.assertIn("limit", err.getvalue())
@@ -93,8 +117,11 @@ class SearchTests(unittest.TestCase):
         const categories = require('./categories.json');
         const terms = require('./search_terms.json');
         const queries = JSON.parse(require('node:fs').readFileSync(0, 'utf8'));
-        const results = queries.map(q =>
-            BioSkillsSearch.rank(entries, q, categories, sources, terms).map(x => x.id));
+        const {stars} = require('./stars.json');
+        const results = queries.map(q => {
+            const rows = BioSkillsSearch.rank(entries, q, categories, sources, terms);
+            return [rows, BioSkillsSearch.byStars(rows, stars)].map(x => x.map(row => row.id));
+        });
         process.stdout.write(JSON.stringify(results));
         """
         run = subprocess.run(["node", "-e", script], cwd=bioskills.ROOT,
@@ -103,9 +130,10 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(run.returncode, 0, run.stderr)
         browser = json.loads(run.stdout)
         self.assertEqual(len(browser), len(self.queries))
-        for query, hits in zip(self.queries, browser):
+        for query, (relevant, starred) in zip(self.queries, browser):
             with self.subTest(query=query):
-                self.assertEqual(hits, self.results[query])
+                self.assertEqual(relevant, self.results[query])
+                self.assertEqual(starred, self.by_stars[query])
 
 
 if __name__ == "__main__":

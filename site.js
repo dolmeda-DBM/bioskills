@@ -5,6 +5,7 @@ const $ = selector => document.querySelector(selector);
 const pageSize = 12;
 const query = $("#query");
 const source = $("#source");
+const sort = $("#sort");
 const filters = $("#filters");
 const results = $("#results");
 const heading = $("#heading");
@@ -55,12 +56,22 @@ function countLabel(rows) {
   return parts.join(" · ");
 }
 
-function card(skill, categories, sources) {
+function starCount(skill, stars) {
+  const count = stars.stars[skill.source];
+  return count === undefined ? "Unknown" : count.toLocaleString("en");
+}
+
+function card(skill, categories, sources, stars) {
   const item = element("article");
   const title = element("h3", skill.name);
   title.tabIndex = -1;
-  item.append(title, element("div", sources[skill.source].label, "source"),
-              element("p", skill.description));
+  const origin = element("div", sources[skill.source].label, "source");
+  const badge = element("span", undefined, "stars");
+  const icon = element("span", "★ ");
+  icon.setAttribute("aria-hidden", "true");
+  badge.append(icon, starCount(skill, stars), element("span", " GitHub stars for this repository", "sr"));
+  origin.append(badge);
+  item.append(title, origin, element("p", skill.description));
 
   const tags = element("div", undefined, "tags");
   if (skill.kinds.includes("mcp-server")) tags.append(element("span", "MCP server"));
@@ -95,6 +106,8 @@ function card(skill, categories, sources) {
     Execution: skill.execution,
     Licence: skill.license,
     Keywords: skill.keywords,
+    "Repository stars": starCount(skill, stars) +
+      (stars.checked_at ? " (checked " + stars.checked_at.slice(0, 10) + ")" : ""),
     "Source checked": sources[skill.source].checked_at.slice(0, 10)
   };
   for (const [label, value] of Object.entries(fields)) {
@@ -107,7 +120,7 @@ function card(skill, categories, sources) {
   return item;
 }
 
-function configure(catalogue, categories, terms) {
+function configure(catalogue, categories, terms, stars) {
   const { entries, sources } = catalogue;
   const byLabel = ([, a], [, b]) => a.localeCompare(b, "en");
   const byName = (a, b) => a.name.localeCompare(b.name, "en") || a.id.localeCompare(b.id, "en");
@@ -136,7 +149,7 @@ function configure(catalogue, categories, terms) {
   function nextPage(moveFocus) {
     const start = shown;
     const batch = matches.slice(start, start + pageSize);
-    results.append(...batch.map(row => card(row, categories, sources)));
+    results.append(...batch.map(row => card(row, categories, sources, stars)));
     shown += batch.length;
     more.hidden = shown >= matches.length;
     if (moveFocus && batch.length) results.children[start].querySelector("h3").focus();
@@ -177,9 +190,11 @@ function configure(catalogue, categories, terms) {
     if (selection.childElementCount > 1) {
       selection.append(button("Clear all", () => { clear(); render(); query.focus(); }));
     }
+    if (sort.value !== "stars") params.append("sort", sort.value);
     const hash = params.toString();
     history.replaceState(null, "", location.pathname + (hash ? "#" + hash : ""));
-    const ranked = text ? BioSkillsSearch.rank(entries, text, categories, sources, terms) : all;
+    const relevant = text ? BioSkillsSearch.rank(entries, text, categories, sources, terms) : all;
+    const ranked = sort.value === "stars" ? BioSkillsSearch.byStars(relevant, stars.stars) : relevant;
     matches = ranked.filter(row =>
       (!source.value || source.value === row.source) &&
       active.every(box => row.categories.includes(box.value))
@@ -201,6 +216,7 @@ function configure(catalogue, categories, terms) {
     query.value = (params.get("q") || "").slice(0, query.maxLength);
     const selected = params.get("source");
     if (selected && Object.hasOwn(sources, selected)) source.value = selected;
+    sort.value = params.get("sort") === "relevance" ? "relevance" : "stars";
     const tags = new Set(params.getAll("category"));
     for (const box of categoryBoxes) box.checked = tags.has(box.value);
     render();
@@ -226,6 +242,8 @@ function configure(catalogue, categories, terms) {
     });
   }
   filters.addEventListener("change", render);
+  sort.addEventListener("change", render);
+  if (stars.checked_at) $("#stars-date").textContent = " Updated " + stars.checked_at.slice(0, 10) + ".";
   $("#skip").addEventListener("click", () => heading.focus());
   $("#share").addEventListener("click", () => {
     if (delay) render();
@@ -245,8 +263,8 @@ async function loadJSON(file) {
 
 async function start() {
   try {
-    if (!globalThis.BioSkillsSearch?.rank) throw new Error("Missing search engine");
-    const files = ["catalog.json", "categories.json", "search_terms.json"];
+    if (!globalThis.BioSkillsSearch?.byStars) throw new Error("Missing search engine");
+    const files = ["catalog.json", "categories.json", "search_terms.json", "stars.json"];
     configure(...await Promise.all(files.map(loadJSON)));
   } catch {
     $("#error").hidden = false;

@@ -93,6 +93,14 @@
             Copy search link
           </button>
         </div>
+        <div class="order">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="stars">GitHub stars</option>
+            <option value="relevance">Best match</option>
+          </select>
+          <p>Stars belong to the whole repository. They show popularity, not the quality of a skill.<span id="stars-date"></span></p>
+        </div>
         <div id="selection"></div>
         <div id="results"></div>
         <button id="more" hidden>Show more results</button>

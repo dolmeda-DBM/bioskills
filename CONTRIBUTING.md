@@ -55,16 +55,18 @@ python3 -m unittest discover -s tests
 
 The first command regenerates the README counts and the Markdown and HTML
 views under `docs/`, as well as `counts.json`, `manifest.json`, `bioskills.zip` and
-`bioskills.skill`. Commit them together. The laboratory website uses
+`bioskills.skill`. Commit them together. To update the GitHub stars that order
+the results, run `python3 update_stars.py` first (it needs the GitHub CLI); a new
+source also needs its count in `stars.json`. The laboratory website uses
 `counts.json` to show separate totals for skills, MCP servers and sources.
-The check command verifies these counts, the three
+The check command verifies these counts, the four
 data digests and every file in both archives without contacting GitHub. The
 website reads the same JSON files. To preview it locally, run
 `python3 -m http.server 8000 --bind 127.0.0.1` and open
 [localhost:8000](http://127.0.0.1:8000/).
 
 For search changes, add realistic questions to `tests/search_cases.json`.
-Specify which IDs should occur in the first three results (or set `top`)
+Specify which IDs should occur in the first three results by relevance (or set `top`)
 and any misleading matches to exclude. Put English synonyms and
 abbreviations in `search_terms.json`, not in special cases for individual IDs.
 Use Node.js 20 or later alongside Python to run the browser parity test.

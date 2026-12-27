@@ -89,6 +89,25 @@ class DistributionTests(unittest.TestCase):
             )
             self.assertIn("clawbio:pride-fetch", [row["id"] for row in json.loads(output)])
 
+    def test_star_updates(self):
+        import update_stars
+        data = bioskills.load_catalog(ROOT / "catalog.json")
+        self.assertEqual(set(data.stars["stars"]), set(data["sources"]))
+        repos = update_stars.repositories(data["sources"])
+        self.assertEqual(repos["clawbio"], "ClawBio/ClawBio")
+        self.assertEqual(repos["k-dense"], "K-Dense-AI/scientific-agent-skills")
+        before = data.stars["stars"]
+        counts = {repo: 5 for repo in repos.values()}
+        counts[repos["lisar"]] = None
+        value, changed, failed = update_stars.update(data, counts.get)
+        self.assertEqual(failed, ["lisar"])
+        self.assertEqual(value["stars"]["lisar"], before["lisar"])
+        self.assertEqual(value["stars"]["k-dense"], 5)
+        self.assertNotIn("lisar", changed)
+        bioskills.validate_stars(value, data["sources"])
+        with self.assertRaisesRegex(ValueError, "too many"):
+            update_stars.update(data, lambda repo: None)
+
     def test_static_site_files(self):
         page = SiteFiles()
         page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
@@ -97,7 +116,7 @@ class DistributionTests(unittest.TestCase):
         for link in page.files:
             self.assertFalse(link.startswith("/"), link)
             self.assertTrue((ROOT / urlsplit(link).path).exists(), link)
-        for filename in ("catalog.json", "categories.json", "search_terms.json"):
+        for filename in ("catalog.json", "categories.json", "search_terms.json", "stars.json"):
             self.assertTrue((ROOT / filename).is_file())
 
     def test_readme_search_links(self):

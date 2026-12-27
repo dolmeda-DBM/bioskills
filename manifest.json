@@ -1,8 +1,9 @@
 {
   "version": 1,
   "sha256": {
-    "catalog.json": "ae1648d294d0293c13d4ba1339d6667b5b28846e86dd71d256141c24dd28ff85",
+    "catalog.json": "9cc253a7910b63f07f2cabefcb8f365afefd727c7f21a91c664040a7c6eacb9d",
     "categories.json": "a42c04bd6d6833c5f14677af7d801c07e5a4bb92964fb55bd02a974ef87a9aa1",
     "search_terms.json": "e30e60b2eed63f1bd9fecebfe4d70ee38f33dcb5cbfd97274d4c820edbb4479a"
-  }
+  },
+  "stars_sha256": "6e578cfe447788226780df43be6b0877f84141aa39014f13617460fd9f4f5632"
 }

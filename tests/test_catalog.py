@@ -44,6 +44,34 @@ class CatalogueTest(unittest.TestCase):
                               bioskills.search(self.data, row["name"], source=source)})
                 self.assertTrue(row["license"])
 
+    def test_biomedical_ai_skills_references(self):
+        rows = [r for r in self.data["entries"] if r["source"] == "biomedical-ai-skills"]
+        self.assertEqual(len(rows), 16)
+        self.assertTrue(all(r["license"] == "MIT" for r in rows))
+        for query, name in (("immune deconvolution", "immune-deconvolution"),
+                            ("radiotherapy", "radiotherapy-response"),
+                            ("Kaplan-Meier", "survival-analysis")):
+            ids = [m["id"] for m in bioskills.search(self.data, query)]
+            self.assertIn("biomedical-ai-skills:" + name, ids)
+
+    def test_academic_paper_reviewer_reference(self):
+        rows = [r for r in self.data["entries"] if r["source"] == "academic-research-skills"]
+        self.assertEqual([r["name"] for r in rows], ["academic-paper-reviewer"])
+        self.assertEqual(rows[0]["license"], "CC BY-NC 4.0")
+        matches = list(bioskills.search(self.data, "simulated peer review"))
+        self.assertIn(rows[0]["id"], [m["id"] for m in matches[:3]])
+
+    def test_patsnap_and_asset_comps_references(self):
+        rows = {r["id"]: r for r in self.data["entries"]}
+        patsnap = [r for r in rows.values() if r["source"] == "patsnap-lifescience"]
+        self.assertEqual(sorted(r["name"] for r in patsnap),
+                         ["ls-biomarker-analysis", "ls-drug-development-pathway"])
+        for row in patsnap:
+            self.assertTrue(any("Patsnap Open account" in v for v in row["requirements"]))
+        self.assertIn("anthropic-life-sciences:asset-comps", rows)
+        matches = list(bioskills.search(self.data, "companion diagnostics"))
+        self.assertIn("patsnap-lifescience:ls-biomarker-analysis", [m["id"] for m in matches[:3]])
+
     def test_mywb_mcp_reference(self):
         rows = [r for r in self.data["entries"] if r["source"] == "mywb"]
         self.assertEqual([r["name"] for r in rows], ["MyWB-releases"])
