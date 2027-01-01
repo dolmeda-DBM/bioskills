@@ -5,7 +5,7 @@ literature searches and scientific writing. Search by the question you want
 to answer, the data you have or the software you use.
 
 <!-- BEGIN CATALOGUE SIZE -->
-**940 skills · 15 MCP servers · 48 sources**
+**957 skills · 15 MCP servers · 50 sources**
 <!-- END CATALOGUE SIZE -->
 
 **[Search BioSkills in your browser](https://dolmeda-dbm.github.io/bioskills/)** · [Browse by category](docs/by-type.md) · [Browse by source](docs/by-source.md)
@@ -114,12 +114,12 @@ the source and the full ID before choosing one.
 
 | Original source | GitHub stars | Entries | Source checked (UTC date) |
 |---|---:|---:|---|
-| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | 62,316 | 1 | 2026-12-25 |
-| [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 892 | 2 | 2026-12-13 |
+| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | 62,361 | 1 | 2026-12-25 |
+| [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 893 | 2 | 2026-12-13 |
 | [Adaptyv Bio Protein Design Skills](https://github.com/adaptyvbio/protein-design-skills) | 178 | 24 | 2026-12-15 |
-| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,832 | 1 | 2026-12-15 |
+| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,848 | 1 | 2026-12-15 |
 | [Anthropic Life Sciences](https://github.com/anthropics/life-sciences) | 711 | 4 | 2026-12-13 |
-| [ARIS - Auto-Research-In-Sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,597 | 99 | 2026-12-15 |
+| [ARIS - Auto-Research-In-Sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,610 | 99 | 2026-12-15 |
 | [Bench to Paper Skills](https://github.com/javrodriguez/bench-to-paper-skills) | 0 | 2 | 2026-12-13 |
 | [BenchAid](https://github.com/farnunglab/benchaid) | 78 | 8 | 2026-12-13 |
 | [Bile Acid MS-MS Annotation](https://github.com/wilhan-nunes/bile-acid-msms-annotation) | 1 | 1 | 2026-12-19 |
@@ -127,14 +127,14 @@ the source and the full ID before choosing one.
 | [Citation Snowball](https://github.com/Andy-LZH/citation-snowball) | 63 | 1 | 2026-12-19 |
 | [ClawBio](https://clawbio.ai/skills.html) | 1,242 | 99 | 2026-12-13 |
 | [EM-Skills](https://github.com/yanchaoz/EM-Skills) | 10 | 9 | 2026-12-13 |
-| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 56 | 1 | 2026-12-13 |
-| [Google DeepMind Science Skills](https://github.com/google-deepmind/science-skills) | 3,915 | 36 | 2026-12-18 |
+| [Fiji Skill](https://github.com/YusukeKimata-Moo/fiji-skill) | 58 | 1 | 2026-12-13 |
+| [Google DeepMind Science Skills](https://github.com/google-deepmind/science-skills) | 3,918 | 36 | 2026-12-18 |
 | [NCI Imaging Data Commons](https://github.com/ImagingDataCommons/imaging-data-commons-skill) | 65 | 1 | 2026-12-15 |
 | [Jadense AI](https://github.com/jadense-ai/jds-figure) | 48 | 1 | 2026-12-18 |
 | [jameshyojaelee Lab Skills](https://github.com/jameshyojaelee/lab-skills) | 2 | 5 | 2026-12-20 |
-| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,327 | 160 | 2026-12-13 |
-| [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 114 | 37 | 2026-12-15 |
-| [KalarisLabs Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) | 385 | 2 | 2026-12-18 |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,377 | 160 | 2026-12-13 |
+| [K-Dense Drug Discovery Agent Skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | 117 | 37 | 2026-12-15 |
+| [KalarisLabs Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) | 388 | 2 | 2026-12-18 |
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 1,096 | 194 | 2026-12-13 |
 | [DBM-OlmedaLab](https://github.com/DBM-OlmedaLab/lisaR) | 0 | 1 | 2026-12-14 |
 | [Literature Review Skills by Xuzhen Li](https://github.com/Xuzhen-Li/literature-review-skills) | 9 | 18 | 2026-12-14 |
@@ -143,13 +143,15 @@ the source and the full ID before choosing one.
 | [Mobility Manuscripts](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts) | 8 | 1 | 2026-12-18 |
 | [MyWB](https://github.com/MasaakiU/MyWB-releases) | 0 | 1 | 2026-12-25 |
 | [Brightfield Neurite Quant by Tingxi Tang](https://github.com/TingxiTang/brightfield-neurite-quant) | 4 | 1 | 2026-12-15 |
-| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 554 | 52 | 2026-12-13 |
+| [NVIDIA BioNeMo Agent Toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 555 | 52 | 2026-12-13 |
 | [NVIDIA MedTech Medical AI Skills](https://github.com/NVIDIA-Medtech/medical-AI-skills) | 244 | 26 | 2026-12-14 |
-| [NVIDIA Skills - Biomedical selection](https://github.com/NVIDIA/skills) | 4,684 | 23 | 2026-12-18 |
-| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 13,773 | 45 | 2026-12-13 |
-| [OptimusKG - Zitnik Lab at Harvard Medical School](https://github.com/mims-harvard/OptimusKG) | 171 | 2 | 2026-12-17 |
+| [NVIDIA Skills - Biomedical selection](https://github.com/NVIDIA/skills) | 4,688 | 23 | 2026-12-18 |
+| [OpenAI Life Science Research](https://github.com/openai/plugins/tree/HEAD/plugins/life-science-research) | 13,824 | 45 | 2026-12-13 |
+| [OpenAI NGS Analysis](https://github.com/openai/plugins/tree/HEAD/plugins/ngs-analysis) | 13,824 | 16 | 2027-01-01 |
+| [OpenAI Zotero](https://github.com/openai/plugins/tree/HEAD/plugins/zotero) | 13,824 | 1 | 2027-01-01 |
+| [OptimusKG - Zitnik Lab at Harvard Medical School](https://github.com/mims-harvard/OptimusKG) | 172 | 2 | 2026-12-17 |
 | [Paper Search Pro](https://github.com/O0000-code/paper-search-pro) | 310 | 1 | 2026-12-13 |
-| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1,258 | 1 | 2026-12-13 |
+| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 1,259 | 1 | 2026-12-13 |
 | [Patsnap Life Sciences](https://github.com/patsnap/lifescience-plugin) | 3 | 2 | 2026-12-25 |
 | [Rebuttal Skill by TobiasLee](https://github.com/TobiasLee/Rebuttal-Skill) | 543 | 1 | 2026-12-17 |
 | [Researcher Skills by Vadym Khodak](https://github.com/vadym-khodak/researcher-skills) | 17 | 28 | 2026-12-16 |
@@ -160,9 +162,9 @@ the source and the full ID before choosing one.
 | [Braingeneers SpikeLab](https://github.com/braingeneers/SpikeLab) | 28 | 6 | 2026-12-14 |
 | [Bioinformatics Agent Skills by ssinder](https://github.com/ssinder/bioinformatics-agent-skills) | 141 | 17 | 2026-12-14 |
 | [St Jude CAB](https://github.com/stjudecab/CAB-aiSkills) | 18 | 2 | 2026-12-18 |
-| [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 15,779 | 10 | 2026-12-17 |
+| [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 15,809 | 10 | 2026-12-17 |
 | [GYQ66 Transcriptome Kit](https://github.com/GYQ66/transcriptome-kit) | 3 | 2 | 2026-12-18 |
-| **Total** | | **955** | |
+| **Total** | | **972** | |
 
 <!-- END SOURCE COUNTS -->
 

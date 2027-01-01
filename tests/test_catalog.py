@@ -54,6 +54,16 @@ class CatalogueTest(unittest.TestCase):
             ids = [m["id"] for m in bioskills.search(self.data, query)]
             self.assertIn("biomedical-ai-skills:" + name, ids)
 
+    def test_openai_zotero_and_ngs_references(self):
+        ngs = {r["name"] for r in self.data["entries"] if r["source"] == "openai-ngs-analysis"}
+        self.assertEqual(len(ngs), 16)
+        self.assertFalse(ngs & {"ngs-amplicon-microbiome", "ngs-shotgun-metagenomics"})
+        for query, key in (("Zotero", "openai-zotero:zotero"),
+                           ("CUT&RUN", "openai-ngs-analysis:ngs-chip-cutrun-peaks-qc"),
+                           ("demultiplexing", "openai-ngs-analysis:ngs-bcl-to-fastq"),
+                           ("somatic variants", "openai-ngs-analysis:ngs-dna-somatic-variants")):
+            self.assertIn(key, [m["id"] for m in bioskills.search(self.data, query)])
+
     def test_academic_paper_reviewer_reference(self):
         rows = [r for r in self.data["entries"] if r["source"] == "academic-research-skills"]
         self.assertEqual([r["name"] for r in rows], ["academic-paper-reviewer"])

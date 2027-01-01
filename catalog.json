@@ -240,6 +240,16 @@
       "label": "Biomedical AI Skills",
       "url": "https://github.com/zamushwani/biomedical-ai-skills",
       "checked_at": "2026-12-27T12:42:45+00:00"
+    },
+    "openai-zotero": {
+      "label": "OpenAI Zotero",
+      "url": "https://github.com/openai/plugins/tree/HEAD/plugins/zotero",
+      "checked_at": "2027-01-01T22:01:36+00:00"
+    },
+    "openai-ngs-analysis": {
+      "label": "OpenAI NGS Analysis",
+      "url": "https://github.com/openai/plugins/tree/HEAD/plugins/ngs-analysis",
+      "checked_at": "2027-01-01T22:01:36+00:00"
     }
   },
   "entries": [
@@ -2747,7 +2757,7 @@
       "references": [
         "https://clawbio.ai/skills.html#rnaseq-de"
       ],
-      "description": "Test for differential expression in bulk or pseudobulk RNA-seq counts, with sample QC, PCA and defined contrasts.",
+      "description": "Differential expression analysis of bulk or pseudobulk RNA-seq counts, with sample QC, PCA and defined contrasts.",
       "categories": [
         "bulk-rna-seq"
       ],
@@ -28006,6 +28016,776 @@
         "PRISMA2020",
         "synthesisr",
         "robvis"
+      ]
+    },
+    {
+      "id": "openai-zotero:zotero",
+      "source": "openai-zotero",
+      "name": "zotero",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/zotero/skills/zotero/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "literature"
+      ],
+      "kinds": [
+        "database"
+      ],
+      "categories": [
+        "literature",
+        "research-writing"
+      ],
+      "description": "Search a local Zotero Desktop library, export BibTeX, insert citations into LaTeX or Markdown drafts and import references. Does not edit Word documents.",
+      "keywords": [
+        "reference management",
+        "bibliography",
+        "citations",
+        "citation keys",
+        "LaTeX",
+        "Markdown",
+        "BibTeX",
+        "RIS"
+      ],
+      "inputs": [
+        "Zotero library",
+        "LaTeX or Markdown draft",
+        "BibTeX or RIS records"
+      ],
+      "outputs": [
+        "BibTeX file",
+        "Draft with citation keys",
+        "Formatted citations"
+      ],
+      "software": [
+        "Zotero Desktop"
+      ],
+      "requirements": [
+        "Zotero Desktop open on the same computer as the agent",
+        "Local Zotero API enabled"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-analysis-router",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-analysis-router",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-analysis-router/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics",
+        "bulk-rna-seq",
+        "single-cell-rna-seq",
+        "epigenomics"
+      ],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "workflow-management",
+        "data-preparation-qc"
+      ],
+      "description": "Identify the sequencing data available and choose the matching analysis skill, asking only for missing assay, design, reference and compute details.",
+      "keywords": [
+        "NGS",
+        "sequencing",
+        "pipeline selection",
+        "FASTQ",
+        "BAM",
+        "VCF"
+      ],
+      "inputs": [
+        "Sequencing files",
+        "Sample metadata"
+      ],
+      "outputs": [
+        "Selected analysis route"
+      ],
+      "software": [
+        "nf-core"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-runtime-env",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-runtime-env",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-runtime-env/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "computational-tools",
+        "reproducibility"
+      ],
+      "description": "Check which sequencing tools and packages are already installed before downloading, installing or running a pipeline.",
+      "keywords": [
+        "NGS",
+        "software environment",
+        "installation",
+        "containers",
+        "preflight check"
+      ],
+      "inputs": [
+        "Planned sequencing pipeline"
+      ],
+      "outputs": [
+        "Tool availability report",
+        "Installation plan"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-bcl-to-fastq",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-bcl-to-fastq",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-bcl-to-fastq/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "data-preparation-qc",
+        "genomics"
+      ],
+      "description": "Validate Illumina run folders and sample sheets, check indexes, UMIs and lanes, convert BCL to FASTQ and review demultiplexing metrics.",
+      "keywords": [
+        "BCL",
+        "FASTQ",
+        "demultiplexing",
+        "Illumina",
+        "sample sheet",
+        "index",
+        "UMI"
+      ],
+      "inputs": [
+        "Illumina BCL run folder",
+        "Sample sheet"
+      ],
+      "outputs": [
+        "FASTQ files",
+        "Demultiplexing metrics"
+      ],
+      "software": [
+        "BCL Convert",
+        "bcl2fastq"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin",
+        "Illumina software licence"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-fastq-qc",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-fastq-qc",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-fastq-qc/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "data-preparation-qc",
+        "genomics"
+      ],
+      "description": "Check FASTQ quality with FastQC and MultiQC, interpret the results and trim with fastp or Cutadapt only when warranted, keeping the raw reads.",
+      "keywords": [
+        "FASTQ",
+        "read quality",
+        "adapter trimming",
+        "quality control"
+      ],
+      "inputs": [
+        "FASTQ files"
+      ],
+      "outputs": [
+        "Quality reports",
+        "Trimmed FASTQ files"
+      ],
+      "software": [
+        "FastQC",
+        "MultiQC",
+        "fastp",
+        "Cutadapt",
+        "seqkit"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-bulk-rnaseq",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-bulk-rnaseq",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-bulk-rnaseq/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "workflow-management"
+      ],
+      "description": "Plan and run a complete bulk RNA-seq analysis, from FASTQ alignment or quantification and quality control to differential expression.",
+      "keywords": [
+        "RNA-seq",
+        "transcriptomics",
+        "nf-core",
+        "differential expression",
+        "quantification"
+      ],
+      "inputs": [
+        "FASTQ files",
+        "Sample sheet"
+      ],
+      "outputs": [
+        "Count matrix",
+        "Quality reports",
+        "Differential expression results"
+      ],
+      "software": [
+        "nf-core/rnaseq",
+        "STAR",
+        "Salmon",
+        "featureCounts",
+        "MultiQC",
+        "DESeq2",
+        "edgeR",
+        "limma"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-bulk-rnaseq-counts-qc",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-bulk-rnaseq-counts-qc",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-bulk-rnaseq-counts-qc/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "bulk-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "data-preparation-qc"
+      ],
+      "description": "Generate bulk RNA-seq counts from FASTQ files and check strandedness, genome annotation, alignment or pseudoalignment and the count matrix.",
+      "keywords": [
+        "RNA-seq",
+        "read counts",
+        "strandedness",
+        "alignment",
+        "pseudoalignment",
+        "quality control"
+      ],
+      "inputs": [
+        "FASTQ files",
+        "Sample sheet",
+        "Genome annotation"
+      ],
+      "outputs": [
+        "Count matrix",
+        "Quality reports"
+      ],
+      "software": [
+        "nf-core/rnaseq",
+        "STAR",
+        "Salmon",
+        "featureCounts",
+        "MultiQC"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-bulk-rnaseq-differential-expression",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-bulk-rnaseq-differential-expression",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-bulk-rnaseq-differential-expression/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "bulk-rna-seq",
+        "statistics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "bulk-rna-seq",
+        "statistics"
+      ],
+      "description": "Test differential expression from bulk RNA-seq counts, reviewing sample metadata, the design, contrasts, batch effects and result quality.",
+      "keywords": [
+        "RNA-seq",
+        "differential expression",
+        "design matrix",
+        "contrasts",
+        "batch effects"
+      ],
+      "inputs": [
+        "Count matrix",
+        "Sample metadata"
+      ],
+      "outputs": [
+        "Differential expression results",
+        "Diagnostic plots"
+      ],
+      "software": [
+        "DESeq2",
+        "edgeR",
+        "limma-voom"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-scrna-seq",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-scrna-seq",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-scrna-seq/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "single-cell-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "single-cell",
+        "workflow-management"
+      ],
+      "description": "Choose and plan a workflow to generate counts from single-cell or single-nucleus RNA-seq FASTQ files before quality control and annotation.",
+      "keywords": [
+        "scRNA-seq",
+        "snRNA-seq",
+        "barcodes",
+        "UMI",
+        "cell counting"
+      ],
+      "inputs": [
+        "Single-cell or single-nucleus FASTQ files"
+      ],
+      "outputs": [
+        "Cell by gene count matrix"
+      ],
+      "software": [
+        "nf-core/scrnaseq",
+        "STARsolo",
+        "kb-python",
+        "alevin-fry",
+        "Cell Ranger"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:scrna-seq-qc",
+      "source": "openai-ngs-analysis",
+      "name": "scrna-seq-qc",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/scrna-seq-qc/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "single-cell-rna-seq"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "single-cell",
+        "data-preparation-qc"
+      ],
+      "description": "Process single-cell or single-nucleus RNA-seq data: dataset-specific filters, doublet and ambient RNA removal, annotation and visualisation.",
+      "keywords": [
+        "scRNA-seq",
+        "snRNA-seq",
+        "quality control",
+        "doublet detection",
+        "ambient RNA",
+        "cell annotation",
+        "UMAP"
+      ],
+      "inputs": [
+        "Single-cell count matrices"
+      ],
+      "outputs": [
+        "Filtered and annotated dataset",
+        "Quality plots"
+      ],
+      "software": [
+        "Scanpy",
+        "Seurat",
+        "scDblFinder"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-epigenomics-peaks",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-epigenomics-peaks",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-epigenomics-peaks/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "epigenomics"
+      ],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "epigenomics",
+        "workflow-management"
+      ],
+      "description": "Direct ATAC-seq, ChIP-seq, CUT&RUN or CUT&Tag data to the matching quality control and peak-calling workflow.",
+      "keywords": [
+        "ATAC-seq",
+        "ChIP-seq",
+        "CUT&RUN",
+        "CUT&Tag",
+        "peak calling"
+      ],
+      "inputs": [
+        "FASTQ or BAM files",
+        "Assay details"
+      ],
+      "outputs": [
+        "Selected epigenomics workflow"
+      ],
+      "software": [
+        "nf-core/atacseq",
+        "nf-core/chipseq",
+        "nf-core/cutandrun",
+        "MACS2"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-atacseq-peaks-qc",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-atacseq-peaks-qc",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-atacseq-peaks-qc/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "epigenomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "epigenomics",
+        "data-preparation-qc"
+      ],
+      "description": "Analyse ATAC-seq from FASTQ or BAM: TSS enrichment, fragment sizes, blacklist filtering, peaks, consensus peaks and differential accessibility.",
+      "keywords": [
+        "ATAC-seq",
+        "chromatin accessibility",
+        "TSS enrichment",
+        "fragment size",
+        "peak calling",
+        "consensus peaks"
+      ],
+      "inputs": [
+        "FASTQ or BAM files",
+        "Sample metadata"
+      ],
+      "outputs": [
+        "Peaks",
+        "Signal tracks",
+        "Accessibility matrix"
+      ],
+      "software": [
+        "nf-core/atacseq",
+        "MACS2"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-chip-cutrun-peaks-qc",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-chip-cutrun-peaks-qc",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-chip-cutrun-peaks-qc/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "epigenomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "epigenomics",
+        "data-preparation-qc"
+      ],
+      "description": "Analyse ChIP-seq, CUT&RUN or CUT&Tag with matched controls: quality control, alignment, peak calling, signal tracks and differential binding.",
+      "keywords": [
+        "ChIP-seq",
+        "CUT&RUN",
+        "CUT&Tag",
+        "histone marks",
+        "transcription factors",
+        "peak calling",
+        "differential binding"
+      ],
+      "inputs": [
+        "FASTQ or BAM files",
+        "Control samples"
+      ],
+      "outputs": [
+        "Peaks",
+        "Signal tracks"
+      ],
+      "software": [
+        "nf-core/chipseq",
+        "nf-core/cutandrun",
+        "MACS2"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-dna-variant-calling",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-dna-variant-calling",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-variant-calling/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "planning"
+      ],
+      "categories": [
+        "genomics",
+        "workflow-management"
+      ],
+      "description": "Direct whole-genome, exome or targeted DNA sequencing to germline, somatic or UMI panel variant calling according to the sample design.",
+      "keywords": [
+        "variant calling",
+        "WGS",
+        "WES",
+        "targeted panel",
+        "pipeline selection"
+      ],
+      "inputs": [
+        "FASTQ, BAM or CRAM files"
+      ],
+      "outputs": [
+        "Selected variant-calling workflow"
+      ],
+      "software": [
+        "nf-core/sarek",
+        "GATK4",
+        "DeepVariant",
+        "samtools",
+        "bcftools"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-dna-germline-variants",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-dna-germline-variants",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-germline-variants/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics"
+      ],
+      "description": "Call germline variants in genomes, exomes, panels, cohorts or trios, checking the reference build, known sites, joint calling and annotation.",
+      "keywords": [
+        "germline variants",
+        "WGS",
+        "WES",
+        "trio",
+        "joint calling",
+        "variant calling"
+      ],
+      "inputs": [
+        "FASTQ, BAM or CRAM files",
+        "Reference genome"
+      ],
+      "outputs": [
+        "VCF or gVCF files",
+        "Quality metrics"
+      ],
+      "software": [
+        "nf-core/sarek",
+        "GATK4",
+        "DeepVariant",
+        "bcftools",
+        "samtools"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-dna-somatic-variants",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-dna-somatic-variants",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-somatic-variants/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics"
+      ],
+      "description": "Call somatic variants in tumour-normal or tumour-only sequencing, checking sample pairs, contamination, panel of normals and artefact filters.",
+      "keywords": [
+        "somatic variants",
+        "cancer genomics",
+        "tumour-normal",
+        "tumor-normal",
+        "tumor-only",
+        "panel of normals",
+        "variant calling"
+      ],
+      "inputs": [
+        "Tumour and normal FASTQ, BAM or CRAM files",
+        "Reference genome"
+      ],
+      "outputs": [
+        "Filtered VCF files",
+        "Tumour-normal pair review"
+      ],
+      "software": [
+        "nf-core/sarek",
+        "Mutect2",
+        "GATK4",
+        "bcftools",
+        "samtools",
+        "VEP",
+        "SnpEff"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
+      ]
+    },
+    {
+      "id": "openai-ngs-analysis:ngs-dna-umi-panel-variants",
+      "source": "openai-ngs-analysis",
+      "name": "ngs-dna-umi-panel-variants",
+      "revision": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "references": [
+        "https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-umi-panel-variants/SKILL.md"
+      ],
+      "license": "MIT (declared in the plugin manifest; no licence file)",
+      "areas": [
+        "genomics"
+      ],
+      "kinds": [
+        "analysis"
+      ],
+      "categories": [
+        "genomics",
+        "data-preparation-qc"
+      ],
+      "description": "Call low-frequency variants in targeted panels with UMI or duplex consensus reads, reviewing family sizes, coverage and error suppression.",
+      "keywords": [
+        "UMI",
+        "duplex sequencing",
+        "low-frequency variants",
+        "targeted panel",
+        "consensus reads",
+        "ctDNA"
+      ],
+      "inputs": [
+        "Targeted FASTQ or BAM files with UMIs",
+        "Target BED file"
+      ],
+      "outputs": [
+        "Consensus BAM files",
+        "Filtered VCF files"
+      ],
+      "software": [
+        "fgbio",
+        "samtools",
+        "bcftools"
+      ],
+      "requirements": [
+        "Helper scripts from the complete ngs-analysis plugin"
       ]
     }
   ]
